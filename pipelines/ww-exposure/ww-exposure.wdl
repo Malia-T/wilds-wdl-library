@@ -4,8 +4,8 @@
 
 version 1.0
 
-import "https://raw.githubusercontent.com/getwilds/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl" as ww_geolink
-import "https://raw.githubusercontent.com/getwilds/wilds-wdl-library/refs/heads/main/modules/ww-aws-sso/ww-aws-sso.wdl" as aws_sso
+import "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl" as ww_geolink
+import "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-aws-sso/ww-aws-sso.wdl" as aws_sso
 
 workflow exposure_linkage {
   meta {
@@ -28,7 +28,7 @@ workflow exposure_linkage {
         }
     ]
     description: "Parallel pipeline to link patient coordinates to environmental exposure rasters and compute annual metrics"
-    url: "https://raw.githubusercontent.com/getwilds/wilds-wdl-library/refs/heads/main/pipelines/ww-exposure/ww-exposure.wdl"
+    url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/pipelines/ww-exposure/ww-exposure.wdl"
     outputs: {
       final_dataset: "The final joined dataset containing all exposure measures and metrics"
     }

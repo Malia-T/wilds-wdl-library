@@ -11,7 +11,7 @@ library(cli)
 
 option_list <- list(
   make_option("--wuiinputs", dest="wuiinputs", type="character", help="File name for the WUI dataset"),
-  make_option("--inputs", dest = "inputs", type = "character", help = "File name for the patient dataset")
+  make_option("--inputs", dest = "inputs", type = "character", help = "File name for the patient dataset"),
   make_option("--buffers", dest="buffers", type="numeric", default=2500, help="Default buffer distance"),
   make_option("--out", dest="out", type="character", help="Output CSV path")
 )
