@@ -114,7 +114,43 @@ task link_shapefiles {
     ]
 
     description: "Link shapefiles to points via direct overlay"
+    url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl"
+    outputs: {
+      result_csv: "CSV file with patientID, dataset, variable, raster, year, month, day, buffer_m, value"
+    }
+    topic: "any"
+    species: "human"
+    operation: "data_overlay"
+    input_sample_required: "points_csv:coordinates:csv,raster_tif:raster_image:geotiff"
+    input_sample_optional: "none"
+    input_reference_required: "none"
+    input_reference_optional: "none"
+    output_sample: "result_csv:measurement:csv"
+    output_reference: "none"
   }
+
+  parameter_meta {
+    points_csv: "CSV file containing patient coordinates (columns: patientID, longitude, latitude)"
+    shapefile: "Shapefile for exposure data"
+    year: "Year the shapefile represents; NA if not applicable"
+    output_prefix: "Prefix for the output CSV filename (the raster name and buffer distance are appended)"
+    cpu_cores: "Number of CPU cores allocated for the task"
+    memory_gb: "Memory allocated for the task in GB"
+    docker_image: "Docker image to use for this task"
+  }
+  input {
+    File points_csv
+    File shapefile
+    String year = "NA"
+    String output_prefix = "shp_overlay"
+    Int cpu_cores = 1
+    Int memory_gb = 4
+    String docker_image = "getwilds/r-spatial:0.1.0"
+  }
+   command <<<
+    set -eo pipefail
+    wget -O  link_shp.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/link_shp.R
+   >>>
 }
 
 task compute_wildfire_metrics {
