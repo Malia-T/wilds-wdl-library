@@ -27,7 +27,7 @@ task extract_raster {
     description: "Extract a value or statistic from a single raster for a set of points or buffers"
     url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl"
     outputs: {
-      result_csv: "CSV file containing extracted values"
+      result_csv: "CSV file with patientID, dataset, variable, raster, year, month, day, buffer_m, value"
     }
     topic: "any"
     species: "human"
@@ -44,25 +44,37 @@ task extract_raster {
     points_csv: "CSV file containing patient coordinates (columns: patientID, longitude, latitude)"
     raster_tif: "TIF raster file for exposure data"
     buffer_dist: "Buffer distance in meters (0 for point extraction)"
-    stat_fun: "Summary function to use (e.g., mean, min, max)"
+    stat_fun: "Summary function to use (e.g., mean, min, max), ignored when buffer_dist is 0"
+    dataset: "Dataset label (e.g., wustl_pm25). Defaults to raster file name"
+    variable: "Variable label from the manifest"
+    year: "Year the raster represents; NA if not applicable"
+    month: "Month (1-12) the raster represents; NA if not applicable"
+    day: "Day of month the raster represents: NA if not applicable"
+    project_albers: "Whether to project to Albers before extraction (usually not needed)"
     output_prefix: "Prefix for the output CSV filename (the raster name and buffer distance are appended)"
     cpu_cores: "Number of CPU cores allocated for the task"
     memory_gb: "Memory allocated for the task in GB"
     docker_image: "Docker image to use for this task"
   }
-
   input {
     File points_csv
     File raster_tif
     Float buffer_dist = 0.0
     String stat_fun = "mean"
+    String dataset = ""
+    String variable = "NA"
+    String year = "NA"
+    String month = "NA"
+    String day = "NA"
+    Boolean project_albers = false
     String output_prefix = "extract"
     Int cpu_cores = 1
     Int memory_gb = 4
     String docker_image = "getwilds/r-spatial:0.1.0"
   }
 
-  String output_name = "~{output_prefix}_~{basename(raster_tif, '.tif')}_buf~{round(buffer_dist)}m.csv"
+  String label = if dataset == "" then basename(raster_tif, ".tif") else dataset
+  String output_name = "~{output_prefix}_~{label}_~{year}_~{month}_~{day}_buf~{round(buffer_dist)}m.csv"
 
   command <<<
     set -eo pipefail
@@ -72,6 +84,12 @@ task extract_raster {
       --raster "~{raster_tif}" \
       --buffer ~{buffer_dist} \
       --fun "~{stat_fun}" \
+      --dataset = "~{if dataset == "" then "NA" else dataset}" \
+      --variable "~{variable}" \
+      --year "~{year}" \
+      --month "~{month}" \
+      --day "~{day}" \
+      --albers ~{if project_albers then "TRUE" else "FALSE"} \
       --out "~{output_name}"
   >>>
 
@@ -83,6 +101,19 @@ task extract_raster {
     docker: docker_image
     cpu: cpu_cores
     memory: "~{memory_gb} GB"
+  }
+}
+
+task link_shapefiles {
+  meta{
+    author: [
+      {
+        name: "Malia Cortez",
+        email: "mcortez@fredhutch.org"
+      }
+    ]
+
+    description: "Link shapefiles to points via direct overlay"
   }
 }
 
