@@ -12,6 +12,10 @@ option_list <- list(
   make_option("--min_days", dest="min_days", type="integer", default=2, help="Min days for smoke wave"),
   make_option("--weekly_threshold", dest="weekly_threshold", type="numeric", default=5, help="Weekly mean threshold for counting high-exposure weeks"),
   make_option("--lag_years", dest="lag_years", type="integer", default=3, help="Number of prior years averaged for the lagged annual mean"),
+  make_option("--dataset", dest="dataset", type="character", default=NULL, help="Only process this dataset (optional)"),
+  make_option("--stat", dest="stat", type="character", default=NULL, help="Only process this summary statistic (optional)"),
+  make_option("--buffer_m", dest="buffer_m", type="numeric", default=NULL, help="Only process this buffer distance (optional)"),
+
   make_option("--out", dest="out", type="character", help="Output CSV path")
 )
 opt <- parse_args(OptionParser(option_list=option_list))
@@ -90,11 +94,25 @@ calc_annual_metrics <- function(data, pctile, min_days, weekly_threshold, lag_ye
     left_join(swaves, by = c("patientID", "year"))
 }
 
+# parse date from raster
+parse_raster_date <- function(x) {
+  stem <- tools::file_path_sans_ext(basename(x))
+
+  m <- str_match(stem, "(?:^|_)(\\d{1,2})_(\\d{1,2})_(\\d{4})$")
+  d1 <- suppressWarnings(as.Date(paste(m[,4], m[, 2], m[, 3], sep = "-"), format = "%Y-%m-%d"))
+
+  s <- str_extract(stem, "[0-9]{4}-?[0-9]{2}-?[0-9]{2}")
+  d2 <- suppressWarnings(as.Date(gsub("-", "", s), format = "%Y%m%d"))
+
+  dplyr::coalesce(d1, d2)
+}
+
 # Load all extracts; the date is parsed from the raster name (YYYY-MM-DD or YYYYMMDD)
 input_files <- trimws(unlist(strsplit(opt$inputs, ",")))
 daily_df <- map_df(input_files, function(f) read_csv(f, show_col_types = FALSE))
 
-date_str <- regmatches(daily_df$raster, regexpr("[0-9]{4}-?[0-9]{2}-?[0-9]{2}", daily_df$raster))
+
+#date_str <- regmatches(daily_df$raster, regexpr("[0-9]{4}-?[0-9]{2}-?[0-9]{2}", daily_df$raster))
 if (length(date_str) != nrow(daily_df)) {
   stop("Could not parse a date (YYYY-MM-DD or YYYYMMDD) from every raster name")
 }
