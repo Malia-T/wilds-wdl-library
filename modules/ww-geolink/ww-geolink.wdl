@@ -84,7 +84,7 @@ task extract_raster {
       --raster "~{raster_tif}" \
       --buffer ~{buffer_dist} \
       --fun "~{stat_fun}" \
-      --dataset = "~{if dataset == "" then "NA" else dataset}" \
+      --dataset "~{if dataset == "" then "NA" else dataset}" \
       --variable "~{variable}" \
       --year "~{year}" \
       --month "~{month}" \

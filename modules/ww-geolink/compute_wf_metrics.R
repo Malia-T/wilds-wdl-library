@@ -2,6 +2,7 @@
 library(optparse)
 library(dplyr)
 library(lubridate)
+library(stringr)
 library(readr)
 library(purrr)
 library(tidyr)
