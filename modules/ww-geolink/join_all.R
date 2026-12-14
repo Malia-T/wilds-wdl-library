@@ -19,7 +19,7 @@ CONTRACT <- c("patientID", "dataset", "variable", "raster", "year", "month", "da
 fmt_num <- function(x) ifelse(is.na(x), NA_character_, sprintf("%.0f", as.numeric(x)))   # avoids "1e+05" for 100000 m
 
 # 1. Load base
-base_df <- read_csv(opt$base, show_col_types = FALSE)
+base_df <- read_csv(opt$base, show_col_types = FALSE, col_types = cols(patientID = col_character(), .default = col_guess()))
 
 # 2. Load extracts (patientID, raster, buffer_m, value) as text, then fill the contract
 extract_files <- trimws(unlist(strsplit(opt$extracts, ",")))

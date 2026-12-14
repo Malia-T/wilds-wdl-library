@@ -1,4 +1,4 @@
-#!/usr/bin/env/Rscript
+#!/usr/bin/env Rscript
 # Airport counts and fire-event counts within buffers.
 
 library(optparse)
@@ -18,7 +18,7 @@ option_list <- list(
 )
 opt <- parse_args(OptionParser(option_list=option_list))
 
-LBERS <- "ESRI:102003"
+ALBERS <- "ESRI:102003"
 LONG_COLS <- c("patientID", "dataset", "variable", "raster", "year", "month", "day", "period",
                "stat", "buffer_m", "value", "col_name")
 

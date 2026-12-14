@@ -50,6 +50,7 @@ task extract_raster {
     year: "Year the raster represents; NA if not applicable"
     month: "Month (1-12) the raster represents; NA if not applicable"
     day: "Day of month the raster represents: NA if not applicable"
+    col_name: "Optional final column name used by join_all.R; blank to build from other fields"
     project_albers: "Whether to project to Albers before extraction (usually not needed)"
     output_prefix: "Prefix for the output CSV filename (the raster name and buffer distance are appended)"
     cpu_cores: "Number of CPU cores allocated for the task"
@@ -66,6 +67,7 @@ task extract_raster {
     String year = "NA"
     String month = "NA"
     String day = "NA"
+    String col_name = "NA"
     Boolean project_albers = false
     String output_prefix = "extract"
     Int cpu_cores = 1
@@ -89,6 +91,7 @@ task extract_raster {
       --year "~{year}" \
       --month "~{month}" \
       --day "~{day}" \
+      --col_name "~{col_name}" \
       --albers ~{if project_albers then "TRUE" else "FALSE"} \
       --out "~{output_name}"
   >>>
@@ -105,7 +108,7 @@ task extract_raster {
 }
 
 task link_shapefiles {
-  meta{
+  meta {
     author: [
       {
         name: "Malia Cortez",
@@ -155,7 +158,27 @@ task link_shapefiles {
 
 task extract_daily_wildfires {
   meta {
+    author: [
+      {
+        name: "Malia Cortez",
+        email: "mcortez@fredhutch.org"
+      }
+    ]
 
+    description: "Link shapefiles to points via direct overlay"
+    url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl"
+    outputs: {
+      result_csv: "CSV file with patientID, dataset, variable, raster, year, month, day, buffer_m, value"
+    }
+    topic: "any"
+    species: "human"
+    operation: "data_overlay"
+    input_sample_required: "points_csv:coordinates:csv,raster_tif:raster_image:geotiff"
+    input_sample_optional: "none"
+    input_reference_required: "none"
+    input_reference_optional: "none"
+    output_sample: "result_csv:measurement:csv"
+    output_reference: "none"
   }
 
   parameter_meta {
@@ -297,7 +320,31 @@ task summarize_buffer_data {
 
 task link_airport_data {
   meta {
+    author: [
+      {
+        name: "Malia Cortez",
+        email: "mcortez@fredhutch.org"
+      },
+      {
+        name: "Chloe Lin",
+        email: "jlin6@fredhutch.org"
+      }
+    ]
 
+    description: "Link shapefiles to points via direct overlay"
+    url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl"
+    outputs: {
+      result_csv: "CSV file with patientID, dataset, variable, raster, year, month, day, buffer_m, value"
+    }
+    topic: "any"
+    species: "human"
+    operation: "data_overlay"
+    input_sample_required: "points_csv:coordinates:csv,raster_tif:raster_image:geotiff"
+    input_sample_optional: "none"
+    input_reference_required: "none"
+    input_reference_optional: "none"
+    output_sample: "result_csv:measurement:csv"
+    output_reference: "none"
   }
 
   parameter_meta {
@@ -323,7 +370,31 @@ task link_airport_data {
 
 task link_ses_data {
   meta {
+    author: [
+      {
+        name: "Malia Cortez",
+        email: "mcortez@fredhutch.org"
+      },
+      {
+        name: "Chloe Lin",
+        email: "jlin6@fredhutch.org"
+      }
+    ]
 
+    description: "Link shapefiles to points via direct overlay"
+    url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl"
+    outputs: {
+      result_csv: "CSV file with patientID, dataset, variable, raster, year, month, day, buffer_m, value"
+    }
+    topic: "any"
+    species: "human"
+    operation: "data_overlay"
+    input_sample_required: "points_csv:coordinates:csv,raster_tif:raster_image:geotiff"
+    input_sample_optional: "none"
+    input_reference_required: "none"
+    input_reference_optional: "none"
+    output_sample: "result_csv:measurement:csv"
+    output_reference: "none"
   }
 
   parameter_meta {
@@ -349,7 +420,31 @@ task link_ses_data {
 
 task compute_burn_areas {
   meta {
+        author: [
+      {
+        name: "Malia Cortez",
+        email: "mcortez@fredhutch.org"
+      },
+      {
+        name: "Chloe Lin",
+        email: "jlin6@fredhutch.org"
+      }
+    ]
 
+    description: "Link shapefiles to points via direct overlay"
+    url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl"
+    outputs: {
+      result_csv: "CSV file with patientID, dataset, variable, raster, year, month, day, buffer_m, value"
+    }
+    topic: "any"
+    species: "human"
+    operation: "data_overlay"
+    input_sample_required: "points_csv:coordinates:csv,raster_tif:raster_image:geotiff"
+    input_sample_optional: "none"
+    input_reference_required: "none"
+    input_reference_optional: "none"
+    output_sample: "result_csv:measurement:csv"
+    output_reference: "none"
   }
 
   parameter_meta {

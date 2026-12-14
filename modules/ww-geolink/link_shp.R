@@ -4,6 +4,8 @@ library(optparse)
 library(terra)
 library(sf)
 library(data.table)
+library(dplyr)
+library(tidyr)
 
 option_list <- list(
   make_option("--points", dest="points", type="character", help="Path to points CSV (patientID, longitude, latitude)"),
@@ -12,7 +14,7 @@ option_list <- list(
   make_option("--fields", dest="fields", type="character", default="", help="Comma-separated attribute fields to keep (default: all)"),
   make_option("--rename", dest="rename", type="character", default="", help="Comma-separated old=new output names, e.g. Rrl.cac=ruca_1990"),
   make_option("--dataset", dest="dataset", type="character", default="shp"),
-  make_option("--year", dest="years", type = "character", default=NULL, help="Comma-separated list of years"),
+  make_option("--year", dest="year", type = "character", default=NA, help="Comma-separated list of years"),
   make_option("--multi", dest="multi", type="character", default="first", help="Several polygons per patient: first | collapse"),
   make_option("--out", dest="out", type="character", help="Output CSV path")
 )
