@@ -114,7 +114,7 @@ input_files <- trimws(unlist(strsplit(opt$inputs, ",")))
 input_files <- input_files[nzchar(input_files)]
 daily_df <- map_df(input_files, function(f) read_csv(f, show_col_types = FALSE))
 
-for (nm in c("dataset", "raster", "stat", "buffer_m", "date")) if (!nm %in% names(daily)) daily[[nm]] <- NA_character_
+for (nm in c("dataset", "raster", "stat", "buffer_m", "date")) if (!nm %in% names(daily_df)) daily_df[[nm]] <- NA_character_
 daily_df <- daily_df %>%
   mutate(dataset  = coalesce(dataset, raster, "wildfire"),
          buffer_m = coalesce(as.numeric(buffer_m), 0),
