@@ -36,7 +36,7 @@ extracts <- extracts  %>%
     !is.na(year) & !is.na(month) ~ paste0("_", year, "_", month),
     !is.na(year) ~ paste0("_", year),
     TRUE ~ ""),
-    buf_part = if_else(~is.na(buffer_m), paste0("_buf", fmt_num(buffer_m), "m"), ""),
+    buf_part = if_else(!is.na(buffer_m), paste0("_buf", fmt_num(buffer_m), "m"), ""),
     col_name = coalesce(col_name, paste0(ds, var_part, time_part, buf_part))
   )
 
@@ -58,24 +58,22 @@ extracts_wide <- extracts %>%
 final <- base_df %>% left_join(extracts_wide, by = "patientID")
 
 # 4. Final join with annual wildfire metrics
+# Legacy names: <label>_<metric>_<year> for points and
+# <label>_<metric>_<stat>_buffer_<m>m_<year> for buffers, e.g. echo_n_weeks_mean_gt5_mean_buffer_10000m_2006
 if (!is.null(opt$annuals) && nzchar(opt$annuals) && file.exists(opt$annuals)) {
   annuals <- read_csv(opt$annuals, show_col_types = FALSE, col_types = cols(patientID = col_character(), .default = col_guess()))
-  key_cols    <- intersect(c("dataset", "stat", "year", "buffer_m"), names(annuals))
+  for (nm in c("dataset", "dataset_label", "stat", "buffer_m")) if (!nm %in% names(annuals)) annuals[[nm]] <- NA
+  key_cols    <- c("dataset", "dataset_label", "stat", "year", "buffer_m")
   metric_cols <- setdiff(names(annuals), c("patientID", key_cols))
   annuals_wide <- annuals %>%
+    mutate(label = coalesce(as.character(dataset_label), as.character(dataset), "wildfire"),
+           buf = coalesce(as.numeric(buffer_m), 0)) %>%
     pivot_longer(all_of(metric_cols), names_to = "metric", values_to = "val") %>%
-    mutate(col_name = paste0(
-      if ("dataset" %in% names(.)) paste0(dataset, "_") else "",
-      metric,
-      if ("stat" %in% names(.)) paste0("_", stat) else "",
-      "_", year,
-      if ("buffer_m" %in% names(.)) paste0("_buf", fmt_num(buffer_m), "m") else "")) %>%
+    mutate(col_name = paste0(label, "_", metric,
+                             if_else(buf > 0, paste0("_", coalesce(as.character(stat), "mean"), "_buffer_", fmt_num(buf), "m"), ""),
+                             "_", year)) %>%
     pivot_wider(id_cols = patientID, names_from = col_name, values_from = val)
   final <- final %>% left_join(annuals_wide, by = "patientID")
 }
-
-final <- base_df %>%
-  left_join(extracts_wide, by = "patientID") %>%
-  left_join(annuals_wide, by = "patientID")
 
 write_csv(final, opt$out)
