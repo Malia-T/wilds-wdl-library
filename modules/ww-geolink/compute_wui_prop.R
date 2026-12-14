@@ -10,14 +10,43 @@ library(sf)
 library(cli)
 
 option_list <- list(
-  make_option("--wuiinputs", dest="wuiinputs", type="character", help="File name for the WUI dataset"),
-  make_option("--inputs", dest = "inputs", type = "character", help = "File name for the patient dataset"),
-  make_option("--buffers", dest="buffers", type="numeric", default=2500, help="Default buffer distance"),
-  make_option("--out", dest="out", type="character", help="Output CSV path")
+  make_option("--points", dest="points", type="character"),
+  make_option("--wui", dest="wui", type="character", help="WUI block GeoPackage / shapefile"),
+  make_option("--wui_layer", dest="wui_layer", type="character", default=""),
+  make_option("--buffers", dest="buffers", type="character", default="2500,5000,10000", help="Buffer radii in meters"),
+  make_option("--year_cols", dest="year_cols", type="character",
+              default="1990=WUIFLAG1990,2000=WUIFLAG2000,2010=WUIFLAG2010,2020=WUIFLAG2020"),
+  make_option("--chunk", dest="chunk", type="integer", default=5000, help="Patients processed at a time"),
+  make_option("--out", dest="out", type="character")
 )
 opt <- parse_args(OptionParser(option_list=option_list))
 
 ALBERS <- "ESRI:102003"
+LONG_COLS <- c("patientID", "dataset", "variable", "raster", "year", "month", "day", "period",
+               "stat", "buffer_m", "value", "col_name")
+
+read_points <- function(path) {
+  df <- data.table::fread(path)
+  df$patientID <- as.character(df$patientID)
+  sf::st_transform(sf::st_as_sf(df, coords = c("longitude", "latitude"), remove = FALSE, crs = 4326), ALBERS)
+}
+
+write_long <- function(df, out) {
+  df <- as.data.frame(df)
+  for (nm in setdiff(LONG_COLS, names(df))) df[[nm]] <- NA
+  data.table::fwrite(df[, LONG_COLS], out)
+}
+
+split_num <- function(x) as.numeric(trimws(strsplit(x, ",")[[1]]))
+chunk_ids <- function(n, size) split(seq_len(n), ceiling(seq_len(n) / size))
+
+kv <- strsplit(trimws(strsplit(opt$year_cols, ",")[[1]]), "=")
+year_cols <- setNames(vapply(kv, `[`, "", 2), vapply(kv, `[`, "", 1))
+
+# WUI polygons are prepared once
+wui_raw <- if (nzchar(opt$wui_layer)) st_read(opt$wui, layer = opt$wui_layer, quiet = TRUE) else st_read(opt$wui, quiet = TRUE)
+wui_area <- wui_raw |> select(all_of(unname(year_cols))) |> st_transform(ALBERS) |> st_make_valid()
+rm(wui_raw)
 
 calculate_wui_proportions <- function(
     buffers,
@@ -111,10 +140,8 @@ calculate_wui_proportions <- function(
       group_by(buffer_id, year) %>%
       mutate(
         classified_area_m2 = sum(area_m2),
-        
         # Fraction of the total buffer with a known classification.
         coverage_prop = classified_area_m2 / buffer_area_m2,
-        
         # Main measure: category area / entire buffer area.
         # Return NA if the buffer has no classified coverage.
         prop_buffer = if_else(
@@ -122,14 +149,12 @@ calculate_wui_proportions <- function(
           area_m2 / buffer_area_m2,
           NA_real_
         ),
-        
         # Alternative measure: category area / classified area.
         prop_classified = if_else(
           classified_area_m2 > 0,
           area_m2 / classified_area_m2,
           NA_real_
         ),
-        
         wui_class = case_when(
           wui_code == 0L ~ "non_wui",
           wui_code == 1L ~ "intermix",
@@ -146,14 +171,20 @@ calculate_wui_proportions <- function(
     return(result)
   }
 
-input_files <- trimws(unlist(strsplit(opt$inputs, ",")))
-daily_df <- map_df(input_files, function(f) read_csv(f, show_col_types = FALSE))
+pts <- read_points(opt$points)
+out <- list()
+for (d in split_num(opt$buffers)) {
+  for (idx in chunk_ids(nrow(pts), opt$chunk)) {
+    b <- st_buffer(pts[idx, "patientID"], dist = d)
+    res <- calculate_wui_proportions(b, wui_area, "patientID", year_cols)
+    res$buffer_m <- d
+    out[[length(out) + 1]] <- res
+  }
+}
+res <- bind_rows(out)
 
-# Metrics are computed separately for each buffer distance
-final_metrics <- daily_df %>%
-  group_split(buffer_m) %>%
-  map_df(function(d) {
-    res <- calculate_wui_proportions(opt$buffers, opt$inputs, "patientID")
-    res$buffer_m <- d$buffer_m[1]
-    res
-  })
+long <- res |>
+  transmute(patientID = buffer_id, dataset = "wui", variable = paste0("prop_", wui_class), year = year,
+            buffer_m = buffer_m, value = prop_buffer,
+            col_name = paste0("prop_", year, "_", wui_class, "_", buffer_m / 1000, "km"))
+write_long(long, opt$out)
