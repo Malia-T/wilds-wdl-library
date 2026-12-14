@@ -52,7 +52,7 @@ spatial_vect <- terra::vect(spatial_obj)
 # 5. Extract (summary function only applies to buffered polygons)
 if (opt$buffer > 0) {
   fun_name <- tolower(opt$fun)
-  res <- terra::extract(r, spatial_vect, fun = match.fun(opt$fun), na.rm = TRUE,
+  res <- terra::extract(r, spatial_vect, fun = FUNS[[fun_name]], na.rm = TRUE,
   exact = fun_name %in% c("mean", "min", "max"))
 } else {
   res <- terra::extract(r, spatial_vect)
