@@ -16,7 +16,6 @@ option_list <- list(
   make_option("--dataset", dest="dataset", type="character", default=NULL, help="Only process this dataset (optional)"),
   make_option("--stat", dest="stat", type="character", default=NULL, help="Only process this summary statistic (optional)"),
   make_option("--buffer_m", dest="buffer_m", type="numeric", default=NULL, help="Only process this buffer distance (optional)"),
-
   make_option("--out", dest="out", type="character", help="Output CSV path")
 )
 opt <- parse_args(OptionParser(option_list=option_list))
@@ -102,11 +101,27 @@ calc_annual_metrics <- function(data, pctile = 0.90, min_days = 2L, weekly_thres
     ungroup()
 
   # Merge all
-  annual_mean %>%
+  out <- annual_mean %>%
     left_join(w_gt5, by = c("patientID", "year")) %>%
     left_join(d_gt0, by = c("patientID", "year")) %>%
     left_join(peak_w, by = c("patientID", "year")) %>%
-    left_join(swaves, by = c("patientID", "year"))
+    left_join(swaves, by = c("patientID", "year")) %>% 
+    group_by(patientID) %>% 
+    arrange(year, .by_group = TRUE) %>% 
+    mutate(mean_lag = rowMeans(do.call(cbind, lapply(seq_len(lag_years), function(k) dplyr::lag(mean_daily, k))), na.rm = FALSE)) %>% 
+    ungroup() %>% 
+    arrange(patientID, year)
+  
+  out %>% rename(
+    !!paste0("n_weeks_mean_gt", format(weekly_threshold)) := n_weeks,
+    n_days_wf_pm25_gt0 = n_days,
+    peak_week_mean_daily_wf_pm25 = peak_week,
+    mean_daily_wf_pm25 = mean_daily,
+    !!paste0("mean_wf_pm25_", lag_years, "ylag") := mean_lag
+  ) %>%
+    select(patientID, year, mean_daily_wf_pm25, n_nonmissing_days_year,
+           starts_with("n_weeks_mean_gt"), n_days_wf_pm25_gt0, peak_week_mean_daily_wf_pm25,
+           smoke_wave_p90_threshold, n_smoke_waves, starts_with("mean_wf_pm25_"))
 }
 
 # Load all extracts; the date is parsed from the raster name (YYYY-MM-DD or YYYYMMDD)
@@ -126,13 +141,16 @@ if (!is.null(opt$stat))     daily_df <- filter(daily_df, is.na(stat) | stat == o
 if (!is.null(opt$buffer_m)) daily_df <- filter(daily_df, buffer_m == opt$buffer_m)
 
 # Date: use the `date` column when present, otherwise parse it from the raster name
-daily_df$date <- coalesce(suppressWarnings(as.Date(daily_df$date)), parse_raster_date(daily_df$raster))
-bad <- unique(daily_df$raster[is.na(daily_df$date)])
-if (length(bad) > 0 || any(is.na(daily_df$date))) {
-  stop("Could not determine a date for ", sum(is.na(daily_df$date)), " row(s), e.g. ",
+for (nm in c("year", "month", "day")) if (!nm %in% names(daily)) daily[[nm]] <- NA_character_
+from_cols <- suppressWarnings(lubridate::make_date(as.integer(daily$year), as.integer(daily$month), as.integer(daily$day)))
+daily$date <- coalesce(suppressWarnings(as.Date(daily$date)), from_cols, parse_raster_date(daily$raster))
+bad <- unique(daily$raster[is.na(daily$date)])
+if (length(bad) > 0 || any(is.na(daily$date))) {
+  stop("Could not determine a date for ", sum(is.na(daily$date)), " row(s), e.g. ",
        paste(head(bad, 3), collapse = ", "),
        ". Provide a `date` column or raster names like <name>_<month>_<day>_<year> or YYYY-MM-DD.")
 }
+
 # Metrics are computed separately for each buffer distance
 final_metrics <- daily_df %>%
   group_by(dataset, stat, buffer_m)  %>% 
