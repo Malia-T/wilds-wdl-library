@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+# extract values from raster
 library(optparse)
 library(terra)
 library(sf)
@@ -13,8 +14,9 @@ option_list <- list(
   make_option("--variable", dest="variable", type="character", default="", help="Variable label from the manifest"),
   make_option("--year", dest="year", type="character", help="Year the raster represents; NA if not applicable"),
   make_option("--month", dest="month", type="character", help="Month (1-12) the raster represents; NA if not applicable"),
-  make_option("--albers", dest="project", type="boolean", help="Whether to project to albers before extraction (usually not necessary)"),
   make_option("--day", dest="day", type="character", help="Day of month the raster represents: NA if not applicable"),
+  make_option("--col_name", dest="col_name", type="character", default="", help="Optional final colun name used by join_all.R"),
+  make_option("--albers", dest="project", type="boolean", help="Whether to project to albers before extraction (usually not necessary)"),
   make_option("--out", dest="out", type="character", help="Output CSV path")
 )
 opt <- parse_args(OptionParser(option_list=option_list))
@@ -23,10 +25,14 @@ opt <- parse_args(OptionParser(option_list=option_list))
 ALBERS <- "ESRI:102003"
 na_if_blank <- function(x) if (is.null(x) || is.na(x) || x %in% c("", "NA")) NA_character_ else x
 to_int <- function(x) { x <- na_if_blank(x); if (is.na(x)) NA_integer_ else as.integer(x) }
+FUNS <- list(mean = base::mean, min = base::min, max = base::max, sd = stats::sd,
+             median = stats::median, iqr = stats::IQR)
 
 # 1. Load data
 df <- fread(opt$points)
+df$patientID <- as.character(df$patientID)
 r <- rast(opt$raster)
+if (isTRUE(opt$project)) r <- terra::project(r, ALBERS)
 
 # 2. Create spatial object (input coordinates are assumed to be WGS84, EPSG:4326)
 pts <- st_as_sf(df, coords = c("longitude", "latitude"), remove = FALSE, crs = 4326)
@@ -63,7 +69,10 @@ output <- data.frame(
   year = to_int(opt$year),
   month = to_int(opt$month),
   day = to_int(opt$day),
+  period = NA_character_,
+  stat = if(opt$buffer > 0) fun_name else NA_character_,
   buffer_m = opt$buffer,
-  value = res[, 2]
+  value = res[, 2],
+  col_name = na_if_blank(opt$col_name)
 )
 fwrite(output, opt$out)
