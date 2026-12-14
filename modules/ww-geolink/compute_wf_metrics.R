@@ -20,6 +20,19 @@ option_list <- list(
 )
 opt <- parse_args(OptionParser(option_list=option_list))
 
+# helper: parse date from raster <anything>_<month>_<day>_<year>, else YYYY-MM-DD/YYYYMMDD
+parse_raster_date <- function(x) {
+  stem <- tools::file_path_sans_ext(basename(x))
+
+  m <- str_match(stem, "(?:^|_)(\\d{1,2})_(\\d{1,2})_(\\d{4})$")
+  d1 <- suppressWarnings(as.Date(paste(m[,4], m[, 2], m[, 3], sep = "-"), format = "%Y-%m-%d"))
+
+  s <- str_extract(stem, "[0-9]{4}-?[0-9]{2}-?[0-9]{2}")
+  d2 <- suppressWarnings(as.Date(gsub("-", "", s), format = "%Y%m%d"))
+
+  dplyr::coalesce(d1, d2)
+}
+
 # Helper: count smoke waves (runs of at least min_days consecutive days above threshold)
 count_smoke_waves <- function(date, exposure, threshold, min_days) {
   x <- data.frame(date = as.Date(date), exposure = as.numeric(exposure)) %>%
@@ -38,14 +51,14 @@ count_smoke_waves <- function(date, exposure, threshold, min_days) {
 }
 
 # Calculate annual metrics for a single buffer distance
-calc_annual_metrics <- function(data, pctile, min_days, weekly_threshold, lag_years) {
+calc_annual_metrics <- function(data, pctile = 0.90, min_days = 2L, weekly_threshold = 5, lag_years = 3L) {
   data <- data %>%
-    mutate(year = year(date), week = isoweek(date)) %>%
+    mutate(date = as.Date(date), year = year(date), week = isoweek(date), isoyear = isoyear(date), value = as.numeric(value)) %>%
     arrange(patientID, date)
 
   # Weekly mean
   weekly <- data %>%
-    group_by(patientID, year, week) %>%
+    group_by(patientID, year, isoyear, week) %>%
     summarise(mean_val = mean(value, na.rm = TRUE), .groups = "drop")
 
   # 1. Weeks with mean above the weekly threshold
@@ -72,6 +85,7 @@ calc_annual_metrics <- function(data, pctile, min_days, weekly_threshold, lag_ye
     left_join(yearly_p90, by = "year") %>%
     group_by(patientID, year) %>%
     group_modify(~ {
+      x <- arrange(.x, date)
       p90_val <- first(.x$p90)
       tibble(n_smoke_waves = count_smoke_waves(.x$date, .x$value, p90_val, min_days))
     }) %>%
@@ -94,37 +108,38 @@ calc_annual_metrics <- function(data, pctile, min_days, weekly_threshold, lag_ye
     left_join(swaves, by = c("patientID", "year"))
 }
 
-# parse date from raster
-parse_raster_date <- function(x) {
-  stem <- tools::file_path_sans_ext(basename(x))
-
-  m <- str_match(stem, "(?:^|_)(\\d{1,2})_(\\d{1,2})_(\\d{4})$")
-  d1 <- suppressWarnings(as.Date(paste(m[,4], m[, 2], m[, 3], sep = "-"), format = "%Y-%m-%d"))
-
-  s <- str_extract(stem, "[0-9]{4}-?[0-9]{2}-?[0-9]{2}")
-  d2 <- suppressWarnings(as.Date(gsub("-", "", s), format = "%Y%m%d"))
-
-  dplyr::coalesce(d1, d2)
-}
-
 # Load all extracts; the date is parsed from the raster name (YYYY-MM-DD or YYYYMMDD)
 input_files <- trimws(unlist(strsplit(opt$inputs, ",")))
+input_files <- input_files[nzchar(input_files)]
 daily_df <- map_df(input_files, function(f) read_csv(f, show_col_types = FALSE))
 
+for (nm in c("dataset", "raster", "stat", "buffer_m", "date")) if (!nm %in% names(daily)) daily[[nm]] <- NA_character_
+daily_df <- daily_df %>%
+  mutate(dataset  = coalesce(dataset, raster, "wildfire"),
+         buffer_m = coalesce(as.numeric(buffer_m), 0),
+         stat     = if_else(buffer_m == 0, NA_character_, stat),    # point extractions have no summary statistic
+         value    = as.numeric(value))
 
-#date_str <- regmatches(daily_df$raster, regexpr("[0-9]{4}-?[0-9]{2}-?[0-9]{2}", daily_df$raster))
-if (length(date_str) != nrow(daily_df)) {
-  stop("Could not parse a date (YYYY-MM-DD or YYYYMMDD) from every raster name")
+if (!is.null(opt$dataset))  daily_df <- filter(daily_df, dataset == opt$dataset)
+if (!is.null(opt$stat))     daily_df <- filter(daily_df, is.na(stat) | stat == opt$stat)
+if (!is.null(opt$buffer_m)) daily_df <- filter(daily_df, buffer_m == opt$buffer_m)
+
+# Date: use the `date` column when present, otherwise parse it from the raster name
+daily_df$date <- coalesce(suppressWarnings(as.Date(daily_df$date)), parse_raster_date(daily_df$raster))
+bad <- unique(daily_df$raster[is.na(daily_df$date)])
+if (length(bad) > 0 || any(is.na(daily_df$date))) {
+  stop("Could not determine a date for ", sum(is.na(daily_df$date)), " row(s), e.g. ",
+       paste(head(bad, 3), collapse = ", "),
+       ". Provide a `date` column or raster names like <name>_<month>_<day>_<year> or YYYY-MM-DD.")
 }
-daily_df$date <- as.Date(gsub("-", "", date_str), format = "%Y%m%d")
-
 # Metrics are computed separately for each buffer distance
 final_metrics <- daily_df %>%
-  group_split(buffer_m) %>%
-  map_df(function(d) {
-    res <- calc_annual_metrics(d, opt$pctile, opt$min_days, opt$weekly_threshold, opt$lag_years)
-    res$buffer_m <- d$buffer_m[1]
-    res
-  })
+  group_by(dataset, stat, buffer_m)  %>% 
+  group_modify(~calc_annual_metrics(.x[, c("patientID", "date", "value")],
+  pctile = opt$pctile, min_days = opt$min_days, 
+  weekly_threshold = opt$weekly_threshold, lag_years = opt$lag_years))  %>% 
+  ungroup()  %>% 
+  mutate(dataset_label = sub("_wfpm25$", "", dataset))  %>% 
+  relocate(dataset_label, .after = dataset)
 
 write_csv(final_metrics, opt$out)
