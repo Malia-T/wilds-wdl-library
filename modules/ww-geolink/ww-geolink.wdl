@@ -153,6 +153,32 @@ task link_shapefiles {
    >>>
 }
 
+task extract_daily_wildfires {
+  meta {
+
+  }
+
+  parameter_meta {
+
+  }
+
+  input {
+
+  }
+
+  command <<<
+  
+  >>>
+
+  output {
+
+  }
+
+  runtime {
+    
+  }
+}
+
 task compute_wildfire_metrics {
   meta {
     author: [
@@ -234,6 +260,119 @@ task compute_wildfire_metrics {
   }
 }
 
+task summarize_buffer_data {
+  meta {
+    author: [
+        {
+            name: "Malia Cortez",
+            email: "mcortez@fredhutch.org"
+        },
+        {
+            name: "Chloe Lin",
+            email: "jlin6@fredhutch.org"
+        }
+    ]
+  }
+
+  parameter_meta {
+
+  }
+
+  input {
+
+  }
+
+  command <<<
+  
+  >>>
+
+  output {
+
+  }
+
+  runtime {
+
+  }
+}
+
+task link_airport_data {
+  meta {
+
+  }
+
+  parameter_meta {
+
+  }
+
+  input {
+
+  }
+
+  command <<<
+  
+  >>>
+
+  output {
+
+  }
+
+  runtime {
+    
+  }
+}
+
+task link_ses_data {
+  meta {
+
+  }
+
+  parameter_meta {
+
+  }
+
+  input {
+
+  }
+
+  command <<<
+  
+  >>>
+
+  output {
+
+  }
+
+  runtime {
+    
+  }
+}
+
+task compute_burn_areas {
+  meta {
+
+  }
+
+  parameter_meta {
+
+  }
+
+  input {
+
+  }
+
+  command <<<
+  
+  >>>
+
+  output {
+
+  }
+
+  runtime {
+    
+  }
+}
+
 task join_exposures {
   meta {
     author: [
@@ -279,7 +418,7 @@ task join_exposures {
     docker_image: "Docker image to use for this task"
   }
 
-    input {
+  input {
     File patient_base
     Array[File] all_extracts
     File? annual_wf_metrics
