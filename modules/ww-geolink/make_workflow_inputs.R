@@ -18,7 +18,20 @@ option_list <- list(
 opt <- parse_args(OptionParser(option_list=option_list))
 
 data_root <- sub("/$", "", opt$data_root)
-full_path <- function(f) file.path(data_root, sub("^\\.\\./data/raster/", "", f))
+full_path <- function(f) {
+  gsub("/{2,}", "/", full_path_raw(f))
+}
+full_path_raw <- function(f) {
+  f <- trimws(f)
+  rel_old <- grepl("^\\.\\./data/raster/", f)
+  has_root <- nzchar(data_root)
+  already <- has_root & startsWith(f, paste0(data_root, "/"))
+  home_like <- grepl("^/?(fh|home|mnt)/", f)
+  ifelse(rel_old, file.path(data_root, sub("^\\.\\./data/raster/", "", f)),
+         ifelse(already, f,
+                ifelse(home_like, paste0("/", sub("^/", "", f)),
+                       ifelse(has_root, file.path(data_root, sub("^/", "", f)), f))))
+}
 
 m <- read_tsv(opt$manifest, col_types = cols(.default = col_character()), na = character())
 need <- c("batch_id", "type", "dataset", "variable", "file", "year", "month", "day", "buffer_m", "stat", "project_albers")

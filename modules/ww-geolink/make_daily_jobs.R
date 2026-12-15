@@ -4,10 +4,24 @@
 suppressPackageStartupMessages({library(dplyr); library(readr); library(stringr); library(jsonlite)})
 
 args <- commandArgs(trailingOnly = TRUE)
-manifest_path <- args[1]; data_root <- sub("/$", "", args[2]); out_path <- args[3]
+manifest_path <- args[1]; out_path <- args[2]
+data_root <- if (length(args) >= 3) sub("/$", "", args[3]) else ""
 
 m <- read_tsv(manifest_path, col_types = cols(.default = col_character()), na = character())
-full_path <- function(f) file.path(data_root, sub("^\\.\\./data/raster/", "", f))
+full_path <- function(f) {
+  gsub("/{2,}", "/", full_path_raw(f))
+}
+full_path_raw <- function(f) {
+  f <- trimws(f)
+  rel_old <- grepl("^\\.\\./data/raster/", f)
+  has_root <- nzchar(data_root)
+  already <- has_root & startsWith(f, paste0(data_root, "/"))
+  home_like <- grepl("^/?(fh|home|mnt)/", f)
+  ifelse(rel_old, file.path(data_root, sub("^\\.\\./data/raster/", "", f)),
+         ifelse(already, f,
+                ifelse(home_like, paste0("/", sub("^/", "", f)),
+                       ifelse(has_root, file.path(data_root, sub("^/", "", f)), f))))
+}
 get_param <- function(p, key) {
   hit <- str_match(p, paste0("(?:^|;)", key, "=([^;]*)"))[, 2]
   hit[!is.na(hit) & hit == "NA"] <- NA
