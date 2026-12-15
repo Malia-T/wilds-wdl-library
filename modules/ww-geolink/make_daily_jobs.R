@@ -13,14 +13,15 @@ full_path <- function(f) {
 }
 full_path_raw <- function(f) {
   f <- trimws(f)
-  rel_old <- grepl("^\\.\\./data/raster/", f)
-  has_root <- nzchar(data_root)
-  already <- has_root & startsWith(f, paste0(data_root, "/"))
+  out <- f
+  rel_old   <- grepl("^\\.\\./data/raster/", f)
   home_like <- grepl("^/?(fh|home|mnt)/", f)
-  ifelse(rel_old, file.path(data_root, sub("^\\.\\./data/raster/", "", f)),
-         ifelse(already, f,
-                ifelse(home_like, paste0("/", sub("^/", "", f)),
-                       ifelse(has_root, file.path(data_root, sub("^/", "", f)), f))))
+  already   <- nzchar(data_root) & startsWith(f, paste0(data_root, "/"))
+  if (nzchar(data_root)) out <- file.path(data_root, sub("^/", "", f))
+  out[home_like] <- paste0("/", sub("^/", "", f[home_like]))
+  out[already]   <- f[already]
+  out[rel_old]   <- file.path(data_root, sub("^\\.\\./data/raster/", "", f[rel_old]))
+  out
 }
 get_param <- function(p, key) {
   hit <- str_match(p, paste0("(?:^|;)", key, "=([^;]*)"))[, 2]
@@ -61,7 +62,7 @@ out <- lapply(seq_len(nrow(jobs)), function(i) {
   j <- jobs[i, ]
   is_echo <- grepl("vector", j$type, ignore.case = TRUE)
   entry <- list(dataset = j$dataset, input_type = if (is_echo) "vector_grid" else "yearly_raster",
-                year = as.integer(j$year), files = j$files[[1]], buffers = j$buffers,
+                year = as.integer(j$year), files = as.list(j$files[[1]]), buffers = j$buffers,
                 stats = j$stats, start_date = j$start_date)
   if (is_echo) entry$template <- echo_template
   entry

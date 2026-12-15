@@ -23,14 +23,15 @@ full_path <- function(f) {
 }
 full_path_raw <- function(f) {
   f <- trimws(f)
-  rel_old <- grepl("^\\.\\./data/raster/", f)
-  has_root <- nzchar(data_root)
-  already <- has_root & startsWith(f, paste0(data_root, "/"))
+  out <- f
+  rel_old   <- grepl("^\\.\\./data/raster/", f)
   home_like <- grepl("^/?(fh|home|mnt)/", f)
-  ifelse(rel_old, file.path(data_root, sub("^\\.\\./data/raster/", "", f)),
-         ifelse(already, f,
-                ifelse(home_like, paste0("/", sub("^/", "", f)),
-                       ifelse(has_root, file.path(data_root, sub("^/", "", f)), f))))
+  already   <- nzchar(data_root) & startsWith(f, paste0(data_root, "/"))
+  if (nzchar(data_root)) out <- file.path(data_root, sub("^/", "", f))
+  out[home_like] <- paste0("/", sub("^/", "", f[home_like]))
+  out[already]   <- f[already]
+  out[rel_old]   <- file.path(data_root, sub("^\\.\\./data/raster/", "", f[rel_old]))
+  out
 }
 
 m <- read_tsv(opt$manifest, col_types = cols(.default = col_character()), na = character())
@@ -52,7 +53,7 @@ batches <- lapply(ids, function(id) {
   slice <- b %>% transmute(file_name = basename(file), dataset, variable, year, month, day, buffer_m, stat, project_albers, col_name)
   slice_path <- normalizePath(file.path(slice_dir, paste0(id, ".tsv")), mustWork = FALSE)
   write_tsv(slice, slice_path, na = "")
-  list(batch_id = id, slice = slice_path, rasters = unique(full_path(b$file)))
+  list(batch_id = id, slice = slice_path, rasters = as.list(unique(full_path(b$file))))
 })
 
 inputs <- list(`exposure_linkage.patient_csv` = opt$patient_csv, `exposure_linkage.raster_batches` = batches)
