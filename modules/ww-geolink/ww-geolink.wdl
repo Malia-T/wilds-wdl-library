@@ -116,10 +116,10 @@ task link_shapefiles {
       }
     ]
 
-    description: "Link shapefiles to points via direct overlay"
+    description: "Link a polygon layer to points via direct overlay"
     url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl"
     outputs: {
-      result_csv: "CSV file with patientID, dataset, variable, raster, year, month, day, buffer_m, value"
+      result_csv: "Long-form CSV file with patientID, dataset, variable, year, month, day, period, stat, buffer_m, value, col_name"
     }
     topic: "any"
     species: "human"
@@ -143,17 +143,40 @@ task link_shapefiles {
   }
   input {
     File points_csv
-    File shapefile
+    File layer
+    String layer_name = ""
+    String fields = ""
+    String rename = ""
+    String dataset = "shp"
     String year = "NA"
-    String output_prefix = "shp_overlay"
-    Int cpu_cores = 1
-    Int memory_gb = 4
+    String multi = "first"
+    Int cpu_cores = 2
+    Int memory_gb = 16
     String docker_image = "getwilds/r-spatial:0.1.0"
   }
    command <<<
     set -eo pipefail
     wget -O  link_shp.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/link_shp.R
+    Rscript link_shp.R \
+      --points "~{points_csv}" \
+      --layer "~{layer}" \
+      ~{if layer_name == "" then "" else "--layer_name '" + layer_name + "'"} \
+      ~{if fields == "" then "" else "--fields '" + fields + "'"} \
+      ~{if rename == "" then "" else "--rename '" + rename + "'"} \
+      --dataset "~{dataset}" \
+      --year "~{year}" \
+      --multi "~{multi}" \
+      --out "shp_overlay.csv"
    >>>
+   output {
+    File result_csv = "shp_overlay.csv"
+  }
+
+  runtime {
+    docker: docker_image
+    cpu: cpu_cores
+    memory: "~{memory_gb} GB"
+  }
 }
 
 task extract_daily_wildfires {
@@ -165,14 +188,14 @@ task extract_daily_wildfires {
       }
     ]
 
-    description: "Link shapefiles to points via direct overlay"
+    description: "Daily wildfire smoke extraction for one dataset and year (ECHO daily GeoPackages or QFED yearly raster)"
     url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl"
     outputs: {
-      result_csv: "CSV file with patientID, dataset, variable, raster, year, month, day, buffer_m, value"
+      result_csv: "CSV file with patientID, dataset, variable, raster, year, month, day, stat, buffer_m, value"
     }
     topic: "any"
     species: "human"
-    operation: "data_overlay"
+    operation: "data_extraction"
     input_sample_required: "points_csv:coordinates:csv,raster_tif:raster_image:geotiff"
     input_sample_optional: "none"
     input_reference_required: "none"
@@ -182,23 +205,64 @@ task extract_daily_wildfires {
   }
 
   parameter_meta {
-
+    points_csv: "CSV file containing patient coordinates (columns: patientID, longitude, latitude)"
+    dataset: "Dataset label, e.g. echo_wfpm25 or qfed_wfpm25"
+    input_type: "vector_grid (ECHO) or yearly_raster (QFED)"
+    year: "Year to process"
+    input_files: "ECHO: the daily .gpkg files for this year. QFED: the yearly raster"
+    template: "ECHO: file defining the grid; pass the same file for every year (default: first input)"
+    buffers: "Comma-separated buffer radii in meters; blank for point only"
+    stats: "Comma-separated buffer statistics"
+    start_date: "First valid date of the dataset (QFED: 2000-04-01); blank if not needed"
   }
 
   input {
-
+    File points_csv
+    String dataset
+    String input_type
+    Int year
+    Array[File] input_files
+    File? template
+    String buffers = ""
+    String stats = "mean,min,max,sd,median,iqr"
+    Boolean point = true
+    String field = "smokePM_pred"
+    Float resolution_m = 10000.0
+    String start_date = ""
+    Boolean use_raster_dates = false
+    Int cpu_cores = 2
+    Int memory_gb = 16
+    String docker_image = "getwilds/r-spatial:0.1.0"
   }
 
   command <<<
-  
+    set -eo pipefail
+    wget -O extract_daily.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/extract_daily.R
+    Rscript extract_daily.R \
+      --points "~{points_csv}" \
+      --dataset "~{dataset}" \
+      --input_type "~{input_type}" \
+      --year ~{year} \
+      --inputs "~{sep=',' input_files}" \
+      ~{"--template '" + template + "'"} \
+      ~{if buffers == "" then "" else "--buffers '" + buffers + "'"} \
+      --stats "~{stats}" \
+      --point ~{if point then "TRUE" else "FALSE"} \
+      --field "~{field}" \
+      --resolution_m ~{resolution_m} \
+      ~{if start_date == "" then "" else "--start_date '" + start_date + "'"} \
+      --use_raster_dates ~{if use_raster_dates then "TRUE" else "FALSE"} \
+      --out "~{dataset}_~{year}.csv"
   >>>
 
   output {
-
+    File result_csv = "~{dataset}_~{year}.csv"
   }
 
   runtime {
-    
+    docker: docker_image
+    cpu: cpu_cores
+    memory: "~{memory_gb} GB"
   }
 }
 
@@ -283,6 +347,66 @@ task compute_wildfire_metrics {
   }
 }
 
+task compute_wui_proportions {
+  meta {
+    author: [
+        {
+            name: "Malia Cortez",
+            email: "mcortez@fredhutch.org"
+        }
+    ]
+    description: "Calculate proportion of each buffer classified as non-WUI, intermix or interface for each census year"
+    url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl"
+    outputs: {
+      result_csv: "Long-format CSV (patientID, dataset, variable, year, month, day, period, stat, buffer_m, value, col_name)"
+    }
+    topic: "any"
+    species: "human"
+    operation: "statistical_calculation"
+    input_sample_required: "daily_extracts:measurement:csv"
+    input_sample_optional: "none"
+    input_reference_required: "none"
+    input_reference_optional: "none"
+    output_sample: "annual_metrics:measurement:csv"
+    output_reference: "none"
+  }
+
+  input {
+    File points_csv
+    File wui
+    String wui_layer = ""
+    String buffers = "2500,5000,10000"
+    String year_cols = "1990=WUIFLAG1990,2000=WUIFLAG2000,2010=WUIFLAG2010,2020=WUIFLAG2020"
+    Int chunk = 5000
+    Int cpu_cores = 2
+    Int memory_gb = 16
+    String docker_image = "getwilds/r-spatial:0.1.0"
+  }
+
+  command <<<
+    set -eo pipefail
+    wget -O compute_wui_prop.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/compute_wui_prop.R
+    Rscript compute_wui_prop.R \
+      --points "~{points_csv}" \
+      --wui "~{wui}" \
+      ~{if wui_layer == "" then "" else "--wui_layer '" + wui_layer + "'"} \
+      --buffers "~{buffers}" \
+      --year_cols "~{year_cols}" \
+      --chunk ~{chunk} \
+      --out "wui_prop.csv"
+  >>>
+
+  output {
+    File result_csv = "wui_prop.csv"
+  }
+
+  runtime {
+    docker: docker_image
+    cpu: cpu_cores
+    memory: "~{memory_gb} GB"
+  }
+}
+
 task summarize_buffer_data {
   meta {
     author: [
@@ -295,6 +419,20 @@ task summarize_buffer_data {
             email: "jlin6@fredhutch.org"
         }
     ]
+    description: "Facility counts within distance of each patient (landfill, hzw, lf_hzw, count, military, microplastics)"
+    url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl"
+    outputs: {
+      result_csv: "Long-format CSV (patientID, dataset, variable, year, month, day, period, stat, buffer_m, value, col_name)"
+    }
+    topic: "any"
+    species: "human"
+    operation: "data_overlay"
+    input_sample_required: "daily_extracts:measurement:csv"
+    input_sample_optional: "none"
+    input_reference_required: "none"
+    input_reference_optional: "none"
+    output_sample: "annual_metrics:measurement:csv"
+    output_reference: "none"
   }
 
   parameter_meta {
@@ -302,19 +440,44 @@ task summarize_buffer_data {
   }
 
   input {
-
+    File points_csv
+    File layer
+    File? layer2
+    File? coast
+    String mode = "landfill"
+    String dists_km = "2,5,10,15,20"
+    String id_field = "REGISTR"
+    String prefix = "n_facs"
+    String dataset = ""
+    Int cpu_cores = 2
+    Int memory_gb = 16
+    String docker_image = "getwilds/r-spatial:0.1.0"
   }
 
   command <<<
-  
+    set -eo pipefail
+    wget -O buffer_summary.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/buffer_summary.R
+    Rscript buffer_summary.R \
+      --points "~{points_csv}" \
+      --layer "~{layer}" \
+      ~{"--layer2 '" + layer2 + "'"} \
+      ~{"--coast '" + coast + "'"} \
+      --mode "~{mode}" \
+      --dists_km "~{dists_km}" \
+      --id_field "~{id_field}" \
+      --prefix "~{prefix}" \
+      ~{if dataset == "" then "" else "--dataset '" + dataset + "'"} \
+      --out "buffer_summary.csv"
   >>>
 
   output {
-
+    File result_csv = "buffer_summary.csv"
   }
 
   runtime {
-
+    docker: docker_image
+    cpu: cpu_cores
+    memory: "~{memory_gb} GB"
   }
 }
 
@@ -331,7 +494,7 @@ task link_airport_data {
       }
     ]
 
-    description: "Link shapefiles to points via direct overlay"
+    description: "Airport counts and fire-event counts within buffers"
     url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl"
     outputs: {
       result_csv: "CSV file with patientID, dataset, variable, raster, year, month, day, buffer_m, value"
@@ -352,19 +515,32 @@ task link_airport_data {
   }
 
   input {
-
+    File points_csv
+    File airports
+    String dists_km = "2,5,10,15,20"
+    Int cpu_cores = 2
+    Int memory_gb = 16
+    String docker_image = "getwilds/r-spatial:0.1.0"
   }
 
   command <<<
-  
+    set -eo pipefail
+    wget -O link_airports.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/link_airports.R
+    Rscript link_airports.R \
+      --points "~{points_csv}" \
+      --airports "~{airports}" \
+      --dists_km "~{dists_km}" \
+      --out "airports.csv"
   >>>
 
   output {
-
+    File result_csv = "airports.csv"
   }
 
   runtime {
-    
+    docker: docker_image
+    cpu: cpu_cores
+    memory: "~{memory_gb} GB"
   }
 }
 
@@ -381,10 +557,10 @@ task link_ses_data {
       }
     ]
 
-    description: "Link shapefiles to points via direct overlay"
+    description: "Neighborhood SES: tract assignment for each boundary vintage and SES values for every period"
     url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl"
     outputs: {
-      result_csv: "CSV file with patientID, dataset, variable, raster, year, month, day, buffer_m, value"
+      result_csv: "Long-format CSV (patientID, dataset, variable, year, month, day, period, stat, buffer_m, value, col_name)"
     }
     topic: "any"
     species: "human"
@@ -402,19 +578,34 @@ task link_ses_data {
   }
 
   input {
-
+    File points_csv
+    File boundaries
+    File ses
+    Int max_snap_m = 500
+    Int cpu_cores = 2
+    Int memory_gb = 16
+    String docker_image = "getwilds/r-spatial:0.1.0"
   }
 
   command <<<
-  
+    set -eo pipefail
+    wget -O link_ses.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/link_ses.R
+    Rscript link_ses.R \
+      --points "~{points_csv}" \
+      --boundaries "~{boundaries}" \
+      --ses "~{ses}" \
+      --max_snap_m ~{max_snap_m} \
+      --out "ses.csv"
   >>>
 
   output {
-
+    File result_csv = "ses.csv"
   }
 
   runtime {
-    
+    docker: docker_image
+    cpu: cpu_cores
+    memory: "~{memory_gb} GB"
   }
 }
 
@@ -424,17 +615,13 @@ task compute_burn_areas {
       {
         name: "Malia Cortez",
         email: "mcortez@fredhutch.org"
-      },
-      {
-        name: "Chloe Lin",
-        email: "jlin6@fredhutch.org"
       }
     ]
 
-    description: "Link shapefiles to points via direct overlay"
+    description: "Monthly burned-area metrics within buffers from MTBS perimeters"
     url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl"
     outputs: {
-      result_csv: "CSV file with patientID, dataset, variable, raster, year, month, day, buffer_m, value"
+      result_csv: "Long-format CSV (patientID, dataset, variable, year, month, day, period, stat, buffer_m, value, col_name)"
     }
     topic: "any"
     species: "human"
@@ -452,19 +639,36 @@ task compute_burn_areas {
   }
 
   input {
-
+    File points_csv
+    File burns
+    String buffers = "10000,20000,50000,75000"
+    String start_month = "2000-01-01"
+    String end_month = "2017-12-31"
+    Int cpu_cores = 2
+    Int memory_gb = 16
+    String docker_image = "getwilds/r-spatial:0.1.0"
   }
 
   command <<<
-  
+    set -eo pipefail
+    wget -O compute_burn_area.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/compute_burn_area.R
+    Rscript compute_burn_area.R \
+      --points "~{points_csv}" \
+      --burns "~{burns}" \
+      --buffers "~{buffers}" \
+      --start_month "~{start_month}" \
+      --end_month "~{end_month}" \
+      --out "burn_area.csv"
   >>>
 
   output {
-
+    File result_csv = "burn_area.csv"
   }
 
   runtime {
-    
+    docker: docker_image
+    cpu: cpu_cores
+    memory: "~{memory_gb} GB"
   }
 }
 
