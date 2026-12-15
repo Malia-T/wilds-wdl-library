@@ -75,6 +75,9 @@ task extract_raster {
     String docker_image = "getwilds/r-spatial:0.1.0"
   }
 
+  String dataset_arg = if dataset == "" then "NA" else dataset
+  String albers_arg = if project_albers then "TRUE" else "FALSE"
+
   String label = if dataset == "" then basename(raster_tif, ".tif") else dataset
   String output_name = "~{output_prefix}_~{label}_~{year}_~{month}_~{day}_buf~{round(buffer_dist)}m.csv"
 
@@ -86,13 +89,13 @@ task extract_raster {
       --raster "~{raster_tif}" \
       --buffer ~{buffer_dist} \
       --fun "~{stat_fun}" \
-      --dataset "~{if dataset == "" then "NA" else dataset}" \
+      --dataset "~{dataset_arg}" \
       --variable "~{variable}" \
       --year "~{year}" \
       --month "~{month}" \
       --day "~{day}" \
       --col_name "~{col_name}" \
-      --albers ~{if project_albers then "TRUE" else "FALSE"} \
+      --albers "~{albers_arg}" \
       --out "~{output_name}"
   >>>
 
@@ -217,15 +220,19 @@ task link_shapefiles {
     Int memory_gb = 16
     String docker_image = "getwilds/r-spatial:0.1.0"
   }
-   command <<<
+  String layer_name_arg = if layer_name == "" then "" else "--layer_name '" + layer_name + "'"
+  String fields_arg = if fields == "" then "" else "--fields '" + fields + "'"
+  String rename_arg = if rename == "" then "" else "--rename '" + rename + "'"
+  
+  command <<<
     set -eo pipefail
     wget -O  link_shp.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/link_shp.R
     Rscript link_shp.R \
       --points "~{points_csv}" \
       --layer "~{layer}" \
-      ~{if layer_name == "" then "" else "--layer_name '" + layer_name + "'"} \
-      ~{if fields == "" then "" else "--fields '" + fields + "'"} \
-      ~{if rename == "" then "" else "--rename '" + rename + "'"} \
+      --layer_name "~{layer_name_arg}" \
+      --fields "~{fields_arg}"  \
+      --rename "~{rename_arg}"  \
       --dataset "~{dataset}" \
       --year "~{year}" \
       --multi "~{multi}" \
@@ -298,6 +305,12 @@ task extract_daily_wildfires {
     String docker_image = "getwilds/r-spatial:0.1.0"
   }
 
+  String template_arg = if defined(template) then "--template '" + select_first([template]) + "'" else ""
+  String buffers_arg = if buffers == "" then "" else "--buffers '" + buffers + "'"
+  String start_arg = if start_date == "" then "" else "--start_date '" + start_date + "'"
+  String point_arg = if point then "TRUE" else "FALSE"
+  String raster_dates_arg = if use_raster_dates then "TRUE" else "FALSE"
+
   command <<<
     set -eo pipefail
     wget -O extract_daily.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/extract_daily.R
@@ -307,14 +320,14 @@ task extract_daily_wildfires {
       --input_type "~{input_type}" \
       --year ~{year} \
       --inputs "~{sep=',' input_files}" \
-      ~{"--template '" + template + "'"} \
-      ~{if buffers == "" then "" else "--buffers '" + buffers + "'"} \
+      --template "~{template_arg}" \
+      --buffers "~{buffers_arg}" \
       --stats "~{stats}" \
-      --point ~{if point then "TRUE" else "FALSE"} \
+      --point "~{point_arg}" \
       --field "~{field}" \
       --resolution_m ~{resolution_m} \
-      ~{if start_date == "" then "" else "--start_date '" + start_date + "'"} \
-      --use_raster_dates ~{if use_raster_dates then "TRUE" else "FALSE"} \
+      --start_arg "~{start_arg}" \
+      --use_raster_dates "~{raster_dates_arg}" \
       --out "~{dataset}_~{year}.csv"
   >>>
 
@@ -446,13 +459,15 @@ task compute_wui_proportions {
     String docker_image = "getwilds/r-spatial:0.1.0"
   }
 
+  String wui_layer_arg = if wui_layer == "" then "" else "--wui_layer '" + wui_layer + "'"
+
   command <<<
     set -eo pipefail
     wget -O compute_wui_prop.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/compute_wui_prop.R
     Rscript compute_wui_prop.R \
       --points "~{points_csv}" \
       --wui "~{wui}" \
-      ~{if wui_layer == "" then "" else "--wui_layer '" + wui_layer + "'"} \
+      --wui_layer "~{wui_layer_arg}" \
       --buffers "~{buffers}" \
       --year_cols "~{year_cols}" \
       --chunk ~{chunk} \
@@ -517,19 +532,23 @@ task summarize_buffer_data {
     String docker_image = "getwilds/r-spatial:0.1.0"
   }
 
+  String layer2_arg = if defined(layer2) then "--layer2 '" + select_first([layer2]) + "'" else ""
+  String coast_arg = if defined(coast) then "--coast '" + select_first([coast]) + "'" else ""
+  String dataset_arg = if dataset == "" then "" else "--dataset '" + dataset + "'"
+
   command <<<
     set -eo pipefail
     wget -O buffer_summary.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/buffer_summary.R
     Rscript buffer_summary.R \
       --points "~{points_csv}" \
       --layer "~{layer}" \
-      ~{"--layer2 '" + layer2 + "'"} \
-      ~{"--coast '" + coast + "'"} \
+      --layer2 "~{layer2_arg}" \
+      --coast "~{coast_arg}" \
       --mode "~{mode}" \
       --dists_km "~{dists_km}" \
       --id_field "~{id_field}" \
       --prefix "~{prefix}" \
-      ~{if dataset == "" then "" else "--dataset '" + dataset + "'"} \
+      --datset "~{dataset_arg}" \
       --out "buffer_summary.csv"
   >>>
 
