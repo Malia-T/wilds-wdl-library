@@ -721,7 +721,6 @@ task join_exposures {
     File patient_base
     Array[File] all_extracts
     File? annual_wf_metrics
-    String repo_ref = "main"
     Int cpu_cores = 1
     Int memory_gb = 8
     String docker_image = "getwilds/r-spatial:0.1.0"
