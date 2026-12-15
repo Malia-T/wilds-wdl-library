@@ -66,7 +66,7 @@ workflow exposure_linkage {
     String? patient_csv_s3
     Array[RasterBatch] raster_batches = []
     Array[DailyJob] daily_jobs = []
-    #String wildfire_dataset_regex = "^(echo|qfed)_wfpm25$"
+    Boolean run_descriptive_stats = true
     File? aws_config
     File? aws_creds
   }
