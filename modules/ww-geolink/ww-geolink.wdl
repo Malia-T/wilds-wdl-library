@@ -107,6 +107,69 @@ task extract_raster {
   }
 }
 
+task extract_raster_batch {
+  meta {
+    author: [
+      {
+        name: "Malia Cortez",
+        email: "mcortez@fredhutch.org"
+      }
+    ]
+
+    description: "Extract values for all rasters, buffers and statistics of one manifest batch in a single run"
+    url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl"
+    outputs: {
+      result_csv: "Long CSV with patientID, dataset, variable, raster, year, month, day, period, stat, buffer_m, value, col_name"
+    }
+    topic: "any"
+    species: "human"
+    operation: "data_extraction"
+    input_sample_required: "points_csv:coordinates:csv,raster_tif:raster_image:geotiff"
+    input_sample_optional: "none"
+    input_reference_required: "none"
+    input_reference_optional: "none"
+    output_sample: "result_csv:measurement:csv"
+    output_reference: "none"
+  }
+
+  parameter_meta {
+    points_csv: "CSV file containing patient coordinates (columns: patientID, longitude, latitude)"
+    batch_id: "Batch label, used in the output file name"
+    slice_tsv: "Manifest rows for this batch (file_name, dataset, variable, year, month, day, buffer_m, stat, project_albers, col_name)"
+    rasters: "All raster files the slice refers to"
+  }
+
+  input {
+    File points_csv
+    String batch_id
+    File slice_tsv
+    Array[File] rasters
+    Int cpu_cores = 2
+    Int memory_gb = 8
+    String docker_image = "getwilds/r-spatial:0.1.0"
+  }
+
+  command <<<
+    set -eo pipefail
+    wget -O extract_batch.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/extract_batch.R
+    Rscript extract_batch.R \
+      --points "~{points_csv}" \
+      --slice "~{slice_tsv}" \
+      --rasters "~{write_lines(rasters)}" \
+      --out "~{batch_id}.csv"
+  >>>
+
+  output {
+    File result_csv = "~{batch_id}.csv"
+  }
+
+  runtime {
+    docker: docker_image
+    cpu: cpu_cores
+    memory: "~{memory_gb} GB"
+  }
+}
+
 task link_shapefiles {
   meta {
     author: [
@@ -738,6 +801,62 @@ task join_exposures {
 
   output {
     File final_dataset = "final_dataset.csv"
+  }
+
+  runtime {
+    docker: docker_image
+    cpu: cpu_cores
+    memory: "~{memory_gb} GB"
+  }
+}
+
+task describe_exposures {
+  meta {
+    author: [
+        {
+            name: "Malia Cortez",
+            email: "mcortez@fredhutch.org"
+        },
+        {
+            name: "Chloe Lin",
+            email: "jlin6@fredhutch.org"
+        }
+    ]
+    description: "Descriptive statistics for every exposure group in the final dataset (Section 2B)"
+    url: "https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/ww-geolink.wdl"
+    outputs: {
+      stats_files: "One CSV per exposure group, plus desc_stats_index.csv"
+    }
+    topic: "any"
+    species: "human"
+    operation: "aggregation"
+    input_sample_required: "patient_base:coordinates:csv,all_extracts:measurement:csv,annual_wf_metrics:measurement:csv"
+    input_sample_optional: "none"
+    input_reference_required: "none"
+    input_reference_optional: "none"
+    output_sample: "final_dataset:measurement:csv"
+    output_reference: "none"
+  }
+
+  parameter_meta {
+    final_dataset: "Final wide exposure dataset from join_exposures"
+  }
+
+  input {
+    File final_dataset
+    Int cpu_cores = 2
+    Int memory_gb = 16
+    String docker_image = "getwilds/r-spatial:0.1.0"
+  }
+
+  command <<<
+    set -eo pipefail
+    wget -O describe.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/describe.R
+    Rscript describe.R --input "~{final_dataset}" --out_dir "result_files"
+  >>>
+
+  output {
+    Array[File] stats_files = glob("result_files/*.csv")
   }
 
   runtime {
