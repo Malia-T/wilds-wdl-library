@@ -1,5 +1,5 @@
 {
-  "exposure_linkage.patient_csv": "/fh/fast/vopham_t/grp/code/fake_patient_diagnoses_with_state.csv",
+  "exposure_linkage.patient_csv": "/fh/fast/vopham_t/grp/CRC/code/fake_patient_diagnoses_with_state.csv",
   "exposure_linkage.raster_batches": [
     {
       "batch_id": "wustl_pm25_2000",
