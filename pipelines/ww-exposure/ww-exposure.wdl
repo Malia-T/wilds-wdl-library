@@ -92,7 +92,7 @@ workflow exposure_linkage {
           points_csv = final_patient_file,
           raster_tif = row.file,
           buffer_dist = row.buffer_m,
-          stat_fun = if row.stat == "" || row.stat == "NA" then "mean",
+          stat_fun = if row.stat == "" || row.stat == "NA" then "mean" else row.stat,
           dataset = row.dataset,
           variable = if row.variable == "" then "NA" else row.variable,
           year = if row.year == "" then "NA" else row.year,
@@ -134,33 +134,22 @@ workflow exposure_linkage {
   }
 
   Array[File] wf_extracts = flatten([select_all(extract_wf.result_csv), extract_daily_wildfires.result_csv])
+  Array[File] other_extracts = select_all(extract_other.result_csv)
+
   # Normalize raster input
   #Array[File] final_rasters = select_first([rasters_local, download_raster.downloaded_file])
-
-  # 3. Parallel extraction: one task per raster per buffer distance, where each raster
-  # has its own list of buffer distances
-  # (zip requires buffer_distances and final_rasters to have the same length)
-  scatter (pair in zip(final_rasters, buffer_distances)) {
-    scatter (dist in pair.right) {
-      call ww_geolink.extract_raster { input:
-          points_csv = final_patient_file,
-          raster_tif = pair.left,
-          buffer_dist = dist
-      }
+  # 5. Annual wildfire metrics only when there are daily smoke extractions
+  
+    if (length(wf_extracts) > 0) {
+    call ww_geolink.compute_wildfire_metrics { input:
+        daily_extracts = wf_extracts
     }
   }
 
-  Array[File] all_extracts = flatten(extract_raster.result_csv)
-
-  # 4. Compute annual wildfire metrics
-  call ww_geolink.compute_wildfire_metrics { input:
-      daily_extracts = all_extracts
-  }
-
-  # 5. Aggregate all fragmented outputs into the final dataset
+  # 6. Aggregate into the final dataset
   call ww_geolink.join_exposures { input:
       patient_base = final_patient_file,
-      all_extracts = all_extracts,
+      all_extracts = other_extracts,
       annual_wf_metrics = compute_wildfire_metrics.annual_metrics
   }
 
