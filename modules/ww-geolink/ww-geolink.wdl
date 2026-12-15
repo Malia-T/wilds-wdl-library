@@ -376,7 +376,7 @@ task compute_wui_proportions {
     File wui
     String wui_layer = ""
     String buffers = "2500,5000,10000"
-    String year_cols = "1990=WUIFLAG1990,2000=WUIFLAG2000,2010=WUIFLAG2010,2020=WUIFLAG2020"
+    String year_cols = "2000=WUIFLAG2000,2010=WUIFLAG2010,2020=WUIFLAG2020"
     Int chunk = 5000
     Int cpu_cores = 2
     Int memory_gb = 16
