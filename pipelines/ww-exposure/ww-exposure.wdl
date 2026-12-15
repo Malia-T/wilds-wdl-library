@@ -54,10 +54,8 @@ workflow exposure_linkage {
   parameter_meta {
     patient_csv: "Local path to patient coordinates CSV (optional if S3 URI provided)"
     patient_csv_s3: "S3 URI of the patient coordinates CSV (optional if local file provided)"
-    #manifest: "Tab-delimited manifest with a header row. Required columns: type, dataset, variable, file, year, month, buffer_m, stat, project_albers"
     raster_batches: "One entry per manifest batch_id: its slice of the manifest and the rasters it needs"
     daily_jobs: "ECHO/QFED daily wildfire extractions, one entry per dataset and year (optional)"
-    #wildfire_dataset_regex: "Manifest rows whose dataset fully matches this regex are daily smoke rasters that feed the annual wildfire metrics"
     run_descriptive_stats: "Run describe.R on the final dataset"
     aws_config: "AWS config file for S3 access"
     aws_creds: "AWS credentials file for S3 access"

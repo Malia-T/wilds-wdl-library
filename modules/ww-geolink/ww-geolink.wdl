@@ -200,9 +200,13 @@ task link_shapefiles {
 
   parameter_meta {
     points_csv: "CSV file containing patient coordinates (columns: patientID, longitude, latitude)"
-    shapefile: "Shapefile for exposure data"
-    year: "Year the shapefile represents; NA if not applicable"
-    output_prefix: "Prefix for the output CSV filename (the raster name and buffer distance are appended)"
+    layer: "Polygon layer to overlay (GeoPackage or zipped shapefile)"
+    layer_name: "Layer name inside the file; blank to use the first layer"
+    fields: "Comma-separated fields to keep; blank for all"
+    rename: "Optional renaming of fields, e.g. old=new,old2=new2"
+    dataset: "Dataset label for the output"
+    year: "Year the layer represents; NA if not applicable"
+    multi: "How to handle points that fall in several polygons (first, etc.)"
     cpu_cores: "Number of CPU cores allocated for the task"
     memory_gb: "Memory allocated for the task in GB"
     docker_image: "Docker image to use for this task"
@@ -230,9 +234,9 @@ task link_shapefiles {
     Rscript link_shp.R \
       --points "~{points_csv}" \
       --layer "~{layer}" \
-      --layer_name "~{layer_name_arg}" \
-      --fields "~{fields_arg}"  \
-      --rename "~{rename_arg}"  \
+      ~{layer_name_arg} \
+      ~{fields_arg}  \
+      ~{rename_arg}  \
       --dataset "~{dataset}" \
       --year "~{year}" \
       --multi "~{multi}" \
@@ -320,13 +324,13 @@ task extract_daily_wildfires {
       --input_type "~{input_type}" \
       --year ~{year} \
       --inputs "~{sep=',' input_files}" \
-      --template "~{template_arg}" \
-      --buffers "~{buffers_arg}" \
+      ~{template_arg} \
+      ~{buffers_arg} \
       --stats "~{stats}" \
       --point "~{point_arg}" \
       --field "~{field}" \
       --resolution_m ~{resolution_m} \
-      --start_arg "~{start_arg}" \
+      ~{start_arg} \
       --use_raster_dates "~{raster_dates_arg}" \
       --out "~{dataset}_~{year}.csv"
   >>>
@@ -548,7 +552,7 @@ task summarize_buffer_data {
       --dists_km "~{dists_km}" \
       --id_field "~{id_field}" \
       --prefix "~{prefix}" \
-      --datset "~{dataset_arg}" \
+      ~{dataset_arg} \
       --out "buffer_summary.csv"
   >>>
 
@@ -808,13 +812,15 @@ task join_exposures {
     String docker_image = "getwilds/r-spatial:0.1.0"
   }
 
+  String annuals_arg = if defined(annual_wf_metrics) then "--annuals '" + select_first([annual_wf_metrics]) + "'" else ""
+
   command <<<
     set -eo pipefail
     wget -O join_all.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/join_all.R
     Rscript join_all.R \
       --base "~{patient_base}" \
       --extracts "~{sep=',' all_extracts}" \
-      ~{"--annuals '" + annual_wf_metrics + "'"} \
+      ~{annuals_arg} \
       --out "final_dataset.csv"
   >>>
 
