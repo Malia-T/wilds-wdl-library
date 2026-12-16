@@ -309,7 +309,6 @@ task extract_daily_wildfires {
     String docker_image = "getwilds/r-spatial:0.1.0"
   }
 
-  String template_arg = if defined(template) then "--template '" + select_first([template]) + "'" else ""
   String buffers_arg = if buffers == "" then "" else "--buffers '" + buffers + "'"
   String start_arg = if start_date == "" then "" else "--start_date '" + start_date + "'"
   String point_arg = if point then "TRUE" else "FALSE"
@@ -324,7 +323,7 @@ task extract_daily_wildfires {
       --input_type "~{input_type}" \
       --year ~{year} \
       --inputs "~{sep=',' input_files}" \
-      ~{template_arg} \
+       ~{"--template '" + template + "'"} \ \
       ~{buffers_arg} \
       --stats "~{stats}" \
       --point "~{point_arg}" \
@@ -536,8 +535,6 @@ task summarize_buffer_data {
     String docker_image = "getwilds/r-spatial:0.1.0"
   }
 
-  String layer2_arg = if defined(layer2) then "--layer2 '" + select_first([layer2]) + "'" else ""
-  String coast_arg = if defined(coast) then "--coast '" + select_first([coast]) + "'" else ""
   String dataset_arg = if dataset == "" then "" else "--dataset '" + dataset + "'"
 
   command <<<
@@ -546,8 +543,8 @@ task summarize_buffer_data {
     Rscript buffer_summary.R \
       --points "~{points_csv}" \
       --layer "~{layer}" \
-      --layer2 "~{layer2_arg}" \
-      --coast "~{coast_arg}" \
+       ~{"--layer2 '" + layer2 + "'"} \
+       ~{"--coast '" + coast + "'"} \
       --mode "~{mode}" \
       --dists_km "~{dists_km}" \
       --id_field "~{id_field}" \
