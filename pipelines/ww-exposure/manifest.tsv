@@ -18035,438 +18035,438 @@ task_id	batch_id	dataset	group	type	variable	region	file	year	month	day	buffer_m
 18034	nonwild_qfed_merra_2017	nonwild_qfed_merra	1_monthly_raster	raster	nonwildfire_pm25	AK + CONUS	/non_wildfire_pm25/QFED_MERRA/non_wildfire_pm25_12_2017.tif	2017	12	NA	50000	mean	FALSE	NA	year 2000 starts in April
 18035	nonwild_qfed_merra_2017	nonwild_qfed_merra	1_monthly_raster	raster	nonwildfire_pm25	AK + CONUS	/non_wildfire_pm25/QFED_MERRA/non_wildfire_pm25_12_2017.tif	2017	12	NA	75000	mean	FALSE	NA	year 2000 starts in April
 18036	nonwild_qfed_merra_2017	nonwild_qfed_merra	1_monthly_raster	raster	nonwildfire_pm25	AK + CONUS	/non_wildfire_pm25/QFED_MERRA/non_wildfire_pm25_12_2017.tif	2017	12	NA	100000	mean	FALSE	NA	year 2000 starts in April
-18037	prism_tmean_conus_2000	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2000.tif	2000	NA	NA	0	NA	FALSE	NA	
-18038	prism_tmean_conus_2000	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2000.tif	2000	NA	NA	1000	mean	FALSE	NA	
-18039	prism_tmean_conus_2000	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2000.tif	2000	NA	NA	5000	mean	FALSE	NA	
-18040	prism_tmean_conus_2000	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2000.tif	2000	NA	NA	10000	mean	FALSE	NA	
-18041	prism_tmean_conus_2001	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2001.tif	2001	NA	NA	0	NA	FALSE	NA	
-18042	prism_tmean_conus_2001	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2001.tif	2001	NA	NA	1000	mean	FALSE	NA	
-18043	prism_tmean_conus_2001	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2001.tif	2001	NA	NA	5000	mean	FALSE	NA	
-18044	prism_tmean_conus_2001	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2001.tif	2001	NA	NA	10000	mean	FALSE	NA	
-18045	prism_tmean_conus_2002	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2002.tif	2002	NA	NA	0	NA	FALSE	NA	
-18046	prism_tmean_conus_2002	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2002.tif	2002	NA	NA	1000	mean	FALSE	NA	
-18047	prism_tmean_conus_2002	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2002.tif	2002	NA	NA	5000	mean	FALSE	NA	
-18048	prism_tmean_conus_2002	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2002.tif	2002	NA	NA	10000	mean	FALSE	NA	
-18049	prism_tmean_conus_2003	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2003.tif	2003	NA	NA	0	NA	FALSE	NA	
-18050	prism_tmean_conus_2003	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2003.tif	2003	NA	NA	1000	mean	FALSE	NA	
-18051	prism_tmean_conus_2003	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2003.tif	2003	NA	NA	5000	mean	FALSE	NA	
-18052	prism_tmean_conus_2003	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2003.tif	2003	NA	NA	10000	mean	FALSE	NA	
-18053	prism_tmean_conus_2004	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2004.tif	2004	NA	NA	0	NA	FALSE	NA	
-18054	prism_tmean_conus_2004	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2004.tif	2004	NA	NA	1000	mean	FALSE	NA	
-18055	prism_tmean_conus_2004	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2004.tif	2004	NA	NA	5000	mean	FALSE	NA	
-18056	prism_tmean_conus_2004	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2004.tif	2004	NA	NA	10000	mean	FALSE	NA	
-18057	prism_tmean_conus_2005	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2005.tif	2005	NA	NA	0	NA	FALSE	NA	
-18058	prism_tmean_conus_2005	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2005.tif	2005	NA	NA	1000	mean	FALSE	NA	
-18059	prism_tmean_conus_2005	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2005.tif	2005	NA	NA	5000	mean	FALSE	NA	
-18060	prism_tmean_conus_2005	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2005.tif	2005	NA	NA	10000	mean	FALSE	NA	
-18061	prism_tmean_conus_2006	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2006.tif	2006	NA	NA	0	NA	FALSE	NA	
-18062	prism_tmean_conus_2006	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2006.tif	2006	NA	NA	1000	mean	FALSE	NA	
-18063	prism_tmean_conus_2006	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2006.tif	2006	NA	NA	5000	mean	FALSE	NA	
-18064	prism_tmean_conus_2006	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2006.tif	2006	NA	NA	10000	mean	FALSE	NA	
-18065	prism_tmean_conus_2007	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2007.tif	2007	NA	NA	0	NA	FALSE	NA	
-18066	prism_tmean_conus_2007	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2007.tif	2007	NA	NA	1000	mean	FALSE	NA	
-18067	prism_tmean_conus_2007	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2007.tif	2007	NA	NA	5000	mean	FALSE	NA	
-18068	prism_tmean_conus_2007	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2007.tif	2007	NA	NA	10000	mean	FALSE	NA	
-18069	prism_tmean_conus_2008	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2008.tif	2008	NA	NA	0	NA	FALSE	NA	
-18070	prism_tmean_conus_2008	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2008.tif	2008	NA	NA	1000	mean	FALSE	NA	
-18071	prism_tmean_conus_2008	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2008.tif	2008	NA	NA	5000	mean	FALSE	NA	
-18072	prism_tmean_conus_2008	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2008.tif	2008	NA	NA	10000	mean	FALSE	NA	
-18073	prism_tmean_conus_2009	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2009.tif	2009	NA	NA	0	NA	FALSE	NA	
-18074	prism_tmean_conus_2009	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2009.tif	2009	NA	NA	1000	mean	FALSE	NA	
-18075	prism_tmean_conus_2009	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2009.tif	2009	NA	NA	5000	mean	FALSE	NA	
-18076	prism_tmean_conus_2009	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2009.tif	2009	NA	NA	10000	mean	FALSE	NA	
-18077	prism_tmean_conus_2010	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2010.tif	2010	NA	NA	0	NA	FALSE	NA	
-18078	prism_tmean_conus_2010	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2010.tif	2010	NA	NA	1000	mean	FALSE	NA	
-18079	prism_tmean_conus_2010	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2010.tif	2010	NA	NA	5000	mean	FALSE	NA	
-18080	prism_tmean_conus_2010	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2010.tif	2010	NA	NA	10000	mean	FALSE	NA	
-18081	prism_tmean_conus_2011	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2011.tif	2011	NA	NA	0	NA	FALSE	NA	
-18082	prism_tmean_conus_2011	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2011.tif	2011	NA	NA	1000	mean	FALSE	NA	
-18083	prism_tmean_conus_2011	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2011.tif	2011	NA	NA	5000	mean	FALSE	NA	
-18084	prism_tmean_conus_2011	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2011.tif	2011	NA	NA	10000	mean	FALSE	NA	
-18085	prism_tmean_conus_2012	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2012.tif	2012	NA	NA	0	NA	FALSE	NA	
-18086	prism_tmean_conus_2012	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2012.tif	2012	NA	NA	1000	mean	FALSE	NA	
-18087	prism_tmean_conus_2012	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2012.tif	2012	NA	NA	5000	mean	FALSE	NA	
-18088	prism_tmean_conus_2012	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2012.tif	2012	NA	NA	10000	mean	FALSE	NA	
-18089	prism_tmean_conus_2013	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2013.tif	2013	NA	NA	0	NA	FALSE	NA	
-18090	prism_tmean_conus_2013	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2013.tif	2013	NA	NA	1000	mean	FALSE	NA	
-18091	prism_tmean_conus_2013	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2013.tif	2013	NA	NA	5000	mean	FALSE	NA	
-18092	prism_tmean_conus_2013	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2013.tif	2013	NA	NA	10000	mean	FALSE	NA	
-18093	prism_tmean_conus_2014	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2014.tif	2014	NA	NA	0	NA	FALSE	NA	
-18094	prism_tmean_conus_2014	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2014.tif	2014	NA	NA	1000	mean	FALSE	NA	
-18095	prism_tmean_conus_2014	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2014.tif	2014	NA	NA	5000	mean	FALSE	NA	
-18096	prism_tmean_conus_2014	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2014.tif	2014	NA	NA	10000	mean	FALSE	NA	
-18097	prism_tmean_conus_2015	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2015.tif	2015	NA	NA	0	NA	FALSE	NA	
-18098	prism_tmean_conus_2015	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2015.tif	2015	NA	NA	1000	mean	FALSE	NA	
-18099	prism_tmean_conus_2015	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2015.tif	2015	NA	NA	5000	mean	FALSE	NA	
-18100	prism_tmean_conus_2015	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2015.tif	2015	NA	NA	10000	mean	FALSE	NA	
-18101	prism_tmean_conus_2016	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2016.tif	2016	NA	NA	0	NA	FALSE	NA	
-18102	prism_tmean_conus_2016	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2016.tif	2016	NA	NA	1000	mean	FALSE	NA	
-18103	prism_tmean_conus_2016	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2016.tif	2016	NA	NA	5000	mean	FALSE	NA	
-18104	prism_tmean_conus_2016	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2016.tif	2016	NA	NA	10000	mean	FALSE	NA	
-18105	prism_tmean_conus_2017	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2017.tif	2017	NA	NA	0	NA	FALSE	NA	
-18106	prism_tmean_conus_2017	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2017.tif	2017	NA	NA	1000	mean	FALSE	NA	
-18107	prism_tmean_conus_2017	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2017.tif	2017	NA	NA	5000	mean	FALSE	NA	
-18108	prism_tmean_conus_2017	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	../data/raster/temperature/Mean/tmean_2017.tif	2017	NA	NA	10000	mean	FALSE	NA	
-18109	uaf_tmean_ak_2000	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2000.tif	2000	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18110	uaf_tmean_ak_2000	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2000.tif	2000	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18111	uaf_tmean_ak_2000	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2000.tif	2000	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18112	uaf_tmean_ak_2000	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2000.tif	2000	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18113	uaf_tmean_ak_2001	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2001.tif	2001	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18114	uaf_tmean_ak_2001	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2001.tif	2001	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18115	uaf_tmean_ak_2001	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2001.tif	2001	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18116	uaf_tmean_ak_2001	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2001.tif	2001	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18117	uaf_tmean_ak_2002	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2002.tif	2002	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18118	uaf_tmean_ak_2002	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2002.tif	2002	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18119	uaf_tmean_ak_2002	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2002.tif	2002	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18120	uaf_tmean_ak_2002	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2002.tif	2002	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18121	uaf_tmean_ak_2003	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2003.tif	2003	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18122	uaf_tmean_ak_2003	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2003.tif	2003	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18123	uaf_tmean_ak_2003	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2003.tif	2003	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18124	uaf_tmean_ak_2003	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2003.tif	2003	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18125	uaf_tmean_ak_2004	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2004.tif	2004	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18126	uaf_tmean_ak_2004	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2004.tif	2004	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18127	uaf_tmean_ak_2004	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2004.tif	2004	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18128	uaf_tmean_ak_2004	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2004.tif	2004	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18129	uaf_tmean_ak_2005	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2005.tif	2005	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18130	uaf_tmean_ak_2005	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2005.tif	2005	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18131	uaf_tmean_ak_2005	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2005.tif	2005	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18132	uaf_tmean_ak_2005	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2005.tif	2005	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18133	uaf_tmean_ak_2006	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2006.tif	2006	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18134	uaf_tmean_ak_2006	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2006.tif	2006	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18135	uaf_tmean_ak_2006	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2006.tif	2006	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18136	uaf_tmean_ak_2006	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2006.tif	2006	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18137	uaf_tmean_ak_2007	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2007.tif	2007	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18138	uaf_tmean_ak_2007	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2007.tif	2007	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18139	uaf_tmean_ak_2007	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2007.tif	2007	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18140	uaf_tmean_ak_2007	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2007.tif	2007	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18141	uaf_tmean_ak_2008	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2008.tif	2008	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18142	uaf_tmean_ak_2008	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2008.tif	2008	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18143	uaf_tmean_ak_2008	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2008.tif	2008	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18144	uaf_tmean_ak_2008	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2008.tif	2008	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18145	uaf_tmean_ak_2009	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2009.tif	2009	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18146	uaf_tmean_ak_2009	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2009.tif	2009	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18147	uaf_tmean_ak_2009	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2009.tif	2009	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18148	uaf_tmean_ak_2009	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2009.tif	2009	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18149	uaf_tmean_ak_2010	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2010.tif	2010	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18150	uaf_tmean_ak_2010	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2010.tif	2010	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18151	uaf_tmean_ak_2010	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2010.tif	2010	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18152	uaf_tmean_ak_2010	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2010.tif	2010	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18153	uaf_tmean_ak_2011	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2011.tif	2011	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18154	uaf_tmean_ak_2011	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2011.tif	2011	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18155	uaf_tmean_ak_2011	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2011.tif	2011	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18156	uaf_tmean_ak_2011	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2011.tif	2011	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18157	uaf_tmean_ak_2012	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2012.tif	2012	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18158	uaf_tmean_ak_2012	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2012.tif	2012	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18159	uaf_tmean_ak_2012	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2012.tif	2012	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18160	uaf_tmean_ak_2012	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2012.tif	2012	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18161	uaf_tmean_ak_2013	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2013.tif	2013	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18162	uaf_tmean_ak_2013	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2013.tif	2013	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18163	uaf_tmean_ak_2013	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2013.tif	2013	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18164	uaf_tmean_ak_2013	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2013.tif	2013	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18165	uaf_tmean_ak_2014	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2014.tif	2014	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18166	uaf_tmean_ak_2014	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2014.tif	2014	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18167	uaf_tmean_ak_2014	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2014.tif	2014	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18168	uaf_tmean_ak_2014	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2014.tif	2014	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18169	uaf_tmean_ak_2015	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2015.tif	2015	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18170	uaf_tmean_ak_2015	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2015.tif	2015	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18171	uaf_tmean_ak_2015	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2015.tif	2015	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18172	uaf_tmean_ak_2015	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2015.tif	2015	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18173	uaf_tmean_ak_2016	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2016.tif	2016	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18174	uaf_tmean_ak_2016	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2016.tif	2016	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18175	uaf_tmean_ak_2016	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2016.tif	2016	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18176	uaf_tmean_ak_2016	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2016.tif	2016	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18177	uaf_tmean_ak_2017	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2017.tif	2017	NA	NA	0	NA	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18178	uaf_tmean_ak_2017	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2017.tif	2017	NA	NA	1000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18179	uaf_tmean_ak_2017	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2017.tif	2017	NA	NA	5000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18180	uaf_tmean_ak_2017	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	../data/raster/temperature/AK/temp_AK_2017.tif	2017	NA	NA	10000	mean	FALSE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
-18181	prism_rh_conus_2000	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2000.tif	2000	NA	NA	0	NA	FALSE	NA	
-18182	prism_rh_conus_2000	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2000.tif	2000	NA	NA	1000	mean	FALSE	NA	
-18183	prism_rh_conus_2000	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2000.tif	2000	NA	NA	5000	mean	FALSE	NA	
-18184	prism_rh_conus_2000	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2000.tif	2000	NA	NA	10000	mean	FALSE	NA	
-18185	prism_rh_conus_2001	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2001.tif	2001	NA	NA	0	NA	FALSE	NA	
-18186	prism_rh_conus_2001	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2001.tif	2001	NA	NA	1000	mean	FALSE	NA	
-18187	prism_rh_conus_2001	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2001.tif	2001	NA	NA	5000	mean	FALSE	NA	
-18188	prism_rh_conus_2001	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2001.tif	2001	NA	NA	10000	mean	FALSE	NA	
-18189	prism_rh_conus_2002	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2002.tif	2002	NA	NA	0	NA	FALSE	NA	
-18190	prism_rh_conus_2002	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2002.tif	2002	NA	NA	1000	mean	FALSE	NA	
-18191	prism_rh_conus_2002	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2002.tif	2002	NA	NA	5000	mean	FALSE	NA	
-18192	prism_rh_conus_2002	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2002.tif	2002	NA	NA	10000	mean	FALSE	NA	
-18193	prism_rh_conus_2003	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2003.tif	2003	NA	NA	0	NA	FALSE	NA	
-18194	prism_rh_conus_2003	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2003.tif	2003	NA	NA	1000	mean	FALSE	NA	
-18195	prism_rh_conus_2003	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2003.tif	2003	NA	NA	5000	mean	FALSE	NA	
-18196	prism_rh_conus_2003	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2003.tif	2003	NA	NA	10000	mean	FALSE	NA	
-18197	prism_rh_conus_2004	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2004.tif	2004	NA	NA	0	NA	FALSE	NA	
-18198	prism_rh_conus_2004	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2004.tif	2004	NA	NA	1000	mean	FALSE	NA	
-18199	prism_rh_conus_2004	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2004.tif	2004	NA	NA	5000	mean	FALSE	NA	
-18200	prism_rh_conus_2004	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2004.tif	2004	NA	NA	10000	mean	FALSE	NA	
-18201	prism_rh_conus_2005	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2005.tif	2005	NA	NA	0	NA	FALSE	NA	
-18202	prism_rh_conus_2005	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2005.tif	2005	NA	NA	1000	mean	FALSE	NA	
-18203	prism_rh_conus_2005	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2005.tif	2005	NA	NA	5000	mean	FALSE	NA	
-18204	prism_rh_conus_2005	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2005.tif	2005	NA	NA	10000	mean	FALSE	NA	
-18205	prism_rh_conus_2006	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2006.tif	2006	NA	NA	0	NA	FALSE	NA	
-18206	prism_rh_conus_2006	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2006.tif	2006	NA	NA	1000	mean	FALSE	NA	
-18207	prism_rh_conus_2006	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2006.tif	2006	NA	NA	5000	mean	FALSE	NA	
-18208	prism_rh_conus_2006	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2006.tif	2006	NA	NA	10000	mean	FALSE	NA	
-18209	prism_rh_conus_2007	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2007.tif	2007	NA	NA	0	NA	FALSE	NA	
-18210	prism_rh_conus_2007	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2007.tif	2007	NA	NA	1000	mean	FALSE	NA	
-18211	prism_rh_conus_2007	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2007.tif	2007	NA	NA	5000	mean	FALSE	NA	
-18212	prism_rh_conus_2007	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2007.tif	2007	NA	NA	10000	mean	FALSE	NA	
-18213	prism_rh_conus_2008	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2008.tif	2008	NA	NA	0	NA	FALSE	NA	
-18214	prism_rh_conus_2008	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2008.tif	2008	NA	NA	1000	mean	FALSE	NA	
-18215	prism_rh_conus_2008	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2008.tif	2008	NA	NA	5000	mean	FALSE	NA	
-18216	prism_rh_conus_2008	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2008.tif	2008	NA	NA	10000	mean	FALSE	NA	
-18217	prism_rh_conus_2009	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2009.tif	2009	NA	NA	0	NA	FALSE	NA	
-18218	prism_rh_conus_2009	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2009.tif	2009	NA	NA	1000	mean	FALSE	NA	
-18219	prism_rh_conus_2009	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2009.tif	2009	NA	NA	5000	mean	FALSE	NA	
-18220	prism_rh_conus_2009	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2009.tif	2009	NA	NA	10000	mean	FALSE	NA	
-18221	prism_rh_conus_2010	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2010.tif	2010	NA	NA	0	NA	FALSE	NA	
-18222	prism_rh_conus_2010	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2010.tif	2010	NA	NA	1000	mean	FALSE	NA	
-18223	prism_rh_conus_2010	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2010.tif	2010	NA	NA	5000	mean	FALSE	NA	
-18224	prism_rh_conus_2010	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2010.tif	2010	NA	NA	10000	mean	FALSE	NA	
-18225	prism_rh_conus_2011	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2011.tif	2011	NA	NA	0	NA	FALSE	NA	
-18226	prism_rh_conus_2011	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2011.tif	2011	NA	NA	1000	mean	FALSE	NA	
-18227	prism_rh_conus_2011	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2011.tif	2011	NA	NA	5000	mean	FALSE	NA	
-18228	prism_rh_conus_2011	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2011.tif	2011	NA	NA	10000	mean	FALSE	NA	
-18229	prism_rh_conus_2012	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2012.tif	2012	NA	NA	0	NA	FALSE	NA	
-18230	prism_rh_conus_2012	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2012.tif	2012	NA	NA	1000	mean	FALSE	NA	
-18231	prism_rh_conus_2012	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2012.tif	2012	NA	NA	5000	mean	FALSE	NA	
-18232	prism_rh_conus_2012	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2012.tif	2012	NA	NA	10000	mean	FALSE	NA	
-18233	prism_rh_conus_2013	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2013.tif	2013	NA	NA	0	NA	FALSE	NA	
-18234	prism_rh_conus_2013	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2013.tif	2013	NA	NA	1000	mean	FALSE	NA	
-18235	prism_rh_conus_2013	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2013.tif	2013	NA	NA	5000	mean	FALSE	NA	
-18236	prism_rh_conus_2013	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2013.tif	2013	NA	NA	10000	mean	FALSE	NA	
-18237	prism_rh_conus_2014	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2014.tif	2014	NA	NA	0	NA	FALSE	NA	
-18238	prism_rh_conus_2014	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2014.tif	2014	NA	NA	1000	mean	FALSE	NA	
-18239	prism_rh_conus_2014	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2014.tif	2014	NA	NA	5000	mean	FALSE	NA	
-18240	prism_rh_conus_2014	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2014.tif	2014	NA	NA	10000	mean	FALSE	NA	
-18241	prism_rh_conus_2015	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2015.tif	2015	NA	NA	0	NA	FALSE	NA	
-18242	prism_rh_conus_2015	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2015.tif	2015	NA	NA	1000	mean	FALSE	NA	
-18243	prism_rh_conus_2015	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2015.tif	2015	NA	NA	5000	mean	FALSE	NA	
-18244	prism_rh_conus_2015	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2015.tif	2015	NA	NA	10000	mean	FALSE	NA	
-18245	prism_rh_conus_2016	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2016.tif	2016	NA	NA	0	NA	FALSE	NA	
-18246	prism_rh_conus_2016	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2016.tif	2016	NA	NA	1000	mean	FALSE	NA	
-18247	prism_rh_conus_2016	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2016.tif	2016	NA	NA	5000	mean	FALSE	NA	
-18248	prism_rh_conus_2016	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2016.tif	2016	NA	NA	10000	mean	FALSE	NA	
-18249	prism_rh_conus_2017	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2017.tif	2017	NA	NA	0	NA	FALSE	NA	
-18250	prism_rh_conus_2017	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2017.tif	2017	NA	NA	1000	mean	FALSE	NA	
-18251	prism_rh_conus_2017	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2017.tif	2017	NA	NA	5000	mean	FALSE	NA	
-18252	prism_rh_conus_2017	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	../data/raster/humidity/CONUS/relative/rhmean_2017.tif	2017	NA	NA	10000	mean	FALSE	NA	
-18253	era5_rh_ak_2000	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2000.tif	2000	NA	NA	0	NA	FALSE	NA	
-18254	era5_rh_ak_2000	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2000.tif	2000	NA	NA	1000	mean	FALSE	NA	
-18255	era5_rh_ak_2000	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2000.tif	2000	NA	NA	5000	mean	FALSE	NA	
-18256	era5_rh_ak_2000	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2000.tif	2000	NA	NA	10000	mean	FALSE	NA	
-18257	era5_rh_ak_2001	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2001.tif	2001	NA	NA	0	NA	FALSE	NA	
-18258	era5_rh_ak_2001	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2001.tif	2001	NA	NA	1000	mean	FALSE	NA	
-18259	era5_rh_ak_2001	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2001.tif	2001	NA	NA	5000	mean	FALSE	NA	
-18260	era5_rh_ak_2001	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2001.tif	2001	NA	NA	10000	mean	FALSE	NA	
-18261	era5_rh_ak_2002	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2002.tif	2002	NA	NA	0	NA	FALSE	NA	
-18262	era5_rh_ak_2002	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2002.tif	2002	NA	NA	1000	mean	FALSE	NA	
-18263	era5_rh_ak_2002	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2002.tif	2002	NA	NA	5000	mean	FALSE	NA	
-18264	era5_rh_ak_2002	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2002.tif	2002	NA	NA	10000	mean	FALSE	NA	
-18265	era5_rh_ak_2003	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2003.tif	2003	NA	NA	0	NA	FALSE	NA	
-18266	era5_rh_ak_2003	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2003.tif	2003	NA	NA	1000	mean	FALSE	NA	
-18267	era5_rh_ak_2003	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2003.tif	2003	NA	NA	5000	mean	FALSE	NA	
-18268	era5_rh_ak_2003	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2003.tif	2003	NA	NA	10000	mean	FALSE	NA	
-18269	era5_rh_ak_2004	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2004.tif	2004	NA	NA	0	NA	FALSE	NA	
-18270	era5_rh_ak_2004	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2004.tif	2004	NA	NA	1000	mean	FALSE	NA	
-18271	era5_rh_ak_2004	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2004.tif	2004	NA	NA	5000	mean	FALSE	NA	
-18272	era5_rh_ak_2004	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2004.tif	2004	NA	NA	10000	mean	FALSE	NA	
-18273	era5_rh_ak_2005	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2005.tif	2005	NA	NA	0	NA	FALSE	NA	
-18274	era5_rh_ak_2005	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2005.tif	2005	NA	NA	1000	mean	FALSE	NA	
-18275	era5_rh_ak_2005	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2005.tif	2005	NA	NA	5000	mean	FALSE	NA	
-18276	era5_rh_ak_2005	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2005.tif	2005	NA	NA	10000	mean	FALSE	NA	
-18277	era5_rh_ak_2006	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2006.tif	2006	NA	NA	0	NA	FALSE	NA	
-18278	era5_rh_ak_2006	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2006.tif	2006	NA	NA	1000	mean	FALSE	NA	
-18279	era5_rh_ak_2006	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2006.tif	2006	NA	NA	5000	mean	FALSE	NA	
-18280	era5_rh_ak_2006	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2006.tif	2006	NA	NA	10000	mean	FALSE	NA	
-18281	era5_rh_ak_2007	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2007.tif	2007	NA	NA	0	NA	FALSE	NA	
-18282	era5_rh_ak_2007	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2007.tif	2007	NA	NA	1000	mean	FALSE	NA	
-18283	era5_rh_ak_2007	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2007.tif	2007	NA	NA	5000	mean	FALSE	NA	
-18284	era5_rh_ak_2007	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2007.tif	2007	NA	NA	10000	mean	FALSE	NA	
-18285	era5_rh_ak_2008	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2008.tif	2008	NA	NA	0	NA	FALSE	NA	
-18286	era5_rh_ak_2008	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2008.tif	2008	NA	NA	1000	mean	FALSE	NA	
-18287	era5_rh_ak_2008	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2008.tif	2008	NA	NA	5000	mean	FALSE	NA	
-18288	era5_rh_ak_2008	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2008.tif	2008	NA	NA	10000	mean	FALSE	NA	
-18289	era5_rh_ak_2009	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2009.tif	2009	NA	NA	0	NA	FALSE	NA	
-18290	era5_rh_ak_2009	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2009.tif	2009	NA	NA	1000	mean	FALSE	NA	
-18291	era5_rh_ak_2009	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2009.tif	2009	NA	NA	5000	mean	FALSE	NA	
-18292	era5_rh_ak_2009	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2009.tif	2009	NA	NA	10000	mean	FALSE	NA	
-18293	era5_rh_ak_2010	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2010.tif	2010	NA	NA	0	NA	FALSE	NA	
-18294	era5_rh_ak_2010	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2010.tif	2010	NA	NA	1000	mean	FALSE	NA	
-18295	era5_rh_ak_2010	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2010.tif	2010	NA	NA	5000	mean	FALSE	NA	
-18296	era5_rh_ak_2010	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2010.tif	2010	NA	NA	10000	mean	FALSE	NA	
-18297	era5_rh_ak_2011	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2011.tif	2011	NA	NA	0	NA	FALSE	NA	
-18298	era5_rh_ak_2011	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2011.tif	2011	NA	NA	1000	mean	FALSE	NA	
-18299	era5_rh_ak_2011	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2011.tif	2011	NA	NA	5000	mean	FALSE	NA	
-18300	era5_rh_ak_2011	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2011.tif	2011	NA	NA	10000	mean	FALSE	NA	
-18301	era5_rh_ak_2012	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2012.tif	2012	NA	NA	0	NA	FALSE	NA	
-18302	era5_rh_ak_2012	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2012.tif	2012	NA	NA	1000	mean	FALSE	NA	
-18303	era5_rh_ak_2012	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2012.tif	2012	NA	NA	5000	mean	FALSE	NA	
-18304	era5_rh_ak_2012	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2012.tif	2012	NA	NA	10000	mean	FALSE	NA	
-18305	era5_rh_ak_2013	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2013.tif	2013	NA	NA	0	NA	FALSE	NA	
-18306	era5_rh_ak_2013	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2013.tif	2013	NA	NA	1000	mean	FALSE	NA	
-18307	era5_rh_ak_2013	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2013.tif	2013	NA	NA	5000	mean	FALSE	NA	
-18308	era5_rh_ak_2013	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2013.tif	2013	NA	NA	10000	mean	FALSE	NA	
-18309	era5_rh_ak_2014	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2014.tif	2014	NA	NA	0	NA	FALSE	NA	
-18310	era5_rh_ak_2014	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2014.tif	2014	NA	NA	1000	mean	FALSE	NA	
-18311	era5_rh_ak_2014	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2014.tif	2014	NA	NA	5000	mean	FALSE	NA	
-18312	era5_rh_ak_2014	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2014.tif	2014	NA	NA	10000	mean	FALSE	NA	
-18313	era5_rh_ak_2015	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2015.tif	2015	NA	NA	0	NA	FALSE	NA	
-18314	era5_rh_ak_2015	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2015.tif	2015	NA	NA	1000	mean	FALSE	NA	
-18315	era5_rh_ak_2015	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2015.tif	2015	NA	NA	5000	mean	FALSE	NA	
-18316	era5_rh_ak_2015	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2015.tif	2015	NA	NA	10000	mean	FALSE	NA	
-18317	era5_rh_ak_2016	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2016.tif	2016	NA	NA	0	NA	FALSE	NA	
-18318	era5_rh_ak_2016	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2016.tif	2016	NA	NA	1000	mean	FALSE	NA	
-18319	era5_rh_ak_2016	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2016.tif	2016	NA	NA	5000	mean	FALSE	NA	
-18320	era5_rh_ak_2016	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2016.tif	2016	NA	NA	10000	mean	FALSE	NA	
-18321	era5_rh_ak_2017	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2017.tif	2017	NA	NA	0	NA	FALSE	NA	
-18322	era5_rh_ak_2017	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2017.tif	2017	NA	NA	1000	mean	FALSE	NA	
-18323	era5_rh_ak_2017	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2017.tif	2017	NA	NA	5000	mean	FALSE	NA	
-18324	era5_rh_ak_2017	era5_rh_ak	2_yearly_raster	raster	rh	AK	../data/raster/humidity/AK/yearly/relative_humidity_AK_2017.tif	2017	NA	NA	10000	mean	FALSE	NA	
-18325	prism_precip_conus_2000	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2000.tif	2000	NA	NA	0	NA	FALSE	NA	
-18326	prism_precip_conus_2000	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2000.tif	2000	NA	NA	1000	mean	FALSE	NA	
-18327	prism_precip_conus_2000	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2000.tif	2000	NA	NA	5000	mean	FALSE	NA	
-18328	prism_precip_conus_2000	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2000.tif	2000	NA	NA	10000	mean	FALSE	NA	
-18329	prism_precip_conus_2001	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2001.tif	2001	NA	NA	0	NA	FALSE	NA	
-18330	prism_precip_conus_2001	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2001.tif	2001	NA	NA	1000	mean	FALSE	NA	
-18331	prism_precip_conus_2001	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2001.tif	2001	NA	NA	5000	mean	FALSE	NA	
-18332	prism_precip_conus_2001	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2001.tif	2001	NA	NA	10000	mean	FALSE	NA	
-18333	prism_precip_conus_2002	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2002.tif	2002	NA	NA	0	NA	FALSE	NA	
-18334	prism_precip_conus_2002	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2002.tif	2002	NA	NA	1000	mean	FALSE	NA	
-18335	prism_precip_conus_2002	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2002.tif	2002	NA	NA	5000	mean	FALSE	NA	
-18336	prism_precip_conus_2002	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2002.tif	2002	NA	NA	10000	mean	FALSE	NA	
-18337	prism_precip_conus_2003	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2003.tif	2003	NA	NA	0	NA	FALSE	NA	
-18338	prism_precip_conus_2003	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2003.tif	2003	NA	NA	1000	mean	FALSE	NA	
-18339	prism_precip_conus_2003	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2003.tif	2003	NA	NA	5000	mean	FALSE	NA	
-18340	prism_precip_conus_2003	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2003.tif	2003	NA	NA	10000	mean	FALSE	NA	
-18341	prism_precip_conus_2004	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2004.tif	2004	NA	NA	0	NA	FALSE	NA	
-18342	prism_precip_conus_2004	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2004.tif	2004	NA	NA	1000	mean	FALSE	NA	
-18343	prism_precip_conus_2004	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2004.tif	2004	NA	NA	5000	mean	FALSE	NA	
-18344	prism_precip_conus_2004	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2004.tif	2004	NA	NA	10000	mean	FALSE	NA	
-18345	prism_precip_conus_2005	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2005.tif	2005	NA	NA	0	NA	FALSE	NA	
-18346	prism_precip_conus_2005	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2005.tif	2005	NA	NA	1000	mean	FALSE	NA	
-18347	prism_precip_conus_2005	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2005.tif	2005	NA	NA	5000	mean	FALSE	NA	
-18348	prism_precip_conus_2005	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2005.tif	2005	NA	NA	10000	mean	FALSE	NA	
-18349	prism_precip_conus_2006	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2006.tif	2006	NA	NA	0	NA	FALSE	NA	
-18350	prism_precip_conus_2006	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2006.tif	2006	NA	NA	1000	mean	FALSE	NA	
-18351	prism_precip_conus_2006	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2006.tif	2006	NA	NA	5000	mean	FALSE	NA	
-18352	prism_precip_conus_2006	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2006.tif	2006	NA	NA	10000	mean	FALSE	NA	
-18353	prism_precip_conus_2007	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2007.tif	2007	NA	NA	0	NA	FALSE	NA	
-18354	prism_precip_conus_2007	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2007.tif	2007	NA	NA	1000	mean	FALSE	NA	
-18355	prism_precip_conus_2007	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2007.tif	2007	NA	NA	5000	mean	FALSE	NA	
-18356	prism_precip_conus_2007	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2007.tif	2007	NA	NA	10000	mean	FALSE	NA	
-18357	prism_precip_conus_2008	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2008.tif	2008	NA	NA	0	NA	FALSE	NA	
-18358	prism_precip_conus_2008	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2008.tif	2008	NA	NA	1000	mean	FALSE	NA	
-18359	prism_precip_conus_2008	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2008.tif	2008	NA	NA	5000	mean	FALSE	NA	
-18360	prism_precip_conus_2008	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2008.tif	2008	NA	NA	10000	mean	FALSE	NA	
-18361	prism_precip_conus_2009	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2009.tif	2009	NA	NA	0	NA	FALSE	NA	
-18362	prism_precip_conus_2009	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2009.tif	2009	NA	NA	1000	mean	FALSE	NA	
-18363	prism_precip_conus_2009	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2009.tif	2009	NA	NA	5000	mean	FALSE	NA	
-18364	prism_precip_conus_2009	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2009.tif	2009	NA	NA	10000	mean	FALSE	NA	
-18365	prism_precip_conus_2010	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2010.tif	2010	NA	NA	0	NA	FALSE	NA	
-18366	prism_precip_conus_2010	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2010.tif	2010	NA	NA	1000	mean	FALSE	NA	
-18367	prism_precip_conus_2010	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2010.tif	2010	NA	NA	5000	mean	FALSE	NA	
-18368	prism_precip_conus_2010	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2010.tif	2010	NA	NA	10000	mean	FALSE	NA	
-18369	prism_precip_conus_2011	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2011.tif	2011	NA	NA	0	NA	FALSE	NA	
-18370	prism_precip_conus_2011	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2011.tif	2011	NA	NA	1000	mean	FALSE	NA	
-18371	prism_precip_conus_2011	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2011.tif	2011	NA	NA	5000	mean	FALSE	NA	
-18372	prism_precip_conus_2011	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2011.tif	2011	NA	NA	10000	mean	FALSE	NA	
-18373	prism_precip_conus_2012	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2012.tif	2012	NA	NA	0	NA	FALSE	NA	
-18374	prism_precip_conus_2012	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2012.tif	2012	NA	NA	1000	mean	FALSE	NA	
-18375	prism_precip_conus_2012	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2012.tif	2012	NA	NA	5000	mean	FALSE	NA	
-18376	prism_precip_conus_2012	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2012.tif	2012	NA	NA	10000	mean	FALSE	NA	
-18377	prism_precip_conus_2013	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2013.tif	2013	NA	NA	0	NA	FALSE	NA	
-18378	prism_precip_conus_2013	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2013.tif	2013	NA	NA	1000	mean	FALSE	NA	
-18379	prism_precip_conus_2013	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2013.tif	2013	NA	NA	5000	mean	FALSE	NA	
-18380	prism_precip_conus_2013	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2013.tif	2013	NA	NA	10000	mean	FALSE	NA	
-18381	prism_precip_conus_2014	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2014.tif	2014	NA	NA	0	NA	FALSE	NA	
-18382	prism_precip_conus_2014	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2014.tif	2014	NA	NA	1000	mean	FALSE	NA	
-18383	prism_precip_conus_2014	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2014.tif	2014	NA	NA	5000	mean	FALSE	NA	
-18384	prism_precip_conus_2014	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2014.tif	2014	NA	NA	10000	mean	FALSE	NA	
-18385	prism_precip_conus_2015	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2015.tif	2015	NA	NA	0	NA	FALSE	NA	
-18386	prism_precip_conus_2015	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2015.tif	2015	NA	NA	1000	mean	FALSE	NA	
-18387	prism_precip_conus_2015	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2015.tif	2015	NA	NA	5000	mean	FALSE	NA	
-18388	prism_precip_conus_2015	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2015.tif	2015	NA	NA	10000	mean	FALSE	NA	
-18389	prism_precip_conus_2016	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2016.tif	2016	NA	NA	0	NA	FALSE	NA	
-18390	prism_precip_conus_2016	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2016.tif	2016	NA	NA	1000	mean	FALSE	NA	
-18391	prism_precip_conus_2016	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2016.tif	2016	NA	NA	5000	mean	FALSE	NA	
-18392	prism_precip_conus_2016	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2016.tif	2016	NA	NA	10000	mean	FALSE	NA	
-18393	prism_precip_conus_2017	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2017.tif	2017	NA	NA	0	NA	FALSE	NA	
-18394	prism_precip_conus_2017	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2017.tif	2017	NA	NA	1000	mean	FALSE	NA	
-18395	prism_precip_conus_2017	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2017.tif	2017	NA	NA	5000	mean	FALSE	NA	
-18396	prism_precip_conus_2017	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	../data/raster/precipitation_CONUS/precip_2017.tif	2017	NA	NA	10000	mean	FALSE	NA	
-18397	uaf_precip_ak_2000	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2000.tif	2000	NA	NA	0	NA	FALSE	NA	
-18398	uaf_precip_ak_2000	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2000.tif	2000	NA	NA	1000	mean	FALSE	NA	
-18399	uaf_precip_ak_2000	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2000.tif	2000	NA	NA	5000	mean	FALSE	NA	
-18400	uaf_precip_ak_2000	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2000.tif	2000	NA	NA	10000	mean	FALSE	NA	
-18401	uaf_precip_ak_2001	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2001.tif	2001	NA	NA	0	NA	FALSE	NA	
-18402	uaf_precip_ak_2001	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2001.tif	2001	NA	NA	1000	mean	FALSE	NA	
-18403	uaf_precip_ak_2001	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2001.tif	2001	NA	NA	5000	mean	FALSE	NA	
-18404	uaf_precip_ak_2001	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2001.tif	2001	NA	NA	10000	mean	FALSE	NA	
-18405	uaf_precip_ak_2002	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2002.tif	2002	NA	NA	0	NA	FALSE	NA	
-18406	uaf_precip_ak_2002	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2002.tif	2002	NA	NA	1000	mean	FALSE	NA	
-18407	uaf_precip_ak_2002	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2002.tif	2002	NA	NA	5000	mean	FALSE	NA	
-18408	uaf_precip_ak_2002	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2002.tif	2002	NA	NA	10000	mean	FALSE	NA	
-18409	uaf_precip_ak_2003	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2003.tif	2003	NA	NA	0	NA	FALSE	NA	
-18410	uaf_precip_ak_2003	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2003.tif	2003	NA	NA	1000	mean	FALSE	NA	
-18411	uaf_precip_ak_2003	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2003.tif	2003	NA	NA	5000	mean	FALSE	NA	
-18412	uaf_precip_ak_2003	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2003.tif	2003	NA	NA	10000	mean	FALSE	NA	
-18413	uaf_precip_ak_2004	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2004.tif	2004	NA	NA	0	NA	FALSE	NA	
-18414	uaf_precip_ak_2004	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2004.tif	2004	NA	NA	1000	mean	FALSE	NA	
-18415	uaf_precip_ak_2004	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2004.tif	2004	NA	NA	5000	mean	FALSE	NA	
-18416	uaf_precip_ak_2004	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2004.tif	2004	NA	NA	10000	mean	FALSE	NA	
-18417	uaf_precip_ak_2005	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2005.tif	2005	NA	NA	0	NA	FALSE	NA	
-18418	uaf_precip_ak_2005	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2005.tif	2005	NA	NA	1000	mean	FALSE	NA	
-18419	uaf_precip_ak_2005	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2005.tif	2005	NA	NA	5000	mean	FALSE	NA	
-18420	uaf_precip_ak_2005	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2005.tif	2005	NA	NA	10000	mean	FALSE	NA	
-18421	uaf_precip_ak_2006	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2006.tif	2006	NA	NA	0	NA	FALSE	NA	
-18422	uaf_precip_ak_2006	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2006.tif	2006	NA	NA	1000	mean	FALSE	NA	
-18423	uaf_precip_ak_2006	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2006.tif	2006	NA	NA	5000	mean	FALSE	NA	
-18424	uaf_precip_ak_2006	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2006.tif	2006	NA	NA	10000	mean	FALSE	NA	
-18425	uaf_precip_ak_2007	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2007.tif	2007	NA	NA	0	NA	FALSE	NA	
-18426	uaf_precip_ak_2007	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2007.tif	2007	NA	NA	1000	mean	FALSE	NA	
-18427	uaf_precip_ak_2007	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2007.tif	2007	NA	NA	5000	mean	FALSE	NA	
-18428	uaf_precip_ak_2007	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2007.tif	2007	NA	NA	10000	mean	FALSE	NA	
-18429	uaf_precip_ak_2008	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2008.tif	2008	NA	NA	0	NA	FALSE	NA	
-18430	uaf_precip_ak_2008	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2008.tif	2008	NA	NA	1000	mean	FALSE	NA	
-18431	uaf_precip_ak_2008	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2008.tif	2008	NA	NA	5000	mean	FALSE	NA	
-18432	uaf_precip_ak_2008	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2008.tif	2008	NA	NA	10000	mean	FALSE	NA	
-18433	uaf_precip_ak_2009	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2009.tif	2009	NA	NA	0	NA	FALSE	NA	
-18434	uaf_precip_ak_2009	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2009.tif	2009	NA	NA	1000	mean	FALSE	NA	
-18435	uaf_precip_ak_2009	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2009.tif	2009	NA	NA	5000	mean	FALSE	NA	
-18436	uaf_precip_ak_2009	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2009.tif	2009	NA	NA	10000	mean	FALSE	NA	
-18437	uaf_precip_ak_2010	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2010.tif	2010	NA	NA	0	NA	FALSE	NA	
-18438	uaf_precip_ak_2010	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2010.tif	2010	NA	NA	1000	mean	FALSE	NA	
-18439	uaf_precip_ak_2010	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2010.tif	2010	NA	NA	5000	mean	FALSE	NA	
-18440	uaf_precip_ak_2010	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2010.tif	2010	NA	NA	10000	mean	FALSE	NA	
-18441	uaf_precip_ak_2011	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2011.tif	2011	NA	NA	0	NA	FALSE	NA	
-18442	uaf_precip_ak_2011	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2011.tif	2011	NA	NA	1000	mean	FALSE	NA	
-18443	uaf_precip_ak_2011	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2011.tif	2011	NA	NA	5000	mean	FALSE	NA	
-18444	uaf_precip_ak_2011	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2011.tif	2011	NA	NA	10000	mean	FALSE	NA	
-18445	uaf_precip_ak_2012	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2012.tif	2012	NA	NA	0	NA	FALSE	NA	
-18446	uaf_precip_ak_2012	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2012.tif	2012	NA	NA	1000	mean	FALSE	NA	
-18447	uaf_precip_ak_2012	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2012.tif	2012	NA	NA	5000	mean	FALSE	NA	
-18448	uaf_precip_ak_2012	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2012.tif	2012	NA	NA	10000	mean	FALSE	NA	
-18449	uaf_precip_ak_2013	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2013.tif	2013	NA	NA	0	NA	FALSE	NA	
-18450	uaf_precip_ak_2013	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2013.tif	2013	NA	NA	1000	mean	FALSE	NA	
-18451	uaf_precip_ak_2013	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2013.tif	2013	NA	NA	5000	mean	FALSE	NA	
-18452	uaf_precip_ak_2013	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2013.tif	2013	NA	NA	10000	mean	FALSE	NA	
-18453	uaf_precip_ak_2014	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2014.tif	2014	NA	NA	0	NA	FALSE	NA	
-18454	uaf_precip_ak_2014	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2014.tif	2014	NA	NA	1000	mean	FALSE	NA	
-18455	uaf_precip_ak_2014	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2014.tif	2014	NA	NA	5000	mean	FALSE	NA	
-18456	uaf_precip_ak_2014	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2014.tif	2014	NA	NA	10000	mean	FALSE	NA	
-18457	uaf_precip_ak_2015	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2015.tif	2015	NA	NA	0	NA	FALSE	NA	
-18458	uaf_precip_ak_2015	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2015.tif	2015	NA	NA	1000	mean	FALSE	NA	
-18459	uaf_precip_ak_2015	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2015.tif	2015	NA	NA	5000	mean	FALSE	NA	
-18460	uaf_precip_ak_2015	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2015.tif	2015	NA	NA	10000	mean	FALSE	NA	
-18461	uaf_precip_ak_2016	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2016.tif	2016	NA	NA	0	NA	FALSE	NA	
-18462	uaf_precip_ak_2016	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2016.tif	2016	NA	NA	1000	mean	FALSE	NA	
-18463	uaf_precip_ak_2016	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2016.tif	2016	NA	NA	5000	mean	FALSE	NA	
-18464	uaf_precip_ak_2016	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2016.tif	2016	NA	NA	10000	mean	FALSE	NA	
-18465	uaf_precip_ak_2017	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2017.tif	2017	NA	NA	0	NA	FALSE	NA	
-18466	uaf_precip_ak_2017	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2017.tif	2017	NA	NA	1000	mean	FALSE	NA	
-18467	uaf_precip_ak_2017	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2017.tif	2017	NA	NA	5000	mean	FALSE	NA	
-18468	uaf_precip_ak_2017	uaf_precip_ak	2_yearly_raster	raster	precip	AK	../data/raster/precipitation/AK/precip_AK_2017.tif	2017	NA	NA	10000	mean	FALSE	NA	
+18037	prism_tmean_conus_2000	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2000.tif	2000	NA	NA	0	NA	FALSE	NA	
+18038	prism_tmean_conus_2000	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2000.tif	2000	NA	NA	1000	mean	FALSE	NA	
+18039	prism_tmean_conus_2000	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2000.tif	2000	NA	NA	5000	mean	FALSE	NA	
+18040	prism_tmean_conus_2000	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2000.tif	2000	NA	NA	10000	mean	FALSE	NA	
+18041	prism_tmean_conus_2001	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2001.tif	2001	NA	NA	0	NA	FALSE	NA	
+18042	prism_tmean_conus_2001	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2001.tif	2001	NA	NA	1000	mean	FALSE	NA	
+18043	prism_tmean_conus_2001	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2001.tif	2001	NA	NA	5000	mean	FALSE	NA	
+18044	prism_tmean_conus_2001	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2001.tif	2001	NA	NA	10000	mean	FALSE	NA	
+18045	prism_tmean_conus_2002	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2002.tif	2002	NA	NA	0	NA	FALSE	NA	
+18046	prism_tmean_conus_2002	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2002.tif	2002	NA	NA	1000	mean	FALSE	NA	
+18047	prism_tmean_conus_2002	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2002.tif	2002	NA	NA	5000	mean	FALSE	NA	
+18048	prism_tmean_conus_2002	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2002.tif	2002	NA	NA	10000	mean	FALSE	NA	
+18049	prism_tmean_conus_2003	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2003.tif	2003	NA	NA	0	NA	FALSE	NA	
+18050	prism_tmean_conus_2003	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2003.tif	2003	NA	NA	1000	mean	FALSE	NA	
+18051	prism_tmean_conus_2003	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2003.tif	2003	NA	NA	5000	mean	FALSE	NA	
+18052	prism_tmean_conus_2003	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2003.tif	2003	NA	NA	10000	mean	FALSE	NA	
+18053	prism_tmean_conus_2004	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2004.tif	2004	NA	NA	0	NA	FALSE	NA	
+18054	prism_tmean_conus_2004	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2004.tif	2004	NA	NA	1000	mean	FALSE	NA	
+18055	prism_tmean_conus_2004	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2004.tif	2004	NA	NA	5000	mean	FALSE	NA	
+18056	prism_tmean_conus_2004	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2004.tif	2004	NA	NA	10000	mean	FALSE	NA	
+18057	prism_tmean_conus_2005	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2005.tif	2005	NA	NA	0	NA	FALSE	NA	
+18058	prism_tmean_conus_2005	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2005.tif	2005	NA	NA	1000	mean	FALSE	NA	
+18059	prism_tmean_conus_2005	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2005.tif	2005	NA	NA	5000	mean	FALSE	NA	
+18060	prism_tmean_conus_2005	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2005.tif	2005	NA	NA	10000	mean	FALSE	NA	
+18061	prism_tmean_conus_2006	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2006.tif	2006	NA	NA	0	NA	FALSE	NA	
+18062	prism_tmean_conus_2006	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2006.tif	2006	NA	NA	1000	mean	FALSE	NA	
+18063	prism_tmean_conus_2006	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2006.tif	2006	NA	NA	5000	mean	FALSE	NA	
+18064	prism_tmean_conus_2006	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2006.tif	2006	NA	NA	10000	mean	FALSE	NA	
+18065	prism_tmean_conus_2007	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2007.tif	2007	NA	NA	0	NA	FALSE	NA	
+18066	prism_tmean_conus_2007	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2007.tif	2007	NA	NA	1000	mean	FALSE	NA	
+18067	prism_tmean_conus_2007	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2007.tif	2007	NA	NA	5000	mean	FALSE	NA	
+18068	prism_tmean_conus_2007	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2007.tif	2007	NA	NA	10000	mean	FALSE	NA	
+18069	prism_tmean_conus_2008	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2008.tif	2008	NA	NA	0	NA	FALSE	NA	
+18070	prism_tmean_conus_2008	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2008.tif	2008	NA	NA	1000	mean	FALSE	NA	
+18071	prism_tmean_conus_2008	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2008.tif	2008	NA	NA	5000	mean	FALSE	NA	
+18072	prism_tmean_conus_2008	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2008.tif	2008	NA	NA	10000	mean	FALSE	NA	
+18073	prism_tmean_conus_2009	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2009.tif	2009	NA	NA	0	NA	FALSE	NA	
+18074	prism_tmean_conus_2009	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2009.tif	2009	NA	NA	1000	mean	FALSE	NA	
+18075	prism_tmean_conus_2009	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2009.tif	2009	NA	NA	5000	mean	FALSE	NA	
+18076	prism_tmean_conus_2009	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2009.tif	2009	NA	NA	10000	mean	FALSE	NA	
+18077	prism_tmean_conus_2010	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2010.tif	2010	NA	NA	0	NA	FALSE	NA	
+18078	prism_tmean_conus_2010	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2010.tif	2010	NA	NA	1000	mean	FALSE	NA	
+18079	prism_tmean_conus_2010	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2010.tif	2010	NA	NA	5000	mean	FALSE	NA	
+18080	prism_tmean_conus_2010	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2010.tif	2010	NA	NA	10000	mean	FALSE	NA	
+18081	prism_tmean_conus_2011	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2011.tif	2011	NA	NA	0	NA	FALSE	NA	
+18082	prism_tmean_conus_2011	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2011.tif	2011	NA	NA	1000	mean	FALSE	NA	
+18083	prism_tmean_conus_2011	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2011.tif	2011	NA	NA	5000	mean	FALSE	NA	
+18084	prism_tmean_conus_2011	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2011.tif	2011	NA	NA	10000	mean	FALSE	NA	
+18085	prism_tmean_conus_2012	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2012.tif	2012	NA	NA	0	NA	FALSE	NA	
+18086	prism_tmean_conus_2012	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2012.tif	2012	NA	NA	1000	mean	FALSE	NA	
+18087	prism_tmean_conus_2012	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2012.tif	2012	NA	NA	5000	mean	FALSE	NA	
+18088	prism_tmean_conus_2012	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2012.tif	2012	NA	NA	10000	mean	FALSE	NA	
+18089	prism_tmean_conus_2013	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2013.tif	2013	NA	NA	0	NA	FALSE	NA	
+18090	prism_tmean_conus_2013	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2013.tif	2013	NA	NA	1000	mean	FALSE	NA	
+18091	prism_tmean_conus_2013	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2013.tif	2013	NA	NA	5000	mean	FALSE	NA	
+18092	prism_tmean_conus_2013	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2013.tif	2013	NA	NA	10000	mean	FALSE	NA	
+18093	prism_tmean_conus_2014	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2014.tif	2014	NA	NA	0	NA	FALSE	NA	
+18094	prism_tmean_conus_2014	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2014.tif	2014	NA	NA	1000	mean	FALSE	NA	
+18095	prism_tmean_conus_2014	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2014.tif	2014	NA	NA	5000	mean	FALSE	NA	
+18096	prism_tmean_conus_2014	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2014.tif	2014	NA	NA	10000	mean	FALSE	NA	
+18097	prism_tmean_conus_2015	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2015.tif	2015	NA	NA	0	NA	FALSE	NA	
+18098	prism_tmean_conus_2015	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2015.tif	2015	NA	NA	1000	mean	FALSE	NA	
+18099	prism_tmean_conus_2015	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2015.tif	2015	NA	NA	5000	mean	FALSE	NA	
+18100	prism_tmean_conus_2015	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2015.tif	2015	NA	NA	10000	mean	FALSE	NA	
+18101	prism_tmean_conus_2016	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2016.tif	2016	NA	NA	0	NA	FALSE	NA	
+18102	prism_tmean_conus_2016	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2016.tif	2016	NA	NA	1000	mean	FALSE	NA	
+18103	prism_tmean_conus_2016	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2016.tif	2016	NA	NA	5000	mean	FALSE	NA	
+18104	prism_tmean_conus_2016	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2016.tif	2016	NA	NA	10000	mean	FALSE	NA	
+18105	prism_tmean_conus_2017	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2017.tif	2017	NA	NA	0	NA	FALSE	NA	
+18106	prism_tmean_conus_2017	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2017.tif	2017	NA	NA	1000	mean	FALSE	NA	
+18107	prism_tmean_conus_2017	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2017.tif	2017	NA	NA	5000	mean	FALSE	NA	
+18108	prism_tmean_conus_2017	prism_tmean_conus	2_yearly_raster	raster	tmean	CONUS	/temperature/Mean/tmean_2017.tif	2017	NA	NA	10000	mean	FALSE	NA	
+18109	uaf_tmean_ak_2000	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2000.tif	2000	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18110	uaf_tmean_ak_2000	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2000.tif	2000	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18111	uaf_tmean_ak_2000	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2000.tif	2000	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18112	uaf_tmean_ak_2000	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2000.tif	2000	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18113	uaf_tmean_ak_2001	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2001.tif	2001	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18114	uaf_tmean_ak_2001	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2001.tif	2001	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18115	uaf_tmean_ak_2001	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2001.tif	2001	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18116	uaf_tmean_ak_2001	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2001.tif	2001	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18117	uaf_tmean_ak_2002	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2002.tif	2002	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18118	uaf_tmean_ak_2002	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2002.tif	2002	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18119	uaf_tmean_ak_2002	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2002.tif	2002	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18120	uaf_tmean_ak_2002	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2002.tif	2002	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18121	uaf_tmean_ak_2003	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2003.tif	2003	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18122	uaf_tmean_ak_2003	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2003.tif	2003	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18123	uaf_tmean_ak_2003	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2003.tif	2003	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18124	uaf_tmean_ak_2003	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2003.tif	2003	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18125	uaf_tmean_ak_2004	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2004.tif	2004	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18126	uaf_tmean_ak_2004	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2004.tif	2004	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18127	uaf_tmean_ak_2004	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2004.tif	2004	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18128	uaf_tmean_ak_2004	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2004.tif	2004	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18129	uaf_tmean_ak_2005	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2005.tif	2005	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18130	uaf_tmean_ak_2005	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2005.tif	2005	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18131	uaf_tmean_ak_2005	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2005.tif	2005	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18132	uaf_tmean_ak_2005	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2005.tif	2005	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18133	uaf_tmean_ak_2006	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2006.tif	2006	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18134	uaf_tmean_ak_2006	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2006.tif	2006	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18135	uaf_tmean_ak_2006	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2006.tif	2006	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18136	uaf_tmean_ak_2006	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2006.tif	2006	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18137	uaf_tmean_ak_2007	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2007.tif	2007	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18138	uaf_tmean_ak_2007	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2007.tif	2007	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18139	uaf_tmean_ak_2007	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2007.tif	2007	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18140	uaf_tmean_ak_2007	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2007.tif	2007	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18141	uaf_tmean_ak_2008	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2008.tif	2008	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18142	uaf_tmean_ak_2008	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2008.tif	2008	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18143	uaf_tmean_ak_2008	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2008.tif	2008	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18144	uaf_tmean_ak_2008	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2008.tif	2008	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18145	uaf_tmean_ak_2009	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2009.tif	2009	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18146	uaf_tmean_ak_2009	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2009.tif	2009	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18147	uaf_tmean_ak_2009	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2009.tif	2009	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18148	uaf_tmean_ak_2009	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2009.tif	2009	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18149	uaf_tmean_ak_2010	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2010.tif	2010	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18150	uaf_tmean_ak_2010	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2010.tif	2010	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18151	uaf_tmean_ak_2010	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2010.tif	2010	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18152	uaf_tmean_ak_2010	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2010.tif	2010	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18153	uaf_tmean_ak_2011	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2011.tif	2011	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18154	uaf_tmean_ak_2011	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2011.tif	2011	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18155	uaf_tmean_ak_2011	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2011.tif	2011	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18156	uaf_tmean_ak_2011	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2011.tif	2011	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18157	uaf_tmean_ak_2012	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2012.tif	2012	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18158	uaf_tmean_ak_2012	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2012.tif	2012	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18159	uaf_tmean_ak_2012	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2012.tif	2012	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18160	uaf_tmean_ak_2012	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2012.tif	2012	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18161	uaf_tmean_ak_2013	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2013.tif	2013	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18162	uaf_tmean_ak_2013	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2013.tif	2013	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18163	uaf_tmean_ak_2013	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2013.tif	2013	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18164	uaf_tmean_ak_2013	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2013.tif	2013	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18165	uaf_tmean_ak_2014	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2014.tif	2014	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18166	uaf_tmean_ak_2014	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2014.tif	2014	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18167	uaf_tmean_ak_2014	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2014.tif	2014	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18168	uaf_tmean_ak_2014	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2014.tif	2014	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18169	uaf_tmean_ak_2015	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2015.tif	2015	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18170	uaf_tmean_ak_2015	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2015.tif	2015	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18171	uaf_tmean_ak_2015	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2015.tif	2015	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18172	uaf_tmean_ak_2015	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2015.tif	2015	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18173	uaf_tmean_ak_2016	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2016.tif	2016	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18174	uaf_tmean_ak_2016	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2016.tif	2016	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18175	uaf_tmean_ak_2016	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2016.tif	2016	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18176	uaf_tmean_ak_2016	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2016.tif	2016	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18177	uaf_tmean_ak_2017	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2017.tif	2017	NA	NA	0	NA	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18178	uaf_tmean_ak_2017	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2017.tif	2017	NA	NA	1000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18179	uaf_tmean_ak_2017	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2017.tif	2017	NA	NA	5000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18180	uaf_tmean_ak_2017	uaf_tmean_ak	2_yearly_raster	raster	tmean	AK	/temperature/AK/temp_AK_2017.tif	2017	NA	NA	10000	mean	TRUE	NA	2000-2006 from historical data; 2007-2017 from projected data (RCP 4.5)
+18181	prism_rh_conus_2000	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2000.tif	2000	NA	NA	0	NA	FALSE	NA	
+18182	prism_rh_conus_2000	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2000.tif	2000	NA	NA	1000	mean	FALSE	NA	
+18183	prism_rh_conus_2000	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2000.tif	2000	NA	NA	5000	mean	FALSE	NA	
+18184	prism_rh_conus_2000	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2000.tif	2000	NA	NA	10000	mean	FALSE	NA	
+18185	prism_rh_conus_2001	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2001.tif	2001	NA	NA	0	NA	FALSE	NA	
+18186	prism_rh_conus_2001	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2001.tif	2001	NA	NA	1000	mean	FALSE	NA	
+18187	prism_rh_conus_2001	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2001.tif	2001	NA	NA	5000	mean	FALSE	NA	
+18188	prism_rh_conus_2001	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2001.tif	2001	NA	NA	10000	mean	FALSE	NA	
+18189	prism_rh_conus_2002	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2002.tif	2002	NA	NA	0	NA	FALSE	NA	
+18190	prism_rh_conus_2002	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2002.tif	2002	NA	NA	1000	mean	FALSE	NA	
+18191	prism_rh_conus_2002	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2002.tif	2002	NA	NA	5000	mean	FALSE	NA	
+18192	prism_rh_conus_2002	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2002.tif	2002	NA	NA	10000	mean	FALSE	NA	
+18193	prism_rh_conus_2003	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2003.tif	2003	NA	NA	0	NA	FALSE	NA	
+18194	prism_rh_conus_2003	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2003.tif	2003	NA	NA	1000	mean	FALSE	NA	
+18195	prism_rh_conus_2003	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2003.tif	2003	NA	NA	5000	mean	FALSE	NA	
+18196	prism_rh_conus_2003	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2003.tif	2003	NA	NA	10000	mean	FALSE	NA	
+18197	prism_rh_conus_2004	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2004.tif	2004	NA	NA	0	NA	FALSE	NA	
+18198	prism_rh_conus_2004	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2004.tif	2004	NA	NA	1000	mean	FALSE	NA	
+18199	prism_rh_conus_2004	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2004.tif	2004	NA	NA	5000	mean	FALSE	NA	
+18200	prism_rh_conus_2004	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2004.tif	2004	NA	NA	10000	mean	FALSE	NA	
+18201	prism_rh_conus_2005	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2005.tif	2005	NA	NA	0	NA	FALSE	NA	
+18202	prism_rh_conus_2005	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2005.tif	2005	NA	NA	1000	mean	FALSE	NA	
+18203	prism_rh_conus_2005	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2005.tif	2005	NA	NA	5000	mean	FALSE	NA	
+18204	prism_rh_conus_2005	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2005.tif	2005	NA	NA	10000	mean	FALSE	NA	
+18205	prism_rh_conus_2006	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2006.tif	2006	NA	NA	0	NA	FALSE	NA	
+18206	prism_rh_conus_2006	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2006.tif	2006	NA	NA	1000	mean	FALSE	NA	
+18207	prism_rh_conus_2006	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2006.tif	2006	NA	NA	5000	mean	FALSE	NA	
+18208	prism_rh_conus_2006	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2006.tif	2006	NA	NA	10000	mean	FALSE	NA	
+18209	prism_rh_conus_2007	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2007.tif	2007	NA	NA	0	NA	FALSE	NA	
+18210	prism_rh_conus_2007	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2007.tif	2007	NA	NA	1000	mean	FALSE	NA	
+18211	prism_rh_conus_2007	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2007.tif	2007	NA	NA	5000	mean	FALSE	NA	
+18212	prism_rh_conus_2007	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2007.tif	2007	NA	NA	10000	mean	FALSE	NA	
+18213	prism_rh_conus_2008	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2008.tif	2008	NA	NA	0	NA	FALSE	NA	
+18214	prism_rh_conus_2008	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2008.tif	2008	NA	NA	1000	mean	FALSE	NA	
+18215	prism_rh_conus_2008	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2008.tif	2008	NA	NA	5000	mean	FALSE	NA	
+18216	prism_rh_conus_2008	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2008.tif	2008	NA	NA	10000	mean	FALSE	NA	
+18217	prism_rh_conus_2009	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2009.tif	2009	NA	NA	0	NA	FALSE	NA	
+18218	prism_rh_conus_2009	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2009.tif	2009	NA	NA	1000	mean	FALSE	NA	
+18219	prism_rh_conus_2009	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2009.tif	2009	NA	NA	5000	mean	FALSE	NA	
+18220	prism_rh_conus_2009	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2009.tif	2009	NA	NA	10000	mean	FALSE	NA	
+18221	prism_rh_conus_2010	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2010.tif	2010	NA	NA	0	NA	FALSE	NA	
+18222	prism_rh_conus_2010	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2010.tif	2010	NA	NA	1000	mean	FALSE	NA	
+18223	prism_rh_conus_2010	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2010.tif	2010	NA	NA	5000	mean	FALSE	NA	
+18224	prism_rh_conus_2010	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2010.tif	2010	NA	NA	10000	mean	FALSE	NA	
+18225	prism_rh_conus_2011	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2011.tif	2011	NA	NA	0	NA	FALSE	NA	
+18226	prism_rh_conus_2011	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2011.tif	2011	NA	NA	1000	mean	FALSE	NA	
+18227	prism_rh_conus_2011	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2011.tif	2011	NA	NA	5000	mean	FALSE	NA	
+18228	prism_rh_conus_2011	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2011.tif	2011	NA	NA	10000	mean	FALSE	NA	
+18229	prism_rh_conus_2012	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2012.tif	2012	NA	NA	0	NA	FALSE	NA	
+18230	prism_rh_conus_2012	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2012.tif	2012	NA	NA	1000	mean	FALSE	NA	
+18231	prism_rh_conus_2012	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2012.tif	2012	NA	NA	5000	mean	FALSE	NA	
+18232	prism_rh_conus_2012	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2012.tif	2012	NA	NA	10000	mean	FALSE	NA	
+18233	prism_rh_conus_2013	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2013.tif	2013	NA	NA	0	NA	FALSE	NA	
+18234	prism_rh_conus_2013	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2013.tif	2013	NA	NA	1000	mean	FALSE	NA	
+18235	prism_rh_conus_2013	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2013.tif	2013	NA	NA	5000	mean	FALSE	NA	
+18236	prism_rh_conus_2013	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2013.tif	2013	NA	NA	10000	mean	FALSE	NA	
+18237	prism_rh_conus_2014	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2014.tif	2014	NA	NA	0	NA	FALSE	NA	
+18238	prism_rh_conus_2014	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2014.tif	2014	NA	NA	1000	mean	FALSE	NA	
+18239	prism_rh_conus_2014	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2014.tif	2014	NA	NA	5000	mean	FALSE	NA	
+18240	prism_rh_conus_2014	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2014.tif	2014	NA	NA	10000	mean	FALSE	NA	
+18241	prism_rh_conus_2015	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2015.tif	2015	NA	NA	0	NA	FALSE	NA	
+18242	prism_rh_conus_2015	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2015.tif	2015	NA	NA	1000	mean	FALSE	NA	
+18243	prism_rh_conus_2015	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2015.tif	2015	NA	NA	5000	mean	FALSE	NA	
+18244	prism_rh_conus_2015	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2015.tif	2015	NA	NA	10000	mean	FALSE	NA	
+18245	prism_rh_conus_2016	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2016.tif	2016	NA	NA	0	NA	FALSE	NA	
+18246	prism_rh_conus_2016	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2016.tif	2016	NA	NA	1000	mean	FALSE	NA	
+18247	prism_rh_conus_2016	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2016.tif	2016	NA	NA	5000	mean	FALSE	NA	
+18248	prism_rh_conus_2016	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2016.tif	2016	NA	NA	10000	mean	FALSE	NA	
+18249	prism_rh_conus_2017	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2017.tif	2017	NA	NA	0	NA	FALSE	NA	
+18250	prism_rh_conus_2017	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2017.tif	2017	NA	NA	1000	mean	FALSE	NA	
+18251	prism_rh_conus_2017	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2017.tif	2017	NA	NA	5000	mean	FALSE	NA	
+18252	prism_rh_conus_2017	prism_rh_conus	2_yearly_raster	raster	rh	CONUS	/humidity/CONUS/relative/rhmean_2017.tif	2017	NA	NA	10000	mean	FALSE	NA	
+18253	era5_rh_ak_2000	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2000.tif	2000	NA	NA	0	NA	TRUE	NA	
+18254	era5_rh_ak_2000	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2000.tif	2000	NA	NA	1000	mean	TRUE	NA	
+18255	era5_rh_ak_2000	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2000.tif	2000	NA	NA	5000	mean	TRUE	NA	
+18256	era5_rh_ak_2000	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2000.tif	2000	NA	NA	10000	mean	TRUE	NA	
+18257	era5_rh_ak_2001	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2001.tif	2001	NA	NA	0	NA	TRUE	NA	
+18258	era5_rh_ak_2001	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2001.tif	2001	NA	NA	1000	mean	TRUE	NA	
+18259	era5_rh_ak_2001	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2001.tif	2001	NA	NA	5000	mean	TRUE	NA	
+18260	era5_rh_ak_2001	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2001.tif	2001	NA	NA	10000	mean	TRUE	NA	
+18261	era5_rh_ak_2002	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2002.tif	2002	NA	NA	0	NA	TRUE	NA	
+18262	era5_rh_ak_2002	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2002.tif	2002	NA	NA	1000	mean	TRUE	NA	
+18263	era5_rh_ak_2002	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2002.tif	2002	NA	NA	5000	mean	TRUE	NA	
+18264	era5_rh_ak_2002	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2002.tif	2002	NA	NA	10000	mean	TRUE	NA	
+18265	era5_rh_ak_2003	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2003.tif	2003	NA	NA	0	NA	TRUE	NA	
+18266	era5_rh_ak_2003	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2003.tif	2003	NA	NA	1000	mean	TRUE	NA	
+18267	era5_rh_ak_2003	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2003.tif	2003	NA	NA	5000	mean	TRUE	NA	
+18268	era5_rh_ak_2003	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2003.tif	2003	NA	NA	10000	mean	TRUE	NA	
+18269	era5_rh_ak_2004	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2004.tif	2004	NA	NA	0	NA	TRUE	NA	
+18270	era5_rh_ak_2004	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2004.tif	2004	NA	NA	1000	mean	TRUE	NA	
+18271	era5_rh_ak_2004	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2004.tif	2004	NA	NA	5000	mean	TRUE	NA	
+18272	era5_rh_ak_2004	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2004.tif	2004	NA	NA	10000	mean	TRUE	NA	
+18273	era5_rh_ak_2005	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2005.tif	2005	NA	NA	0	NA	TRUE	NA	
+18274	era5_rh_ak_2005	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2005.tif	2005	NA	NA	1000	mean	TRUE	NA	
+18275	era5_rh_ak_2005	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2005.tif	2005	NA	NA	5000	mean	TRUE	NA	
+18276	era5_rh_ak_2005	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2005.tif	2005	NA	NA	10000	mean	TRUE	NA	
+18277	era5_rh_ak_2006	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2006.tif	2006	NA	NA	0	NA	TRUE	NA	
+18278	era5_rh_ak_2006	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2006.tif	2006	NA	NA	1000	mean	TRUE	NA	
+18279	era5_rh_ak_2006	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2006.tif	2006	NA	NA	5000	mean	TRUE	NA	
+18280	era5_rh_ak_2006	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2006.tif	2006	NA	NA	10000	mean	TRUE	NA	
+18281	era5_rh_ak_2007	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2007.tif	2007	NA	NA	0	NA	TRUE	NA	
+18282	era5_rh_ak_2007	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2007.tif	2007	NA	NA	1000	mean	TRUE	NA	
+18283	era5_rh_ak_2007	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2007.tif	2007	NA	NA	5000	mean	TRUE	NA	
+18284	era5_rh_ak_2007	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2007.tif	2007	NA	NA	10000	mean	TRUE	NA	
+18285	era5_rh_ak_2008	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2008.tif	2008	NA	NA	0	NA	TRUE	NA	
+18286	era5_rh_ak_2008	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2008.tif	2008	NA	NA	1000	mean	TRUE	NA	
+18287	era5_rh_ak_2008	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2008.tif	2008	NA	NA	5000	mean	TRUE	NA	
+18288	era5_rh_ak_2008	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2008.tif	2008	NA	NA	10000	mean	TRUE	NA	
+18289	era5_rh_ak_2009	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2009.tif	2009	NA	NA	0	NA	TRUE	NA	
+18290	era5_rh_ak_2009	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2009.tif	2009	NA	NA	1000	mean	TRUE	NA	
+18291	era5_rh_ak_2009	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2009.tif	2009	NA	NA	5000	mean	TRUE	NA	
+18292	era5_rh_ak_2009	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2009.tif	2009	NA	NA	10000	mean	TRUE	NA	
+18293	era5_rh_ak_2010	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2010.tif	2010	NA	NA	0	NA	TRUE	NA	
+18294	era5_rh_ak_2010	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2010.tif	2010	NA	NA	1000	mean	TRUE	NA	
+18295	era5_rh_ak_2010	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2010.tif	2010	NA	NA	5000	mean	TRUE	NA	
+18296	era5_rh_ak_2010	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2010.tif	2010	NA	NA	10000	mean	TRUE	NA	
+18297	era5_rh_ak_2011	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2011.tif	2011	NA	NA	0	NA	TRUE	NA	
+18298	era5_rh_ak_2011	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2011.tif	2011	NA	NA	1000	mean	TRUE	NA	
+18299	era5_rh_ak_2011	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2011.tif	2011	NA	NA	5000	mean	TRUE	NA	
+18300	era5_rh_ak_2011	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2011.tif	2011	NA	NA	10000	mean	TRUE	NA	
+18301	era5_rh_ak_2012	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2012.tif	2012	NA	NA	0	NA	TRUE	NA	
+18302	era5_rh_ak_2012	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2012.tif	2012	NA	NA	1000	mean	TRUE	NA	
+18303	era5_rh_ak_2012	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2012.tif	2012	NA	NA	5000	mean	TRUE	NA	
+18304	era5_rh_ak_2012	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2012.tif	2012	NA	NA	10000	mean	TRUE	NA	
+18305	era5_rh_ak_2013	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2013.tif	2013	NA	NA	0	NA	TRUE	NA	
+18306	era5_rh_ak_2013	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2013.tif	2013	NA	NA	1000	mean	TRUE	NA	
+18307	era5_rh_ak_2013	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2013.tif	2013	NA	NA	5000	mean	TRUE	NA	
+18308	era5_rh_ak_2013	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2013.tif	2013	NA	NA	10000	mean	TRUE	NA	
+18309	era5_rh_ak_2014	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2014.tif	2014	NA	NA	0	NA	TRUE	NA	
+18310	era5_rh_ak_2014	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2014.tif	2014	NA	NA	1000	mean	TRUE	NA	
+18311	era5_rh_ak_2014	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2014.tif	2014	NA	NA	5000	mean	TRUE	NA	
+18312	era5_rh_ak_2014	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2014.tif	2014	NA	NA	10000	mean	TRUE	NA	
+18313	era5_rh_ak_2015	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2015.tif	2015	NA	NA	0	NA	TRUE	NA	
+18314	era5_rh_ak_2015	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2015.tif	2015	NA	NA	1000	mean	TRUE	NA	
+18315	era5_rh_ak_2015	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2015.tif	2015	NA	NA	5000	mean	TRUE	NA	
+18316	era5_rh_ak_2015	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2015.tif	2015	NA	NA	10000	mean	TRUE	NA	
+18317	era5_rh_ak_2016	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2016.tif	2016	NA	NA	0	NA	TRUE	NA	
+18318	era5_rh_ak_2016	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2016.tif	2016	NA	NA	1000	mean	TRUE	NA	
+18319	era5_rh_ak_2016	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2016.tif	2016	NA	NA	5000	mean	TRUE	NA	
+18320	era5_rh_ak_2016	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2016.tif	2016	NA	NA	10000	mean	TRUE	NA	
+18321	era5_rh_ak_2017	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2017.tif	2017	NA	NA	0	NA	TRUE	NA	
+18322	era5_rh_ak_2017	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2017.tif	2017	NA	NA	1000	mean	TRUE	NA	
+18323	era5_rh_ak_2017	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2017.tif	2017	NA	NA	5000	mean	TRUE	NA	
+18324	era5_rh_ak_2017	era5_rh_ak	2_yearly_raster	raster	rh	AK	/humidity/AK/yearly/relative_humidity_AK_2017.tif	2017	NA	NA	10000	mean	TRUE	NA	
+18325	prism_precip_conus_2000	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2000.tif	2000	NA	NA	0	NA	FALSE	NA	
+18326	prism_precip_conus_2000	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2000.tif	2000	NA	NA	1000	mean	FALSE	NA	
+18327	prism_precip_conus_2000	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2000.tif	2000	NA	NA	5000	mean	FALSE	NA	
+18328	prism_precip_conus_2000	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2000.tif	2000	NA	NA	10000	mean	FALSE	NA	
+18329	prism_precip_conus_2001	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2001.tif	2001	NA	NA	0	NA	FALSE	NA	
+18330	prism_precip_conus_2001	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2001.tif	2001	NA	NA	1000	mean	FALSE	NA	
+18331	prism_precip_conus_2001	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2001.tif	2001	NA	NA	5000	mean	FALSE	NA	
+18332	prism_precip_conus_2001	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2001.tif	2001	NA	NA	10000	mean	FALSE	NA	
+18333	prism_precip_conus_2002	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2002.tif	2002	NA	NA	0	NA	FALSE	NA	
+18334	prism_precip_conus_2002	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2002.tif	2002	NA	NA	1000	mean	FALSE	NA	
+18335	prism_precip_conus_2002	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2002.tif	2002	NA	NA	5000	mean	FALSE	NA	
+18336	prism_precip_conus_2002	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2002.tif	2002	NA	NA	10000	mean	FALSE	NA	
+18337	prism_precip_conus_2003	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2003.tif	2003	NA	NA	0	NA	FALSE	NA	
+18338	prism_precip_conus_2003	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2003.tif	2003	NA	NA	1000	mean	FALSE	NA	
+18339	prism_precip_conus_2003	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2003.tif	2003	NA	NA	5000	mean	FALSE	NA	
+18340	prism_precip_conus_2003	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2003.tif	2003	NA	NA	10000	mean	FALSE	NA	
+18341	prism_precip_conus_2004	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2004.tif	2004	NA	NA	0	NA	FALSE	NA	
+18342	prism_precip_conus_2004	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2004.tif	2004	NA	NA	1000	mean	FALSE	NA	
+18343	prism_precip_conus_2004	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2004.tif	2004	NA	NA	5000	mean	FALSE	NA	
+18344	prism_precip_conus_2004	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2004.tif	2004	NA	NA	10000	mean	FALSE	NA	
+18345	prism_precip_conus_2005	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2005.tif	2005	NA	NA	0	NA	FALSE	NA	
+18346	prism_precip_conus_2005	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2005.tif	2005	NA	NA	1000	mean	FALSE	NA	
+18347	prism_precip_conus_2005	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2005.tif	2005	NA	NA	5000	mean	FALSE	NA	
+18348	prism_precip_conus_2005	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2005.tif	2005	NA	NA	10000	mean	FALSE	NA	
+18349	prism_precip_conus_2006	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2006.tif	2006	NA	NA	0	NA	FALSE	NA	
+18350	prism_precip_conus_2006	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2006.tif	2006	NA	NA	1000	mean	FALSE	NA	
+18351	prism_precip_conus_2006	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2006.tif	2006	NA	NA	5000	mean	FALSE	NA	
+18352	prism_precip_conus_2006	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2006.tif	2006	NA	NA	10000	mean	FALSE	NA	
+18353	prism_precip_conus_2007	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2007.tif	2007	NA	NA	0	NA	FALSE	NA	
+18354	prism_precip_conus_2007	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2007.tif	2007	NA	NA	1000	mean	FALSE	NA	
+18355	prism_precip_conus_2007	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2007.tif	2007	NA	NA	5000	mean	FALSE	NA	
+18356	prism_precip_conus_2007	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2007.tif	2007	NA	NA	10000	mean	FALSE	NA	
+18357	prism_precip_conus_2008	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2008.tif	2008	NA	NA	0	NA	FALSE	NA	
+18358	prism_precip_conus_2008	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2008.tif	2008	NA	NA	1000	mean	FALSE	NA	
+18359	prism_precip_conus_2008	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2008.tif	2008	NA	NA	5000	mean	FALSE	NA	
+18360	prism_precip_conus_2008	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2008.tif	2008	NA	NA	10000	mean	FALSE	NA	
+18361	prism_precip_conus_2009	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2009.tif	2009	NA	NA	0	NA	FALSE	NA	
+18362	prism_precip_conus_2009	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2009.tif	2009	NA	NA	1000	mean	FALSE	NA	
+18363	prism_precip_conus_2009	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2009.tif	2009	NA	NA	5000	mean	FALSE	NA	
+18364	prism_precip_conus_2009	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2009.tif	2009	NA	NA	10000	mean	FALSE	NA	
+18365	prism_precip_conus_2010	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2010.tif	2010	NA	NA	0	NA	FALSE	NA	
+18366	prism_precip_conus_2010	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2010.tif	2010	NA	NA	1000	mean	FALSE	NA	
+18367	prism_precip_conus_2010	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2010.tif	2010	NA	NA	5000	mean	FALSE	NA	
+18368	prism_precip_conus_2010	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2010.tif	2010	NA	NA	10000	mean	FALSE	NA	
+18369	prism_precip_conus_2011	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2011.tif	2011	NA	NA	0	NA	FALSE	NA	
+18370	prism_precip_conus_2011	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2011.tif	2011	NA	NA	1000	mean	FALSE	NA	
+18371	prism_precip_conus_2011	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2011.tif	2011	NA	NA	5000	mean	FALSE	NA	
+18372	prism_precip_conus_2011	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2011.tif	2011	NA	NA	10000	mean	FALSE	NA	
+18373	prism_precip_conus_2012	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2012.tif	2012	NA	NA	0	NA	FALSE	NA	
+18374	prism_precip_conus_2012	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2012.tif	2012	NA	NA	1000	mean	FALSE	NA	
+18375	prism_precip_conus_2012	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2012.tif	2012	NA	NA	5000	mean	FALSE	NA	
+18376	prism_precip_conus_2012	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2012.tif	2012	NA	NA	10000	mean	FALSE	NA	
+18377	prism_precip_conus_2013	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2013.tif	2013	NA	NA	0	NA	FALSE	NA	
+18378	prism_precip_conus_2013	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2013.tif	2013	NA	NA	1000	mean	FALSE	NA	
+18379	prism_precip_conus_2013	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2013.tif	2013	NA	NA	5000	mean	FALSE	NA	
+18380	prism_precip_conus_2013	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2013.tif	2013	NA	NA	10000	mean	FALSE	NA	
+18381	prism_precip_conus_2014	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2014.tif	2014	NA	NA	0	NA	FALSE	NA	
+18382	prism_precip_conus_2014	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2014.tif	2014	NA	NA	1000	mean	FALSE	NA	
+18383	prism_precip_conus_2014	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2014.tif	2014	NA	NA	5000	mean	FALSE	NA	
+18384	prism_precip_conus_2014	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2014.tif	2014	NA	NA	10000	mean	FALSE	NA	
+18385	prism_precip_conus_2015	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2015.tif	2015	NA	NA	0	NA	FALSE	NA	
+18386	prism_precip_conus_2015	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2015.tif	2015	NA	NA	1000	mean	FALSE	NA	
+18387	prism_precip_conus_2015	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2015.tif	2015	NA	NA	5000	mean	FALSE	NA	
+18388	prism_precip_conus_2015	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2015.tif	2015	NA	NA	10000	mean	FALSE	NA	
+18389	prism_precip_conus_2016	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2016.tif	2016	NA	NA	0	NA	FALSE	NA	
+18390	prism_precip_conus_2016	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2016.tif	2016	NA	NA	1000	mean	FALSE	NA	
+18391	prism_precip_conus_2016	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2016.tif	2016	NA	NA	5000	mean	FALSE	NA	
+18392	prism_precip_conus_2016	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2016.tif	2016	NA	NA	10000	mean	FALSE	NA	
+18393	prism_precip_conus_2017	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2017.tif	2017	NA	NA	0	NA	FALSE	NA	
+18394	prism_precip_conus_2017	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2017.tif	2017	NA	NA	1000	mean	FALSE	NA	
+18395	prism_precip_conus_2017	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2017.tif	2017	NA	NA	5000	mean	FALSE	NA	
+18396	prism_precip_conus_2017	prism_precip_conus	2_yearly_raster	raster	precip	CONUS	/precipitation/CONUS/precip_2017.tif	2017	NA	NA	10000	mean	FALSE	NA	
+18397	uaf_precip_ak_2000	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2000.tif	2000	NA	NA	0	NA	TRUE	NA	
+18398	uaf_precip_ak_2000	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2000.tif	2000	NA	NA	1000	mean	TRUE	NA	
+18399	uaf_precip_ak_2000	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2000.tif	2000	NA	NA	5000	mean	TRUE	NA	
+18400	uaf_precip_ak_2000	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2000.tif	2000	NA	NA	10000	mean	TRUE	NA	
+18401	uaf_precip_ak_2001	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2001.tif	2001	NA	NA	0	NA	TRUE	NA	
+18402	uaf_precip_ak_2001	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2001.tif	2001	NA	NA	1000	mean	TRUE	NA	
+18403	uaf_precip_ak_2001	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2001.tif	2001	NA	NA	5000	mean	TRUE	NA	
+18404	uaf_precip_ak_2001	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2001.tif	2001	NA	NA	10000	mean	TRUE	NA	
+18405	uaf_precip_ak_2002	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2002.tif	2002	NA	NA	0	NA	TRUE	NA	
+18406	uaf_precip_ak_2002	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2002.tif	2002	NA	NA	1000	mean	TRUE	NA	
+18407	uaf_precip_ak_2002	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2002.tif	2002	NA	NA	5000	mean	TRUE	NA	
+18408	uaf_precip_ak_2002	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2002.tif	2002	NA	NA	10000	mean	TRUE	NA	
+18409	uaf_precip_ak_2003	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2003.tif	2003	NA	NA	0	NA	TRUE	NA	
+18410	uaf_precip_ak_2003	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2003.tif	2003	NA	NA	1000	mean	TRUE	NA	
+18411	uaf_precip_ak_2003	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2003.tif	2003	NA	NA	5000	mean	TRUE	NA	
+18412	uaf_precip_ak_2003	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2003.tif	2003	NA	NA	10000	mean	TRUE	NA	
+18413	uaf_precip_ak_2004	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2004.tif	2004	NA	NA	0	NA	TRUE	NA	
+18414	uaf_precip_ak_2004	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2004.tif	2004	NA	NA	1000	mean	TRUE	NA	
+18415	uaf_precip_ak_2004	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2004.tif	2004	NA	NA	5000	mean	TRUE	NA	
+18416	uaf_precip_ak_2004	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2004.tif	2004	NA	NA	10000	mean	TRUE	NA	
+18417	uaf_precip_ak_2005	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2005.tif	2005	NA	NA	0	NA	TRUE	NA	
+18418	uaf_precip_ak_2005	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2005.tif	2005	NA	NA	1000	mean	TRUE	NA	
+18419	uaf_precip_ak_2005	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2005.tif	2005	NA	NA	5000	mean	TRUE	NA	
+18420	uaf_precip_ak_2005	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2005.tif	2005	NA	NA	10000	mean	TRUE	NA	
+18421	uaf_precip_ak_2006	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2006.tif	2006	NA	NA	0	NA	TRUE	NA	
+18422	uaf_precip_ak_2006	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2006.tif	2006	NA	NA	1000	mean	TRUE	NA	
+18423	uaf_precip_ak_2006	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2006.tif	2006	NA	NA	5000	mean	TRUE	NA	
+18424	uaf_precip_ak_2006	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2006.tif	2006	NA	NA	10000	mean	TRUE	NA	
+18425	uaf_precip_ak_2007	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2007.tif	2007	NA	NA	0	NA	TRUE	NA	
+18426	uaf_precip_ak_2007	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2007.tif	2007	NA	NA	1000	mean	TRUE	NA	
+18427	uaf_precip_ak_2007	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2007.tif	2007	NA	NA	5000	mean	TRUE	NA	
+18428	uaf_precip_ak_2007	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2007.tif	2007	NA	NA	10000	mean	TRUE	NA	
+18429	uaf_precip_ak_2008	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2008.tif	2008	NA	NA	0	NA	TRUE	NA	
+18430	uaf_precip_ak_2008	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2008.tif	2008	NA	NA	1000	mean	TRUE	NA	
+18431	uaf_precip_ak_2008	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2008.tif	2008	NA	NA	5000	mean	TRUE	NA	
+18432	uaf_precip_ak_2008	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2008.tif	2008	NA	NA	10000	mean	TRUE	NA	
+18433	uaf_precip_ak_2009	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2009.tif	2009	NA	NA	0	NA	TRUE	NA	
+18434	uaf_precip_ak_2009	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2009.tif	2009	NA	NA	1000	mean	TRUE	NA	
+18435	uaf_precip_ak_2009	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2009.tif	2009	NA	NA	5000	mean	TRUE	NA	
+18436	uaf_precip_ak_2009	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2009.tif	2009	NA	NA	10000	mean	TRUE	NA	
+18437	uaf_precip_ak_2010	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2010.tif	2010	NA	NA	0	NA	TRUE	NA	
+18438	uaf_precip_ak_2010	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2010.tif	2010	NA	NA	1000	mean	TRUE	NA	
+18439	uaf_precip_ak_2010	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2010.tif	2010	NA	NA	5000	mean	TRUE	NA	
+18440	uaf_precip_ak_2010	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2010.tif	2010	NA	NA	10000	mean	TRUE	NA	
+18441	uaf_precip_ak_2011	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2011.tif	2011	NA	NA	0	NA	TRUE	NA	
+18442	uaf_precip_ak_2011	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2011.tif	2011	NA	NA	1000	mean	TRUE	NA	
+18443	uaf_precip_ak_2011	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2011.tif	2011	NA	NA	5000	mean	TRUE	NA	
+18444	uaf_precip_ak_2011	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2011.tif	2011	NA	NA	10000	mean	TRUE	NA	
+18445	uaf_precip_ak_2012	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2012.tif	2012	NA	NA	0	NA	TRUE	NA	
+18446	uaf_precip_ak_2012	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2012.tif	2012	NA	NA	1000	mean	TRUE	NA	
+18447	uaf_precip_ak_2012	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2012.tif	2012	NA	NA	5000	mean	TRUE	NA	
+18448	uaf_precip_ak_2012	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2012.tif	2012	NA	NA	10000	mean	TRUE	NA	
+18449	uaf_precip_ak_2013	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2013.tif	2013	NA	NA	0	NA	TRUE	NA	
+18450	uaf_precip_ak_2013	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2013.tif	2013	NA	NA	1000	mean	TRUE	NA	
+18451	uaf_precip_ak_2013	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2013.tif	2013	NA	NA	5000	mean	TRUE	NA	
+18452	uaf_precip_ak_2013	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2013.tif	2013	NA	NA	10000	mean	TRUE	NA	
+18453	uaf_precip_ak_2014	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2014.tif	2014	NA	NA	0	NA	TRUE	NA	
+18454	uaf_precip_ak_2014	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2014.tif	2014	NA	NA	1000	mean	TRUE	NA	
+18455	uaf_precip_ak_2014	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2014.tif	2014	NA	NA	5000	mean	TRUE	NA	
+18456	uaf_precip_ak_2014	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2014.tif	2014	NA	NA	10000	mean	TRUE	NA	
+18457	uaf_precip_ak_2015	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2015.tif	2015	NA	NA	0	NA	TRUE	NA	
+18458	uaf_precip_ak_2015	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2015.tif	2015	NA	NA	1000	mean	TRUE	NA	
+18459	uaf_precip_ak_2015	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2015.tif	2015	NA	NA	5000	mean	TRUE	NA	
+18460	uaf_precip_ak_2015	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2015.tif	2015	NA	NA	10000	mean	TRUE	NA	
+18461	uaf_precip_ak_2016	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2016.tif	2016	NA	NA	0	NA	TRUE	NA	
+18462	uaf_precip_ak_2016	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2016.tif	2016	NA	NA	1000	mean	TRUE	NA	
+18463	uaf_precip_ak_2016	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2016.tif	2016	NA	NA	5000	mean	TRUE	NA	
+18464	uaf_precip_ak_2016	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2016.tif	2016	NA	NA	10000	mean	TRUE	NA	
+18465	uaf_precip_ak_2017	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2017.tif	2017	NA	NA	0	NA	TRUE	NA	
+18466	uaf_precip_ak_2017	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2017.tif	2017	NA	NA	1000	mean	TRUE	NA	
+18467	uaf_precip_ak_2017	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2017.tif	2017	NA	NA	5000	mean	TRUE	NA	
+18468	uaf_precip_ak_2017	uaf_precip_ak	2_yearly_raster	raster	precip	AK	/precipitation/AK/precip_AK_2017.tif	2017	NA	NA	10000	mean	TRUE	NA	
 18469	echo_wfpm25_2006	echo_wfpm25	3_daily_smoke	daily_vector_grid	wfpm25	CONUS	/wildfire_pm25/ECHO/daily/2006/wildfire_pm25_1_1_2006.gpkg	2006	1	1	0	mean	FALSE	field=smokePM_pred;resolution_m=10000;buffers_m=0|10000|15000|20000;date=2006-01-01	rasterize daily polygons to 10 km template
 18470	echo_wfpm25_2006	echo_wfpm25	3_daily_smoke	daily_vector_grid	wfpm25	CONUS	/wildfire_pm25/ECHO/daily/2006/wildfire_pm25_1_2_2006.gpkg	2006	1	2	0	mean	FALSE	field=smokePM_pred;resolution_m=10000;buffers_m=0|10000|15000|20000;date=2006-01-02	rasterize daily polygons to 10 km template
 18471	echo_wfpm25_2006	echo_wfpm25	3_daily_smoke	daily_vector_grid	wfpm25	CONUS	/wildfire_pm25/ECHO/daily/2006/wildfire_pm25_1_3_2006.gpkg	2006	1	3	0	mean	FALSE	field=smokePM_pred;resolution_m=10000;buffers_m=0|10000|15000|20000;date=2006-01-03	rasterize daily polygons to 10 km template
