@@ -6464,126 +6464,126 @@
       "batch_id": "prism_precip_conus_2000",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2000.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2000.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2000.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2001",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2001.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2001.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2001.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2002",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2002.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2002.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2002.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2003",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2003.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2003.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2003.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2004",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2004.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2004.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2004.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2005",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2005.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2005.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2005.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2006",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2006.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2006.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2006.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2007",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2007.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2007.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2007.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2008",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2008.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2008.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2008.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2009",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2009.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2009.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2009.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2010",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2010.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2010.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2010.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2011",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2011.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2011.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2011.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2012",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2012.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2012.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2012.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2013",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2013.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2013.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2013.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2014",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2014.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2014.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2014.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2015",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2015.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2015.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2015.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2016",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2016.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2016.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2016.tif"
       ]
     },
     {
       "batch_id": "prism_precip_conus_2017",
       "slice": "/fh/fast/vopham_t/grp/CRC/code/inputs_full/slices/prism_precip_conus_2017.tsv",
       "rasters": [
-        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation_CONUS/precip_2017.tif"
+        "/fh/fast/vopham_t/grp/CRC/data/raster/precipitation/CONUS/precip_2017.tif"
       ]
     },
     {
