@@ -323,7 +323,7 @@ task extract_daily_wildfires {
       --input_type "~{input_type}" \
       --year ~{year} \
       --inputs "~{sep=',' input_files}" \
-       ~{"--template '" + template + "'"} \ \
+       ~{"--template '" + template + "'"} \
       ~{buffers_arg} \
       --stats "~{stats}" \
       --point "~{point_arg}" \
@@ -470,7 +470,7 @@ task compute_wui_proportions {
     Rscript compute_wui_prop.R \
       --points "~{points_csv}" \
       --wui "~{wui}" \
-      --wui_layer "~{wui_layer_arg}" \
+      --~{wui_layer_arg} \
       --buffers "~{buffers}" \
       --year_cols "~{year_cols}" \
       --chunk ~{chunk} \
@@ -809,15 +809,13 @@ task join_exposures {
     String docker_image = "getwilds/r-spatial:0.1.0"
   }
 
-  String annuals_arg = if defined(annual_wf_metrics) then "--annuals '" + select_first([annual_wf_metrics]) + "'" else ""
-
   command <<<
     set -eo pipefail
     wget -O join_all.R https://raw.githubusercontent.com/Malia-T/wilds-wdl-library/refs/heads/main/modules/ww-geolink/join_all.R
     Rscript join_all.R \
       --base "~{patient_base}" \
       --extracts "~{sep=',' all_extracts}" \
-      ~{annuals_arg} \
+       ~{"--annuals '" + annual_wf_metrics + "'"} \
       --out "final_dataset.csv"
   >>>
 
