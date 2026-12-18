@@ -24,6 +24,26 @@ struct DailyJob {
   File? template
 }
 
+struct OverlayJob {
+  String dataset
+  File layer
+  String layer_name
+  String rename
+  String year
+  String multi
+}
+
+struct BufferJob {
+  String dataset
+  File layer
+  File? layer2
+  File? coast
+  String mode
+  String dists_km
+  String id_field
+  String prefix
+}
+
 workflow exposure_linkage {
   meta {
     author: [
@@ -56,6 +76,16 @@ workflow exposure_linkage {
     patient_csv_s3: "S3 URI of the patient coordinates CSV (optional if local file provided)"
     raster_batches: "One entry per manifest batch_id: its slice of the manifest and the rasters it needs"
     daily_jobs: "ECHO/QFED daily wildfire extractions, one entry per dataset and year (optional)"
+    overlay_jobs: "Polygon overlays (RUCA, WUI flags, drinking water, hospital access): one entry per layer"
+    buffer_jobs: "Facility counts within distances (landfills, hazardous waste, chrome plating, brownfields, military, microplastics)"
+    wui_file: "WUI block layer for the buffer proportions (optional)"
+    wui_buffers: "Comma-separated WUI buffer radii in meters"
+    burn_file: "Burn perimeter layer for monthly burned area (optional)"
+    burn_buffers: "Comma-separated burn-area buffer radii in meters"
+    airports_file: "Airport layer (optional)"
+    airport_dists_km: "Comma-separated airport distances in km"
+    ses_boundaries: "Census tract boundaries for tract assignment (optional)"
+    ses_table: "Tract SES table, .rds (optional)"
     run_descriptive_stats: "Run describe.R on the final dataset"
     aws_config: "AWS config file for S3 access"
     aws_creds: "AWS credentials file for S3 access"
@@ -66,6 +96,16 @@ workflow exposure_linkage {
     String? patient_csv_s3
     Array[RasterBatch] raster_batches = []
     Array[DailyJob] daily_jobs = []
+    Array[OverlayJob] overlay_jobs = []
+    Array[BufferJob] buffer_jobs = []
+    File? wui_file
+    String wui_buffers = "2500,5000,10000"
+    File? burn_file
+    String burn_buffers = "10000,20000,50000,75000"
+    File? airports_file
+    String airport_dists_km = "2,5,10,15,20"
+    File? ses_boundaries
+    File? ses_table
     Boolean run_descriptive_stats = true
     File? aws_config
     File? aws_creds
@@ -116,10 +156,89 @@ workflow exposure_linkage {
     }
   }
 
+  # 5. Overlay jobs (link shapefiles)
+  scatter (o in overlay_jobs) {
+    call ww_geolink.link_shapefiles { input:
+        points_csv = final_patient_file,
+        layer = o.layer,
+        layer_name = o.layer_name,
+        fields = o.fields,
+        rename = o.rename,
+        dataset = o.dataset,
+        year = o.year,
+        multi = o.multi
+    }
+  }
+
+  # 6. Buffer jobs (n facilities, n microplastics, n military facilities, etc.)
+  scatter (b in buffer_jobs) {
+    call ww_geolink.summarize_buffer_data {
+      input:
+        points_csv = final_patient_file,
+        layer = b.layer,
+        layer2 = b.layer2,
+        coast = b.coast,
+        mode = b.mode,
+        dists_km = b.dists_km,
+        id_field = b.id_field,
+        prefix = b.prefix,
+        dataset = b.dataset
+    }
+  }
+
+  # if WUI file, call WUI proportions task
+  if (defined(wui_file)) {
+    call ww_geolink.compute_wui_proportions {
+      input:
+        points_csv = final_patient_file,
+        wui = select_first([wui_file]),
+        buffers = wui_buffers
+    }
+  }
+
+  # if burn file, call burn areas task
+  if (defined(burn_file)) {
+    call ww_geolink.compute_burn_areas {input:
+        points_csv = final_patient_file,
+        airports = select_first([airports_file]),
+        buffers = burn_buffers
+    }
+  }
+
+  # if airports file, call airports link task
+  if (defined(airports_file)) {
+    call ww_geolink.link_airport_data { input:
+        points_csv = final_patient_file,
+        airports = select_first([airports_file]),
+        dists_km = airport_dists_km
+    }
+  }
+
+  # if ses datasets, call link ses data
+  if (defined(ses_boundaries) && defined(ses_table)) {
+    call ww_geolink.link_ses_data { input:
+        points_csv = final_patient_file,
+        boundaries = select_first([ses_boundaries]),
+        ses = select_first([ses_table])
+    }
+  }
+
+  Array[File] single_extracts = select_all([
+    compute_wui_proportions.result_csv,
+    compute_burn_areas.result_csv,
+    link_airport_data.result_csv,
+    link_ses_data.result_csv
+  ])
+
   # 5. Aggregate into the final dataset
   call ww_geolink.join_exposures { input:
       patient_base = final_patient_file,
-      all_extracts = extract_raster_batch.result_csv,
+      all_extracts = flatten([
+        extract_raster_batch.result_csv,
+        link_shapefiles.result_csv,
+        summarize_buffer_data.result_csv,
+        single_extracts
+      ]),
       annual_wf_metrics = compute_wildfire_metrics.annual_metrics
   }
 
