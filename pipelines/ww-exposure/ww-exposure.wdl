@@ -28,6 +28,7 @@ struct OverlayJob {
   String dataset
   File layer
   String layer_name
+  String fields
   String rename
   String year
   String multi
@@ -234,12 +235,12 @@ workflow exposure_linkage {
   call ww_geolink.join_exposures { input:
       patient_base = final_patient_file,
       all_extracts = flatten([
-        #extract_raster_batch.result_csv,
+        extract_raster_batch.result_csv,
         link_shapefiles.result_csv,
         summarize_buffer_data.result_csv,
         single_extracts
-      ])#,
-      #annual_wf_metrics = compute_wildfire_metrics.annual_metrics
+      ]),
+      annual_wf_metrics = compute_wildfire_metrics.annual_metrics
   }
 
   # 6. Write descriptive statistics
