@@ -471,7 +471,7 @@ task compute_wui_proportions {
     Rscript compute_wui_prop.R \
       --points "~{points_csv}" \
       --wui "~{wui}" \
-      --~{wui_layer_arg} \
+      ~{wui_layer_arg} \
       --buffers "~{buffers}" \
       --year_cols "~{year_cols}" \
       --chunk ~{chunk} \

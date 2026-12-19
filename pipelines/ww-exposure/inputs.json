@@ -11467,7 +11467,7 @@
     },
     {
       "dataset": "pfas_drinking water",
-      "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/drinking_water/ucmr3_ucmr5_boundary.gpkg",
+      "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/drinking water/ucmr3_ucmr5_boundary.gpkg",
       "layer_name": "",
       "fields": "",
       "rename": "",
@@ -11545,10 +11545,10 @@
   ],
   "exposure_linkage.wui_file": "/fh/fast/vopham_t/grp/CRC/data/raster/WUI/block/wui_1990_2020_block.gpkg",
   "exposure_linkage.wui_buffers": "2500,5000,10000",
-  "exposure_linkage.burn_file": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/burn_areas/perimsDD_projected.gpkg",
+  "exposure_linkage.burn_file": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/wildfire burn areas/mtbs_perims_DD_projected.gpkg",
   "exposure_linkage.burn_buffers": "10000,20000,50000,75000",
-  "exposure_linkage.airports_file": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/airport_boundary/final_part139_airport_event_polygon_na.gpkg",
+  "exposure_linkage.airports_file": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/airport/boundary/final_part139airport_event_polygon_na.gpkg",
   "exposure_linkage.airport_dists_km": "2,5,10,15,20",
-  "exposure_linkage.ses_boundaries": "/fh/fast/vopham_t/grp/CRC/data/raster/tract_boundaries_1970_2020.gpkg",
+  "exposure_linkage.ses_boundaries": "/fh/fast/vopham_t/grp/CRC/data/raster/ses/tract_boundaries_1970_2020_albers.gpkg",
   "exposure_linkage.ses_table": "/fh/fast/vopham_t/grp/CRC/data/raster/ses/ses_tract_period_1970_2024.rds"
 }
