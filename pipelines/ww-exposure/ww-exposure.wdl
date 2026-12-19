@@ -135,25 +135,25 @@ workflow exposure_linkage {
 
   # 3. Daily wildfire extractions from ECHO (.gpkg) and QFED (yearly raster)
   scatter (job in daily_jobs) {
-    call ww_geolink.extract_daily_wildfires { 
-      input:
-        points_csv = final_patient_file,
-        dataset = job.dataset,
-        input_type = job.input_type,
-        year = job.year,
-        input_files = job.files,
-        template = job.template,
-        buffers = job.buffers,
-        stats = job.stats,
-        start_date = job.start_date
-    }
+   call ww_geolink.extract_daily_wildfires { 
+     input:
+       points_csv = final_patient_file,
+       dataset = job.dataset,
+       input_type = job.input_type,
+       year = job.year,
+       input_files = job.files,
+       template = job.template,
+       buffers = job.buffers,
+       stats = job.stats,
+       start_date = job.start_date
+   }
   }
 
     # 4. Annual wildfire metrics only when there are daily smoke extractions
-  if (length(daily_jobs) > 0) {
-    call ww_geolink.compute_wildfire_metrics { input:
-        daily_extracts = extract_daily_wildfires.result_csv
-    }
+ if (length(daily_jobs) > 0) {
+   call ww_geolink.compute_wildfire_metrics { input:
+       daily_extracts = extract_daily_wildfires.result_csv
+   }
   }
 
   # 5. Overlay jobs (link shapefiles)
@@ -200,7 +200,7 @@ workflow exposure_linkage {
   if (defined(burn_file)) {
     call ww_geolink.compute_burn_areas {input:
         points_csv = final_patient_file,
-        airports = select_first([airports_file]),
+        burns = select_first([burn_file]),
         buffers = burn_buffers
     }
   }
@@ -234,12 +234,12 @@ workflow exposure_linkage {
   call ww_geolink.join_exposures { input:
       patient_base = final_patient_file,
       all_extracts = flatten([
-        extract_raster_batch.result_csv,
+        #extract_raster_batch.result_csv,
         link_shapefiles.result_csv,
         summarize_buffer_data.result_csv,
         single_extracts
-      ]),
-      annual_wf_metrics = compute_wildfire_metrics.annual_metrics
+      ])#,
+      #annual_wf_metrics = compute_wildfire_metrics.annual_metrics
   }
 
   # 6. Write descriptive statistics

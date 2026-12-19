@@ -224,6 +224,7 @@ task link_shapefiles {
     Int memory_gb = 16
     String docker_image = "getwilds/r-spatial:0.1.0"
   }
+  
   String layer_name_arg = if layer_name == "" then "" else "--layer_name '" + layer_name + "'"
   String fields_arg = if fields == "" then "" else "--fields '" + fields + "'"
   String rename_arg = if rename == "" then "" else "--rename '" + rename + "'"
