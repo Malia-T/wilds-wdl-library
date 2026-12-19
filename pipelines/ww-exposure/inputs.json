@@ -11427,5 +11427,128 @@
       "stats": "mean",
       "start_date": ""
     }
-  ]
+  ],
+  "exposure_linkage.overlay_jobs": [
+    {
+      "dataset": "ruca_2000",
+      "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/urbanicity rurality/ruca_tracts_2000.gpkg",
+      "layer_name": "",
+      "fields": "RUCASC2",
+      "rename": "RUCASC2=ruca1990",
+      "year": "1990",
+      "multi": "first"
+    },
+    {
+      "dataset": "ruca_2010",
+      "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/urbanicity rurality/ruca_tracts_2010.gpkg",
+      "layer_name": "",
+      "fields": "PRUCAC2",
+      "rename": "PRUCAC2=ruca2010",
+      "year": "2010",
+      "multi": "first"
+    },
+    {
+      "dataset": "ruca_2020",
+      "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/urbanicity rurality/ruca_tracts_2020.gpkg",
+      "layer_name": "",
+      "fields": "PrmRUCA",
+      "rename": "PrmRUCA=ruca2020",
+      "year": "2020",
+      "multi": "first"
+    },
+    {
+      "dataset": "wui_flags",
+      "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/WUI/block/wui_1990_2020_block.gpkg",
+      "layer_name": "",
+      "fields": "WUIFLAG2000,WUIFLAG2010,WUIFLAG2020",
+      "rename": "",
+      "year": "NA",
+      "multi": "first"
+    },
+    {
+      "dataset": "pfas_drinking water",
+      "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/drinking_water/ucmr3_ucmr5_boundary.gpkg",
+      "layer_name": "",
+      "fields": "",
+      "rename": "",
+      "year": "NA",
+      "multi": "first"
+    },
+    {
+      "dataset": "hospital_access",
+      "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/hosital/hospital_tracts_albers.gpkg",
+      "layer_name": "",
+      "fields": "COUNT_HOSPITALS",
+      "rename": "",
+      "year": "NA",
+      "multi": "first"
+    }
+  ],
+  "exposure_linkage.buffer_jobs": [
+    {
+      "dataset": "brownfields",
+      "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/brownfields/brownfields.gpkg",
+      "mode": "count",
+      "dists_km": "1,2,5,10",
+      "id_field": "REGISTR",
+      "prefix": "n_bf"
+    },
+    {
+      "dataset": "chrome_plating",
+      "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/chrome platering facilities/chrome_plating_facs.gpkg",
+      "mode": "count",
+      "dists_km": "1,2,3,5,10",
+      "id_field": "REGISTR",
+      "prefix": "n_chrome_facs"
+    },
+    {
+      "dataset": "hazardous_waste",
+      "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/landfill/TRI Hazardous Waste/hazardous_waste_facs.gpkg",
+      "mode": "hzw",
+      "dists_km": "2,5,10,15,20",
+      "id_field": "X1.YEAR",
+      "prefix": "n_facs"
+    },
+    {
+      "dataset": "landfills",
+      "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/landfill/lf_projected.gpkg",
+      "mode": "landfill",
+      "dists_km": "2,5,10,15,20",
+      "id_field": "GHGRP_ID",
+      "prefix": "n_facs"
+    },
+    {
+      "dataset": "landfills_static",
+      "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/landfill/lf_projected.gpkg",
+      "mode": "count",
+      "dists_km": "2,5,10,15,20",
+      "id_field": "GHGRP_ID",
+      "prefix": "n_lf_static"
+    },
+    {
+      "dataset": "microplastics",
+      "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/microplastics/microplastics_proj.gpkg",
+      "mode": "microplastics",
+      "dists_km": "20,25,50,100,150",
+      "id_field": "REGISTR",
+      "prefix": "n_facs",
+      "coast": "/fh/fast/vopham_t/grp/CRC/data/raster/microplastics/coastline.gpkg"
+    },
+    {
+      "dataset": "military",
+      "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/military/mirta_area_projected.gpkg",
+      "mode": "military",
+      "dists_km": "2,5,10,15,20",
+      "id_field": "SDS_ID",
+      "prefix": "n_facs"
+    }
+  ],
+  "exposure_linkage.wui_file": "/fh/fast/vopham_t/grp/CRC/data/raster/WUI/block/wui_1990_2020_block.gpkg",
+  "exposure_linkage.wui_buffers": "2500,5000,10000",
+  "exposure_linkage.burn_file": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/burn_areas/perimsDD_projected.gpkg",
+  "exposure_linkage.burn_buffers": "10000,20000,50000,75000",
+  "exposure_linkage.airports_file": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/airport_boundary/final_part139_airport_event_polygon_na.gpkg",
+  "exposure_linkage.airport_dists_km": "2,5,10,15,20",
+  "exposure_linkage.ses_boundaries": "/fh/fast/vopham_t/grp/CRC/data/raster/tract_boundaries_1970_2020.gpkg",
+  "exposure_linkage.ses_table": "/fh/fast/vopham_t/grp/CRC/data/raster/ses/ses_tract_period_1970_2024.rds"
 }

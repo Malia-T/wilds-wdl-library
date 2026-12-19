@@ -172,18 +172,18 @@ workflow exposure_linkage {
   }
 
   # 6. Buffer jobs (n facilities, n microplastics, n military facilities, etc.)
-  scatter (b in buffer_jobs) {
+  scatter (buf in buffer_jobs) {
     call ww_geolink.summarize_buffer_data {
       input:
         points_csv = final_patient_file,
-        layer = b.layer,
-        layer2 = b.layer2,
-        coast = b.coast,
-        mode = b.mode,
-        dists_km = b.dists_km,
-        id_field = b.id_field,
-        prefix = b.prefix,
-        dataset = b.dataset
+        layer = buf.layer,
+        layer2 = buf.layer2,
+        coast = buf.coast,
+        mode = buf.mode,
+        dists_km = buf.dists_km,
+        id_field = buf.id_field,
+        prefix = buf.prefix,
+        dataset = buf.dataset
     }
   }
 
