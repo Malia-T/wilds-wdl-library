@@ -167,8 +167,8 @@ add("n_microplastics_obs", "^n_mplast_(.+)_(\\d+)km$", c("level", "buffer"), gro
 add("n_capture", "^n_capture_(.+)_(\\d+)km$", c("method", "buffer"), group_vars = "method", space_cols = "method")
 
 # Healthcare access and urbanicity (no year dimension for hospitals)
-add("hospital_access", "^(.+)_hospitals$", "metric", group_vars = "metric")
-add("hospital_bed_access", "^(.+)_hospital_beds$", "metric", group_vars = "metric")
+add("hospital_access", "^(.+)_(?:hospitals|HOSPITALS)$", "metric", group_vars = "metric")
+add("hospital_bed_access", "^(.+)_(?:hospital_beds|HOSPITAL_BEDS)$", "metric", group_vars = "metric")
 add("RUCA", "^ruca_?(\\d{4})$", "year", categorical = TRUE)
 
 # ---- dataset-specific summaries (desc_stats_chrome / _bf / _mili / _lf / _ses / _ucmr / _wide in the original) ----

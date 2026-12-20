@@ -11478,7 +11478,7 @@
       "dataset": "hospital_access",
       "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/hosital/hospital_tracts_albers.gpkg",
       "layer_name": "",
-      "fields": "COUNT_HOSPITALS",
+      "fields": "COUNT_HOSPITALS,DEN_HOSPITALS,ADEN_HOSPITALS,COUNT_HOSPITAL_BEDS,DEN_HOSPITAL_BEDS,ADEN_HOSPITAL_BEDS",
       "rename": "",
       "year": "NA",
       "multi": "first"
@@ -11514,7 +11514,7 @@
       "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/landfill/lf_projected.gpkg",
       "mode": "landfill",
       "dists_km": "2,5,10,15,20",
-      "id_field": "GHGRP_ID",
+      "id_field": "GHGRPID",
       "prefix": "n_facs"
     },
     {
@@ -11522,7 +11522,7 @@
       "layer": "/fh/fast/vopham_t/grp/CRC/data/raster/PFAS/landfill/lf_projected.gpkg",
       "mode": "count",
       "dists_km": "2,5,10,15,20",
-      "id_field": "GHGRP_ID",
+      "id_field": "GHGRPID",
       "prefix": "n_lf_static"
     },
     {
