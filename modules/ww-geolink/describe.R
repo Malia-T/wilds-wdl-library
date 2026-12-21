@@ -302,7 +302,13 @@ if (!isTRUE(opt$skip_special)) {
              airport = function() special_airport(opt$out_dir),
              ses = function() special_ses(opt$out_dir),
              drinking = function() special_ucmr(opt$out_dir))
-  sp_index <- do.call(rbind, lapply(names(sp), function(nm) data.frame(label = paste0("special_", nm), n_columns = sp[[nm]](), file = NA_character_)))
+  sp_index <- do.call(rbind, lapply(names(sp), function(nm) {
+    before <- list.files(opt$out_dir)
+    n <- sp[[nm]]()
+    new <- setdiff(list.files(opt$out_dir), before)
+    data.frame(label = paste0("special_", nm), n_columns = n,
+               file = if (length(new)) paste(file.path(basename(opt$out_dir), new), collapse = ";") else NA_character_)
+  }))
   index <- rbind(index, sp_index)
 }
 data.table::fwrite(index, file.path(opt$out_dir, "desc_stats_index.csv"))
