@@ -172,13 +172,15 @@ add("hospital_bed_access", "^(.+)_(?:hospital_beds|HOSPITAL_BEDS)$", "metric", g
 add("RUCA", "^ruca_?(\\d{4})$", "year", categorical = TRUE)
 
 # ---- dataset-specific summaries (desc_stats_chrome / _bf / _mili / _lf / _ses / _ucmr / _wide in the original) ----
-simple_stats <- function(d) {
-  purrr::map_dfr(d, function(x) {
-    x <- suppressWarnings(as.numeric(x))
-    tibble::tibble(total = length(x), n = sum(!is.na(x)), nmiss = sum(is.na(x)),
-                   min = s_min(x), max = s_max(x), median = s_med(x), mean = s_mean(x), sd = s_sd(x))
-  }, .id = "variable")
+pfas_stats <- function(x) {
+  x <- suppressWarnings(as.numeric(x))
+  tibble::tibble(total = length(x), n = sum(!is.na(x)), n_miss = sum(is.na(x)),
+                 min = s_min(x), median = s_med(x), max = s_max(x), mean = s_mean(x), sd = s_sd(x), iqr = s_iqr(x),
+                 tertile_q1 = s_q(x, 1/3), tertile_q2 = s_q(x, 2/3),
+                 quartile_q1 = s_q(x, 1/4), quartile_q2 = s_q(x, 2/4), quartile_q3 = s_q(x, 3/4),
+                 quintile_q1 = s_q(x, 1/5), quintile_q2 = s_q(x, 2/5), quintile_q3 = s_q(x, 3/5), quintile_q4 = s_q(x, 4/5))
 }
+simple_stats <- function(d) purrr::map_dfr(d, pfas_stats, .id = "variable")
 full_stats <- function(x) {
   x <- suppressWarnings(as.numeric(x))
   tibble::tibble(total = length(x), n = sum(!is.na(x)), nmiss = sum(is.na(x)),
@@ -240,22 +242,14 @@ special_ses <- function(out_dir) {
 # UCMR drinking water. Column names are assumed to look like UCMR<round>_<chemical>_det<d>_met<m>; adjust ucmr_regex if not.
 ucmr_regex <- "^UCMR"
 special_ucmr <- function(out_dir) {
-  cc <- cols_of(ucmr_regex); if (!length(cc)) return(0L)
-  rows <- purrr::imap_dfr(dat[, cc, drop = FALSE], function(x, nm) {
-    x <- suppressWarnings(as.numeric(x))
-    if (grepl("met_?1", nm)) {
-      tibble::tibble(variable = nm, total = length(x), n = sum(!is.na(x)), nmiss = sum(is.na(x)),
-                     min = s_min(x), median = s_med(x), max = s_max(x))
-    } else {
-      dplyr::bind_cols(tibble::tibble(variable = nm), full_stats(x))
-    }
-  })
-  rows <- rows |> mutate(
-    round = sub("^UCMR_?(\\d+).*", "\\1", variable),
-    met = as.integer(sub(".*met_?(\\d+).*", "\\1", variable)),
-    det = as.integer(ifelse(grepl("det", variable), sub(".*det_?(\\d+).*", "\\1", variable), NA)),
-    chemical = sub("^UCMR_?\\d+_(.*?)_?(det|met).*$", "\\1", variable, perl = TRUE),
-    method = paste0("met", met), .after = variable)
+  cc <- cols_of(ucmr_regex); cc <- cc[grepl("met_?\\d+$", cc)]; if (!length(cc)) return(0L)
+  rows <- simple_stats(dat[, cc, drop = FALSE]) |>
+    mutate(round = sub("^(UCMR_?\\d+)_.*", "\\1", variable),
+           chemical = sub("^UCMR_?\\d+_(.*?)_?(det_?\\d+_)?met_?\\d+$", "\\1", variable, perl = TRUE),
+           det = as.integer(ifelse(grepl("det_?\\d+", variable), sub(".*det_?(\\d+).*", "\\1", variable), NA)),
+           met = as.integer(sub(".*met_?(\\d+)$", "\\1", variable)),
+           method = ifelse(is.na(det), paste0("met", met), paste0("det", det, "_met", met)),
+           .after = variable)
   for (k in split(rows, list(rows$round, rows$method), drop = TRUE)) {
     k <- k[, colSums(!is.na(k)) > 0, drop = FALSE]
     data.table::fwrite(k, file.path(out_dir, paste0("pfas_drinking_", k$round[1], "_", k$method[1], ".csv")))
