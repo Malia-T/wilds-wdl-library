@@ -728,10 +728,13 @@ task compute_burn_areas {
     String buffers = "10000,20000,50000,75000"
     String start_month = "2000-01-01"
     String end_month = "2017-12-31"
+    Boolean include_point = true
     Int cpu_cores = 2
     Int memory_gb = 16
     String docker_image = "getwilds/r-spatial:0.1.0"
   }
+
+  String point_arg = if include_point then "--point" else ""
 
   command <<<
     set -eo pipefail
@@ -741,7 +744,7 @@ task compute_burn_areas {
       --burns "~{burns}" \
       --buffers "~{buffers}" \
       --start_month "~{start_month}" \
-      --end_month "~{end_month}" \
+      --end_month "~{end_month}" ~{point_arg} \
       --out "burn_area.csv"
   >>>
 

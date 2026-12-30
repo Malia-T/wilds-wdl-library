@@ -20,6 +20,7 @@ option_list <- list(
   make_option("--fire_id", dest="fire_id", type="character", default="Event_ID"),
   make_option("--date_col", dest="date_col", type="character", default="Ig_Date"),
   make_option("--chunk", dest="chunk", type="integer", default=2000),
+  make_option("--point", dest="point", action="store_true", default=FALSE, help="Also compute n_burn_events at the geocode (no buffer)"),
   make_option("--out", dest="out", type="character")
 )
 opt <- parse_args(OptionParser(option_list=option_list))
@@ -49,6 +50,24 @@ burns_all <- st_read(opt$burns, quiet = TRUE) |>
 stopifnot(!anyNA(burns_all$fire_id), !anyNA(burns_all$month))
 burns_all <- burns_all |> filter(month %in% months) |> select(fire_id, month) |>
   st_transform(ALBERS) |> st_make_valid()
+
+burn_point_metrics <- function(p) {
+  hits <- st_join(p, burns_all, join = st_intersects, left = FALSE) |> st_drop_geometry()
+  counts <- hits |> group_by(patientID, month) |> summarise(n_burn_events = n_distinct(fire_id), .groups = "drop")
+  expand_grid(patientID = p$patientID, month = months) |>
+    left_join(counts, by = c("patientID", "month")) |>
+    mutate(n_burn_events = replace_na(n_burn_events, 0L))
+}
+
+if (isTRUE(opt$point)) {
+  for (idx in chunk_ids(nrow(pts), opt$chunk)) {
+    out[[length(out) + 1]] <- burn_point_metrics(pts[idx, "patientID"]) |>
+      mutate(ym = format(month, "%Y_%m"), buffer_m = 0, variable = "n_burn_events", value = n_burn_events,
+             col_name = paste0("n_burn_events_", ym, "_point"),
+             year = as.integer(substr(ym, 1, 4)), month = as.integer(substr(ym, 6, 7)), dataset = "mtbs_burn") |>
+      select(patientID, year, month, buffer_m, variable, value, col_name, dataset)
+  }
+}
 
 burn_metrics <- function(buffers) {
   buffers_area <- buffers |> select(buffer_id = patientID) |> st_transform(ALBERS) |> st_make_valid()
@@ -95,4 +114,4 @@ for (d in split_num(opt$buffers)) {
              dataset = "mtbs_burn")
   }
 }
-write_long(bind_rows(out) |> select(-year_month, -lab), opt$out)
+write_long(bind_rows(out) |> select(-any_of(c("year_month", "lab"))), opt$out)

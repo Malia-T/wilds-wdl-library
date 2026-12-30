@@ -12,8 +12,8 @@ This module provides granular tasks that extract a value (or summary statistic) 
 
 This module is part of the [WILDS WDL Library](https://github.com/getwilds/wilds-wdl-library) and contains:
 
-- **Tasks**: `extract_raster`, `compute_wildfire_metrics`, `join_exposures`
-- **Scripts**: `extract_val.R`, `compute_wf_metrics.R`, `join_all.R` (fetched via wget at runtime)
+- **Tasks**: `extract_raster`, `extract_raster_batch` `compute_wildfire_metrics`, `join_exposures`
+- **Scripts**: `extract_val.R`, `extract_batch.R`, `compute_wf_metrics.R`, `join_all.R` (fetched via wget at runtime)
 - **Test workflow**: `testrun.wdl` (demonstration workflow using synthetic patients and rasters)
 - **Containers**: `getwilds/r-spatial:0.1.0`
 - **Dependencies**: Integrates with the `ww-testdata` module (`generate_test_geodata`) for test data generation
