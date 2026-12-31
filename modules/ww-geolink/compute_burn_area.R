@@ -115,4 +115,5 @@ for (d in split_num(opt$buffers)) {
              dataset = "mtbs_burn")
   }
 }
+
 write_long(bind_rows(out) |> select(-any_of(c("year_month", "lab"))), opt$out)

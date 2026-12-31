@@ -66,8 +66,20 @@ write_desc_stats <- function(pt_data, col_name, monthly_res = FALSE, categorical
   }
   
   desc_stats <- function(x, lv = "none") {
-    if (categorical) { ...unchanged... } else {
-      st <- tibble::tibble( ...same columns as now... )
+    if (categorical) {
+      frequencies <- lapply(categories, function(category) sum(x == category, na.rm = TRUE))
+      names(frequencies) <- paste0("freq_", categories)
+      dplyr::bind_cols(
+        tibble::tibble(total_rows = length(x), n_miss = sum(is.na(x)), n = total_rows - n_miss),
+        tibble::as_tibble(frequencies))
+    } else {
+      st <- tibble::tibble(
+        mean = s_mean(x), total_rows = length(x), n_miss = sum(is.na(x)), n = total_rows - n_miss,
+        min = s_min(x), sd = s_sd(x), median = s_med(x), iqr = s_iqr(x),
+        tertile_q1_cut = s_q(x, 1/3), tertile_q2_cut = s_q(x, 2/3),
+        quartile_q1_cut = s_q(x, 1/4), quartile_q2_cut = s_q(x, 2/4), quartile_q3_cut = s_q(x, 3/4),
+        quintile_q1_cut = s_q(x, 1/5), quintile_q2_cut = s_q(x, 2/5), quintile_q3_cut = s_q(x, 3/5),
+        quintile_q4_cut = s_q(x, 4/5), max = s_max(x))
       if (!keep_cuts) st <- dplyr::select(st, -dplyr::ends_with("_cut"))
       if (lv == "data")   st <- dplyr::bind_cols(st, data_levels(x))
       if (lv == "counts") st <- dplyr::bind_cols(st, count_levels(x))
@@ -112,7 +124,7 @@ specs <- list()
 add <- function(label, regex, names, monthly = FALSE, categorical = FALSE, group_vars = NULL, numeric_buffer = FALSE, space_cols = NULL, keep_cuts = TRUE, levels = "none") {
   specs[[length(specs) + 1]] <<- list(label = label, regex = regex, names = names, monthly = monthly,
                                       categorical = categorical, group_vars = group_vars, numeric_buffer = numeric_buffer,
-                                      space_cols = space_cols)
+                                      space_cols = space_cols, keep_cuts = keep_cuts, levels = levels)
 }
 Y <- "(\\d{4})"; BUF <- "([^_]+km)"; KM <- "(\\d+)km"
 
@@ -196,6 +208,15 @@ pfas_level_stats <- function(x) {
 
 simple_stats <- function(d) purrr::map_dfr(d, pfas_level_stats, .id = "variable")
 full_map     <- function(d) purrr::map_dfr(d, pfas_stats, .id = "variable")
+
+pfas_stats <- function(x) {
+  x <- suppressWarnings(as.numeric(x))
+  tibble::tibble(total = length(x), n = sum(!is.na(x)), n_miss = sum(is.na(x)),
+                 min = s_min(x), median = s_med(x), max = s_max(x), mean = s_mean(x), sd = s_sd(x), iqr = s_iqr(x),
+                 tertile_q1 = s_q(x, 1/3), tertile_q2 = s_q(x, 2/3),
+                 quartile_q1 = s_q(x, 1/4), quartile_q2 = s_q(x, 2/4), quartile_q3 = s_q(x, 3/4),
+                 quintile_q1 = s_q(x, 1/5), quintile_q2 = s_q(x, 2/5), quintile_q3 = s_q(x, 3/5), quintile_q4 = s_q(x, 4/5))
+}
 
 cols_of <- function(regex) grep(regex, names(dat), value = TRUE, perl = TRUE)
 write_files_by <- function(res, by, prefix, out_dir) {
@@ -281,7 +302,8 @@ run_spec <- function(s) {
   
   f <- write_desc_stats(long, s$label, monthly_res = s$monthly, categorical = s$categorical,
                         buffer = "buffer" %in% s$names, yearly_res = "year" %in% s$names,
-                        group_vars = s$group_vars, out_dir = opt$out_dir)
+                        group_vars = s$group_vars, out_dir = opt$out_dir,
+                        keep_cuts = s$keep_cuts, levels = s$levels)
   data.frame(label = s$label, n_columns = length(cols), file = f)
 }
 
