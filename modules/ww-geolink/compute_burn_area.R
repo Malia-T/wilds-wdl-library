@@ -59,16 +59,6 @@ burn_point_metrics <- function(p) {
     mutate(n_burn_events = replace_na(n_burn_events, 0L))
 }
 
-if (isTRUE(opt$point)) {
-  for (idx in chunk_ids(nrow(pts), opt$chunk)) {
-    out[[length(out) + 1]] <- burn_point_metrics(pts[idx, "patientID"]) |>
-      mutate(ym = format(month, "%Y_%m"), buffer_m = 0, variable = "n_burn_events", value = n_burn_events,
-             col_name = paste0("n_burn_events_", ym, "_point"),
-             year = as.integer(substr(ym, 1, 4)), month = as.integer(substr(ym, 6, 7)), dataset = "mtbs_burn") |>
-      select(patientID, year, month, buffer_m, variable, value, col_name, dataset)
-  }
-}
-
 burn_metrics <- function(buffers) {
   buffers_area <- buffers |> select(buffer_id = patientID) |> st_transform(ALBERS) |> st_make_valid()
   stopifnot(!anyNA(buffers_area$buffer_id), !anyDuplicated(buffers_area$buffer_id))
@@ -101,6 +91,17 @@ burn_metrics <- function(buffers) {
 
 pts <- read_points(opt$points)
 out <- list()
+
+if (isTRUE(opt$point)) {
+  for (idx in chunk_ids(nrow(pts), opt$chunk)) {
+    out[[length(out) + 1]] <- burn_point_metrics(pts[idx, "patientID"]) |>
+      mutate(ym = format(month, "%Y_%m"), buffer_m = 0, variable = "n_burn_events", value = n_burn_events,
+             col_name = paste0("n_burn_events_", ym, "_point"),
+             year = as.integer(substr(ym, 1, 4)), month = as.integer(substr(ym, 6, 7)), dataset = "mtbs_burn") |>
+      select(patientID, year, month, buffer_m, variable, value, col_name, dataset)
+  }
+}
+
 for (d in split_num(opt$buffers)) {
   lab <- paste0(d / 1000, "km")
   for (idx in chunk_ids(nrow(pts), opt$chunk)) {
